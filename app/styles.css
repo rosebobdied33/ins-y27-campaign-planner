@@ -2719,3 +2719,36 @@ body:has(.project-edit-dialog[open]){overflow:hidden}
 @media(min-width:701px){.login-reel[data-year="2027"] .reel-greeting{font-size:clamp(92px,min(17vw,19vh),265px)}}
 @media(max-width:700px){.login-reel[data-year="2027"] .reel-footer{margin-top:40px}.login-reel[data-year="2027"]>.reel-footer>.crystal-timeline-ornamental{width:97vw;padding:0 30px 24px}.login-reel[data-year="2027"] .crystal-timeline-ornamental button[data-index] i{width:19px;height:38px}.login-reel[data-year="2027"] .crystal-timeline-ornamental .timeline-diamond{width:30px;min-height:44px}.timeline-diamond svg{width:30px;height:38px}.crystal-timeline-ornamental .timeline-filigree{height:54px}}
 @media(prefers-reduced-motion:reduce){.timeline-diamond svg{transition:none}}
+/* KV colour, frosted editorial labels and optically spaced campaign titles. */
+.showcase{background:var(--show-sampled);--tag-one:var(--show-tone-1);--tag-two:var(--show-tone-2);--tag-three:var(--show-tone-3)}
+.showcase-atmosphere{inset:-5%;z-index:-2}
+.showcase-atmosphere img{opacity:1;filter:blur(38px) saturate(1.2);transform:scale(1.12)}
+.showcase-atmosphere:after{background:linear-gradient(110deg,#17121c16,#17121c70);box-shadow:none}
+.showcase:before{background:linear-gradient(135deg,#ffffff16,transparent 50%,#ffffff06)}
+.showcase .showcase-keywords,.showcase-module-tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;border:0;text-shadow:none}
+.showcase .showcase-keywords{margin:22px 0 0}
+.showcase-keywords li,.showcase-module-tags li{--tag-color:var(--tag-one);background:color-mix(in srgb,var(--tag-color) 85%,#fff);border:1px solid color-mix(in srgb,var(--tag-color) 65%,#fff);color:#242330;border-radius:7px;padding:7px 11px;font:600 15px/1.35 Arial,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;letter-spacing:.035em;box-shadow:inset 0 1px 0 #ffffff66,0 3px 12px #0000000d;white-space:nowrap}
+.showcase-keywords li:nth-child(2),.showcase-module-tags li:nth-child(2){--tag-color:var(--tag-two)}
+.showcase-keywords li:nth-child(3),.showcase-module-tags li:nth-child(3){--tag-color:var(--tag-three)}
+.showcase-copy h2,.showcase-modules>h2 .showcase-art-heading{position:relative;gap:.045em;font-weight:500;letter-spacing:.015em;line-height:1.28;color:#fff7ef;text-shadow:0 2px 16px #0002;padding-bottom:12px}
+.showcase-copy h2{font-size:clamp(42px,4.8vw,76px);margin:14px 0 0}
+.showcase-copy h2>span:nth-child(2),.showcase-modules>h2 .showcase-art-heading>span:nth-child(2){color:inherit}
+.showcase-copy h2>span:nth-child(2):after,.showcase-art-heading>span:nth-child(2):after{display:none}
+.showcase-copy h2:after,.showcase-art-heading:after{content:"";position:absolute;left:1%;right:8%;bottom:0;height:11px;border-bottom:1px solid var(--show-tone-1);border-radius:0 0 65% 35%;transform:rotate(-3deg);opacity:.8}
+.showcase .showcase-english{font-size:clamp(25px,2.5vw,39px);letter-spacing:.005em;margin-top:10px;color:var(--show-tone-1)}
+.showcase-card,.showcase-card:nth-child(n){background:linear-gradient(155deg,color-mix(in srgb,var(--module-tone) 30%,#ffffff12),color-mix(in srgb,var(--module-tone) 12%,#18172585));border-color:color-mix(in srgb,var(--module-tone) 45%,#ffffff44);box-shadow:0 18px 38px #0002,inset 0 1px 0 #ffffff50;backdrop-filter:blur(28px) saturate(120%);-webkit-backdrop-filter:blur(28px) saturate(120%)}
+.showcase-card h3{color:var(--module-tone);font-family:"Bodoni Moda",Didot,Georgia,serif;font-style:italic;font-weight:500;letter-spacing:-.015em;font-size:clamp(20px,1.7vw,28px);margin-bottom:12px}
+.showcase-card-copy{min-height:205px;padding:17px 17px 20px}
+.showcase-module-tags{gap:6px;margin-bottom:12px}
+.showcase-module-tags li{font-size:12px;padding:5px 7px;letter-spacing:.015em}
+.showcase-card-copy .showcase-module-description{font-size:15px;line-height:1.7;text-wrap:balance;word-break:normal;overflow-wrap:anywhere;border-color:color-mix(in srgb,var(--module-tone) 40%,transparent);padding-top:11px!important}
+@media(min-width:1101px){.showcase-card,.showcase-card:nth-child(n){height:405px}.showcase-media{min-height:150px}.showcase-row{gap:18px}}
+@media(min-width:701px) and (max-width:1100px){.showcase-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px}.showcase-card,.showcase-card:nth-child(n){height:400px;top:0;rotate:0deg}.showcase-card-copy{min-height:185px}.showcase-media{min-height:170px}.showcase-card h3{font-size:26px}}
+@media(max-width:700px){.showcase-atmosphere{position:absolute}.showcase-atmosphere img{opacity:1;filter:blur(30px) saturate(1.2)}.showcase-atmosphere:after{background:#17121c55}.showcase-copy h2{font-size:clamp(38px,10.5vw,60px)}.showcase-keywords li{font-size:15px;padding:8px 10px}.showcase-card h3{font-size:27px}.showcase-card-copy{min-height:0;padding:20px}.showcase-module-tags li{font-size:13px;padding:6px 9px}}
+/* Star controls float beyond the rail, rather than being pinned onto its tips. */
+.login-reel[data-year="2027"]>.reel-footer>.crystal-timeline-ornamental{width:min(1160px,98vw);padding-inline:102px}
+.crystal-timeline-ornamental .timeline-filigree{left:40px;width:calc(100% - 80px)}
+.login-reel[data-year="2027"] .crystal-timeline-ornamental .timeline-diamond{width:52px;min-height:52px;top:-2px;filter:drop-shadow(0 3px 7px #13102455)}
+.timeline-diamond svg{width:50px;height:50px}
+@media(max-width:700px){.login-reel[data-year="2027"]>.reel-footer>.crystal-timeline-ornamental{width:98vw;padding-inline:43px}.crystal-timeline-ornamental .timeline-filigree{left:13px;width:calc(100% - 26px)}.login-reel[data-year="2027"] .crystal-timeline-ornamental .timeline-diamond{width:32px;min-height:44px;top:0}.timeline-diamond svg{width:32px;height:38px}}
+@media(min-width:1101px){.showcase-card,.showcase-card:nth-child(n){height:365px}.showcase-card-copy{min-height:185px;padding:14px 17px 16px}.showcase-media{min-height:130px}.showcase-card h3{margin-bottom:10px}.showcase-module-tags{margin-bottom:10px}.showcase-card-copy .showcase-module-description{font-size:14px;line-height:1.65}.showcase-modules>h2.showcase-modules-heading{margin-top:4px;margin-bottom:10px}.showcase-modules-heading .showcase-art-heading{font-size:46px}}

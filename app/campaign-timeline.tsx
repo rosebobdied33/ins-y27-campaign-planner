@@ -7,7 +7,7 @@ export function CampaignTimeline({active,onChange,disabled=false,ornamental=fals
  const locate=(x:number)=>{
   const element=track.current;if(!element)return active;
   const full=element.getBoundingClientRect();
-  const inset=ornamental?(window.innerWidth<=700?30:62):0;
+  const inset=ornamental?(window.innerWidth<=700?43:102):0;
   const box={left:full.left+inset,width:full.width-inset*2};
   return Math.max(0,Math.min(6,Math.round((x-box.left-box.width/14)/(box.width/7))));
  };
@@ -42,7 +42,7 @@ export function CampaignTimeline({active,onChange,disabled=false,ornamental=fals
     <path d="M22 24C35 24 38 8 63 8C78 8 81 18 68 24M978 24C965 24 962 8 937 8C922 8 919 18 932 24" fill="none" stroke="#e4d8f0" strokeWidth="1.1"/>
    </svg>
    {([-1,1] as const).map(offset=><button data-terminal key={offset} className={'timeline-diamond '+(offset<0?'timeline-diamond-left':'timeline-diamond-right')} type="button" aria-label={offset<0?'上一主题':'下一主题'} disabled={disabled||(offset<0?active===0:active===6)} onClick={event=>{event.stopPropagation();onChange(active+offset);}}>
-     <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M28 3C30 19 37 26 53 28C37 30 30 37 28 53C26 37 19 30 3 28C19 26 26 19 28 3Z" fill="none" stroke="currentColor" strokeWidth="1.5"/><path d={offset<0?'M35 28H20M26 21L19 28 26 35':'M21 28H36M30 21L37 28 30 35'} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"/></svg>
+     <svg viewBox="0 0 56 56" aria-hidden="true"><defs><linearGradient id={bandId+'-star-'+offset} x2="1" y2="1"><stop stopColor="#f9f5e8"/><stop offset=".35" stopColor="#b8deee"/><stop offset=".65" stopColor="#a998c5"/><stop offset="1" stopColor="#f2d6cf"/></linearGradient></defs><path d="M28 3C30 19 37 26 53 28C37 30 30 37 28 53C26 37 19 30 3 28C19 26 26 19 28 3Z" fill={`url(#${bandId}-star-${offset})`} stroke="#fbf4e8" strokeWidth=".8"/><path d="M28 3L28 53M3 28L53 28M28 3L35 21 53 28 35 35 28 53 21 35 3 28 21 21Z" fill="none" stroke="#ffffff85" strokeWidth=".7"/><path d={offset<0?'M35 28H20M26 21L19 28 26 35':'M21 28H36M30 21L37 28 30 35'} fill="none" stroke="#34334f" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/></svg>
    </button>)}
  </>:<><span className="timeline-terminal timeline-terminal-left" aria-hidden="true"/><span className="timeline-terminal timeline-terminal-right" aria-hidden="true"/></>}
  {crystalThemes.map((theme,index)=><button key={theme.themeId} data-index={index} type="button" disabled={disabled} aria-pressed={active===index}

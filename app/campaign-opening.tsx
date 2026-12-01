@@ -59,35 +59,41 @@ function OpeningPoster({index,src,modules,onExplore,onBack}:{index:number;src:st
   const [kvFailed,setKvFailed]=useState(false);
   const kv=src;
   useEffect(()=>setKvFailed(false),[index]);
-  const [sample,setSample]=useState<{src:string;deep:string;accent:string}|null>(null);
+  const [sample,setSample]=useState<{src:string;deep:string;accent:string;tones:string[]}|null>(null);
   function sampleArtwork(image:HTMLImageElement) {
     try {
       const canvas=document.createElement('canvas');canvas.width=32;canvas.height=24;
       const context=canvas.getContext('2d');if(!context)return;
       context.drawImage(image,0,0,32,24);
       const pixels=context.getImageData(0,0,32,24).data;
+      const buckets=new Map<string,{rgb:number[];weight:number}>();
       let r=0,g=0,b=0,total=0;let accent=[220,220,220],best=-1;
       for(let i=0;i<pixels.length;i+=4){
         const red=pixels[i],green=pixels[i+1],blue=pixels[i+2];
         r+=red;g+=green;b+=blue;total++;
         const hi=Math.max(red,green,blue),lo=Math.min(red,green,blue);
         const score=(hi-lo)*(1-Math.abs((hi+lo)/2-155)/255);
+        if(hi-lo>28&&hi>65){const key=[red,green,blue].map(v=>Math.floor(v/48)).join(',');const entry=buckets.get(key)||{rgb:[red,green,blue],weight:0};entry.weight+=score;buckets.set(key,entry);}
         if(score>best){best=score;accent=[red,green,blue];}
       }
       const rgb=(values:number[])=>'rgb('+values.map(v=>Math.round(v)).join(' ')+')';
-      setSample({src:kv!,deep:rgb([r/total,g/total,b/total]),accent:rgb(accent.map(v=>v*.5+127.5))});
+      const palette:number[][]=[];
+      for(const candidate of [...buckets.values()].sort((a,b)=>b.weight-a.weight)){if(palette.every(tone=>Math.hypot(...tone.map((v,i)=>v-candidate.rgb[i]))>85))palette.push(candidate.rgb);if(palette.length===4)break;}
+      const fallback=[[154,209,211],[234,176,187],[232,211,157],[177,185,230]];
+      const tones=Array.from({length:4},(_,i)=>rgb((palette[i]||fallback[i]).map(v=>v*.52+122)));
+      setSample({src:kv!,tones,deep:rgb([r/total,g/total,b/total]),accent:rgb(accent.map(v=>v*.5+127.5))});
     }catch{/* The existing palette remains available when image sampling is unavailable. */}
   }
   const sampled=sample?.src===kv?sample:null;
 
-  return <article className="showcase" style={{'--show-deep':edition.deep,'--show-wash':edition.wash,'--show-glow':sampled?.accent??edition.glow,'--show-sampled':sampled?.deep??edition.deep} as CSSProperties}>
+  return <article className="showcase" style={{'--show-deep':edition.deep,'--show-wash':edition.wash,'--show-glow':sampled?.accent??edition.glow,'--show-sampled':sampled?.deep??edition.deep,...Object.fromEntries(Array.from({length:4},(_,i)=>['--show-tone-'+(i+1),sampled?.tones[i]??[edition.wash,edition.glow,'#ead6a1','#b5dce6'][i]]))} as CSSProperties}>
     <div className="showcase-atmosphere" aria-hidden="true">{kv&&!kvFailed&&<img src={kv} alt="" onLoad={event=>sampleArtwork(event.currentTarget)}/>}</div>
     {modules?<section className="showcase-modules" key="modules">
       <button className="showcase-link" onClick={onBack}>← CAMPAIGN OVERVIEW</button>
       <h2 className="showcase-modules-heading"><span className="showcase-art-heading" aria-label={edition.name}>{Array.from(edition.name).map((char,i)=><span key={i} aria-hidden="true" className={/\d/.test(char)?"showcase-title-digit":undefined}>{char}</span>)}</span><span className="showcase-modules-subtitle">Four Experience Modules</span></h2>
       <div className="showcase-row">{showcaseModules.map((module,i)=>{
         const content=campaignShowcase[edition.code as CampaignCode][module.key];
-        return <article className="showcase-card" key={module.key} aria-label={module.name}>
+        return <article className="showcase-card" style={{'--module-tone':`var(--show-tone-${i+1})`} as CSSProperties} key={module.key} aria-label={module.name}>
           <div className="showcase-media"><span>{String(i+1).padStart(2,'0')}</span>{content.imageSrc?<img src={content.imageSrc} decoding="async" alt={edition.name+" / "+module.name} onError={e=>{e.currentTarget.hidden=true;}}/>:<small>图片待补充 / IMAGE RESERVED</small>}</div>
           <div className="showcase-card-copy"><h3>{module.name}</h3><ul className="showcase-module-tags" aria-label="创意关键词">{(content.keywords.length?content.keywords:['待完善']).map(keyword=><li key={keyword}>{keyword}</li>)}</ul><p className="showcase-module-description">{content.description||'内容待完善'}</p></div>
         </article>;
@@ -96,7 +102,7 @@ function OpeningPoster({index,src,modules,onExplore,onBack}:{index:number;src:st
       <div className={"showcase-kv"+(kv&&!kvFailed?" has-artwork":"")} >{kv&&!kvFailed?<img src={kv} decoding="sync" fetchPriority="high" alt={edition.name+" 主 KV"} onError={()=>setKvFailed(true)}/>:<><span>MAIN KV / 16:9</span><small>主题 KV 待更新</small></>}</div>
       <div className="showcase-copy"><small>{edition.code} / 2027</small><h2 aria-label={edition.name}>{Array.from(edition.name).map((char,i)=><span key={i} className={/\d/.test(char)?"showcase-title-digit":undefined} aria-hidden="true">{char}</span>)}</h2><p className="showcase-english">{edition.title}</p>
         <p className="showcase-date">{edition.start.replaceAll('-','.')} — {edition.end.replaceAll('-','.')} / {durationDays(edition.start,edition.end)} DAYS</p>
-        <p className="showcase-slogan">{copy.slogan}</p><p className="showcase-keywords">{copy.keywords.join(' · ')}</p>
+        <p className="showcase-slogan">{copy.slogan}</p><ul className="showcase-keywords" aria-label="Campaign 创意关键词">{copy.keywords.map(keyword=><li key={keyword}>{keyword}</li>)}</ul>
         <button className="showcase-link" onClick={onExplore}>EXPLORE FOUR MODULES →</button>
       </div>
     </section>}
