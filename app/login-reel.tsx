@@ -4,6 +4,7 @@ import {ArrowDown,ArrowLeft,ArrowRight,ArrowUpRight,Pause,Play,X} from 'lucide-r
 import {durationDays} from '../lib/planner';
 import {loginEditions,type EditionYear} from './login-editions';
 import {ArchiveMotion,archiveMotion} from './archive-motion';
+import {CampaignTimeline} from './campaign-timeline';
 import {hasCurrentCampaignArtwork} from './campaign-opening-media';
 import {CampaignOpening} from './campaign-opening';
 import {useHorizontalWheel} from './use-horizontal-wheel';
@@ -160,7 +161,7 @@ export function LoginReel({busy,error,onLogin,onResume}:{
                   <>
                     <span className="reel-card-code"><span>{item.code} / EDITION</span><span>{year}</span></span>
                     <span className="reel-card-art"/>
-                    <span className="reel-card-title">{archive?item.title:<img src={publicAsset('campaign-wordmarks/2027/'+item.code+'-v1.png')} alt={item.title}/>}</span>
+                    <>{archive&&<span className="reel-card-title">{item.title}</span>}</>
                     <span className="reel-paper-imprint">INS LAND <span>ARCHIVE PRINT</span></span>
                   </>}
               </span>
@@ -195,8 +196,8 @@ export function LoginReel({busy,error,onLogin,onResume}:{
     </dialog>
 
     <footer className="reel-footer">
-      <div className="reel-caption" aria-live={playing?'off':'polite'}><span>{edition.code}</span>{archive?<strong>{edition.title}</strong>:<img className="reel-art-wordmark" src={publicAsset('campaign-wordmarks/2027/'+edition.code+'-v1.png')} alt={edition.title}/>}</div>
-      <div className="reel-slider">
+      {archive&&<div className="reel-caption" aria-live={playing?'off':'polite'}><span>{edition.code}</span><strong>{edition.title}</strong></div>}
+      {archive?<>      <div className="reel-slider">
         <input type="range" aria-label="Select campaign edition" min={0} max={scenes.length-1} value={active} aria-valuetext={edition.title}
           onChange={event=>{setPlaying(false);setFlipped(false);setActive(Number(event.target.value));}}/>
         <div aria-hidden="true">{scenes.map(item=><i key={item.id}/>)}</div>
@@ -208,7 +209,7 @@ export function LoginReel({busy,error,onLogin,onResume}:{
         <button type="button" className="reel-play" onClick={()=>{setFlipped(false);setPlaying(!playing);}} aria-label={playing?'Pause slideshow':'Play slideshow'}>
           {playing?<Pause size={15}/>:<Play size={15}/>}
         </button>
-      </div>
+      </div></>:<CampaignTimeline ornamental active={active} onChange={next=>{setPlaying(false);setFlipped(false);setActive(next);}}/>}
     </footer>
 
     <dialog ref={dialog} className="auth-card reel-dialog" aria-labelledby="reel-auth-title" onClose={()=>setOpen(false)}>

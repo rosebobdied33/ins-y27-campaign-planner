@@ -331,10 +331,7 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
           '--card-glow':front.glow,'--card-deep':front.deep,'--card-wash':front.wash,
           ...(image&&hasCurrentCampaignArtwork(front.code)?{'--reel-image':'url('+image+')'}:{'--reel-image':'none'}),
         } as CSSProperties}>
-          <span className="reel-card-code"><span>{front.code} / EDITION</span><span>2027</span></span>
-          <span className="reel-card-art"/>
-          <span className="reel-card-title">{front.title}</span>
-          <span className="reel-paper-imprint">INS LAND <span>ARCHIVE PRINT</span></span>
+          {front.poster&&<img className="opening-front-poster" src={front.poster} alt={front.name+" / "+front.title}/> }
         </div>
         <div className="opening-back">
           <div className="showcase-topline"><span className="showcase-window-dots" aria-hidden="true"><i/><i/><i/></span>{editions[index].code} / 2027 CAMPAIGN <span>{modules?'FOUR MODULES':'THEME OVERVIEW'}</span></div>

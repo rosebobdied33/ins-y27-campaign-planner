@@ -1,3 +1,4 @@
+import {openingMedia} from './campaign-opening-media';
 import {campaignCopy} from './campaign-showcase';
 import {campaignTitles} from './campaign-gallery';
 
@@ -33,6 +34,6 @@ export const loginEditions:Record<EditionYear,ReelEdition[]>={
   }),
   2027:codes.map(code=>{
     const palette=campaignTitles[code];
-    return {id:'2027:'+code,code,...planning[code],name:campaignCopy[code].name,title:campaignCopy[code].title,glow:palette.glow,wash:palette.wash,deep:palette.cover[0]};
+    return {id:'2027:'+code,code,...planning[code],name:campaignCopy[code].name,title:campaignCopy[code].title,glow:palette.glow,wash:palette.wash,deep:palette.cover[0],poster:openingMedia[code]?.stillImage??undefined};
   }),
 };

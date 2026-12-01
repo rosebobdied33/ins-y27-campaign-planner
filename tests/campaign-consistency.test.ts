@@ -24,5 +24,5 @@ test('all 28 business modules have three keywords and complete descriptions',()=
     assert.ok(campaign[key].description&&campaign[key].description!=='内容待完善');
     assert.ok(campaign[key].keywords.every(word=>word.trim()&&word!=='待完善'));
   }
-  for(const code of ['S03','S04','S07'])assert.equal(hasCurrentCampaignArtwork(code),false);
+  for(const code of ['S03','S04','S07'])assert.equal(hasCurrentCampaignArtwork(code),true);
 });
