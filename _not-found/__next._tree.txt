@@ -1,5 +1,5 @@
-:HL["/ins-y27-campaign-planner/_next/static/css/0a23a5508cba8e33.css","style"]
+:HL["/ins-y27-campaign-planner/_next/static/css/dddfd868d6bf036e.css","style"]
 :HL["/ins-y27-campaign-planner/campaign-opening/2027/print-atlas.webp?v=s01-lucky-town-1","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"LBZCCLPCGsp_kDoFfe0WK","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"FfCROkVCdRgcj-TGWZgHj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
