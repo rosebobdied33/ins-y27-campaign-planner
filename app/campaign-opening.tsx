@@ -41,6 +41,18 @@ function preparePoster(index:number) {
   return decoded;
 }
 
+const moduleLoads=new Map<string,Promise<void>>();
+function prepareModuleImages(index:number) {
+  const content=campaignShowcase[editions[index].code as CampaignCode];
+  return Promise.all(Object.values(content).map(item=>{
+    const src=item.imageSrc;if(!src)return Promise.resolve();
+    const cached=moduleLoads.get(src);if(cached)return cached;
+    const img=new Image();img.src=src;
+    const ready=img.decode().then(()=>{posterImages.set(src,img);},()=>{moduleLoads.delete(src);});
+    moduleLoads.set(src,ready);return ready;
+  }));
+}
+
 function OpeningPoster({index,src,modules,onExplore,onBack}:{index:number;src:string|null;modules:boolean;onExplore:()=>void;onBack:()=>void}) {
   const edition=editions[index];
   const copy=campaignCopy[edition.code as CampaignCode];
@@ -76,7 +88,7 @@ function OpeningPoster({index,src,modules,onExplore,onBack}:{index:number;src:st
       <div className="showcase-row">{showcaseModules.map((module,i)=>{
         const content=campaignShowcase[edition.code as CampaignCode][module.key];
         return <article className="showcase-card" key={module.key} aria-label={module.name}>
-          <div className="showcase-media"><span>{String(i+1).padStart(2,'0')}</span>{content.imageSrc?<img src={content.imageSrc} alt={module.name} onError={e=>{e.currentTarget.hidden=true;}}/>:<small>图片待补充 / IMAGE RESERVED</small>}</div>
+          <div className="showcase-media"><span>{String(i+1).padStart(2,'0')}</span>{content.imageSrc?<img src={content.imageSrc} decoding="async" alt={edition.name+" / "+module.name} onError={e=>{e.currentTarget.hidden=true;}}/>:<small>图片待补充 / IMAGE RESERVED</small>}</div>
           <div className="showcase-card-copy"><h3>{module.name}</h3><ul className="showcase-module-tags" aria-label="创意关键词">{(content.keywords.length?content.keywords:['待完善']).map(keyword=><li key={keyword}>{keyword}</li>)}</ul><p className="showcase-module-description">{content.description||'内容待完善'}</p></div>
         </article>;
       })}</div>
@@ -120,6 +132,12 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
   const [start,setStart]=useState<OpeningProps['request']>(null);
   const [stills,setStills]=useState<Partial<Record<number,string|null>>>({});
   const pendingPage=useRef<symbol|null>(null);
+  const pendingModules=useRef<symbol|null>(null);
+  useEffect(()=>{if(request)void prepareModuleImages(index);},[request,index]);
+  function exploreModules(){
+    const token=Symbol();pendingModules.current=token;
+    void prepareModuleImages(index).then(()=>{if(pendingModules.current===token&&phase.current==='expanded')setModules(true);});
+  }
 
   useEffect(()=>{
     void preparePoster(index);
@@ -183,6 +201,7 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
   },[index,status]);
 
   function step(offset:number) {
+    pendingModules.current=null;
     const next=index+offset;
     if(phase.current!=='expanded'||pendingPage.current||next<0||next>=editions.length)return;
     const load=Symbol();
@@ -207,6 +226,7 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
   function close(enterWorkshop=false) {
     if(phase.current!=='expanded'&&phase.current!=='switching')return;
     pendingPage.current=null;
+    pendingModules.current=null;
     workshop.current=enterWorkshop;
     window.clearTimeout(switchTimer.current);
     setPrevious(null);
@@ -270,7 +290,7 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
   const front=editions[focusIndex];
   const poster=(posterIndex:number,classes:string):ReactNode=>
     <div key={posterIndex} className={classes} style={{'--opening-slip':direction*100+'%'} as CSSProperties}>
-      <OpeningPoster index={posterIndex} src={stills[posterIndex]??null} modules={modules} onExplore={()=>setModules(true)} onBack={()=>setModules(false)}/>
+      <OpeningPoster index={posterIndex} src={stills[posterIndex]??null} modules={modules} onExplore={exploreModules} onBack={()=>setModules(false)}/>
     </div>;
 
   return <dialog ref={dialog} className="campaign-opening" aria-label={editions[index].name} lang="zh-CN"

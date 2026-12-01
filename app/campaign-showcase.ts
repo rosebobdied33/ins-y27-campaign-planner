@@ -82,7 +82,7 @@ export const campaignCopy:Record<CampaignCode,{name:string;title:string;slogan:s
 export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,ShowcaseContent>>= {
   "S01": {
     "insland": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S01/insland-v1.webp",
       "keywords": [
         "华埠街景",
         "灯光装置",
@@ -91,7 +91,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "以可探索的华埠街区串联全楼动线，让到访变成一场好运任务。"
     },
     "insClubs": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S01/insClubs-v1.webp",
       "keywords": [
         "好运据点",
         "限定玩法",
@@ -100,7 +100,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "各门店认领不同好运体验，用互动与权益带动跨店参与。"
     },
     "inssea": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S01/inssea-v1.webp",
       "keywords": [
         "新春微度假",
         "度假餐酒",
@@ -109,7 +109,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "以度假式餐酒与节庆夜宴，让新春到访从楼内游玩延伸为独立的城市度假体验。"
     },
     "brandPopups": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S01/brandPopups-v1.webp",
       "keywords": [
         "新春文化",
         "城市热点",
@@ -120,7 +120,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
   },
   "S02": {
     "insland": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S02/insland-v1.webp",
       "keywords": [
         "主题市集",
         "艺术花园",
@@ -129,7 +129,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "用可更换的市集内容与艺术场景，制造持续回访的理由。"
     },
     "insClubs": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S02/insClubs-v1.webp",
       "keywords": [
         "门店主理",
         "特色摊位",
@@ -138,7 +138,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "让门店化身市集主理人，以限定体验引导用户回店。"
     },
     "inssea": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S02/inssea-v1.webp",
       "keywords": [
         "春日草坪",
         "度假野餐",
@@ -147,7 +147,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "以草坪、日落与度假餐酒组合春日微度假产品，形成可停留半日的独立目的地。"
     },
     "brandPopups": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S02/brandPopups-v1.webp",
       "keywords": [
         "花鸟文化",
         "城市漫游",
@@ -158,7 +158,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
   },
   "S03": {
     "insland": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S03/insland-v1.webp",
       "keywords": [
         "实体关卡",
         "互动装置",
@@ -167,7 +167,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "将楼内动线变成可挑战的游戏关卡，让用户从观看变成玩家。"
     },
     "insClubs": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S03/insClubs-v1.webp",
       "keywords": [
         "门店关卡",
         "联动积分",
@@ -176,7 +176,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "各门店提供专属挑战与奖励，引导玩家跨店探索。"
     },
     "inssea": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S03/inssea-v1.webp",
       "keywords": [
         "草坪游戏",
         "度假挑战",
@@ -185,7 +185,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "将草坪与泳池周边设计为轻度假游戏场景，让玩乐体验自然衔接餐酒消费。"
     },
     "brandPopups": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S03/brandPopups-v1.webp",
       "keywords": [
         "电玩文化",
         "热点赛事",
@@ -196,7 +196,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
   },
   "S04": {
     "insland": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S04/insland-v1.webp",
       "keywords": [
         "池畔场景",
         "音乐灯光",
@@ -205,7 +205,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "以水感光影和音乐营造可参与的夏夜泳池体验。"
     },
     "insClubs": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S04/insClubs-v1.webp",
       "keywords": [
         "门店派对",
         "夏季限定",
@@ -214,7 +214,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "以门店主题派对接力，将公共空间热度转化为夜间消费。"
     },
     "inssea": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S04/inssea-v1.webp",
       "keywords": [
         "真实泳池",
         "日落派对",
@@ -223,7 +223,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "以实际泳池、草坪和餐酒空间构成夏日度假派对，从日落延续至夜晚。"
     },
     "brandPopups": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S04/brandPopups-v1.webp",
       "keywords": [
         "DJ 大赛",
         "潮流品牌",
@@ -234,7 +234,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
   },
   "S05": {
     "insland": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S05/insland-v1.webp",
       "keywords": [
         "秋日场景",
         "假日动线",
@@ -243,7 +243,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "把秋景转成可逛可拍的城市度假路线，并随节日持续更新。"
     },
     "insClubs": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S05/insClubs-v1.webp",
       "keywords": [
         "主题酒店",
         "假日护照",
@@ -252,7 +252,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "让各门店呈现不同度假风格，以假日玩法推动跨店到访。"
     },
     "inssea": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S05/inssea-v1.webp",
       "keywords": [
         "秋日草坪",
         "露天餐酒",
@@ -261,7 +261,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "把秋日草坪与露天餐酒经营成城市半日度假场景，形成区别于楼内的停留体验。"
     },
     "brandPopups": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S05/brandPopups-v1.webp",
       "keywords": [
         "秋季艺术",
         "城市旅行",
@@ -272,7 +272,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
   },
   "S06": {
     "insland": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S06/insland-v1.webp",
       "keywords": [
         "空间影像",
         "剧情线索",
@@ -281,7 +281,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "让影像与演出推动场景变化，使观众成为故事参与者。"
     },
     "insClubs": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S06/insClubs-v1.webp",
       "keywords": [
         "门店剧场",
         "角色互动",
@@ -290,7 +290,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "各门店化身不同剧情分场，连接成一条可体验的夜间线路。"
     },
     "inssea": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S06/inssea-v1.webp",
       "keywords": [
         "草坪夜宴",
         "户外演艺",
@@ -299,7 +299,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "以度假夜宴与草坪轻演艺形成主题夜场，承接大型演出前后的停留和餐酒体验。"
     },
     "brandPopups": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S06/brandPopups-v1.webp",
       "keywords": [
         "城市戏剧",
         "独立影像",
@@ -310,7 +310,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
   },
   "S07": {
     "insland": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S07/insland-v1.webp",
       "keywords": [
         "幻城主场",
         "年度高光",
@@ -319,7 +319,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "以年度高光和跨年节点打造持续发生的城市夜生活主场。"
     },
     "insClubs": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S07/insClubs-v1.webp",
       "keywords": [
         "盛典分场",
         "音乐联动",
@@ -328,7 +328,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "各门店呈现不同夜生活内容，形成盛典期间的跨店体验。"
     },
     "inssea": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S07/inssea-v1.webp",
       "keywords": [
         "冬季微度假",
         "节庆夜宴",
@@ -337,7 +337,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
       "description": "以季节适配的度假餐酒、夜宴与跨年仪式，打造有别于楼内盛典的夜间目的地。"
     },
     "brandPopups": {
-      "imageSrc": null,
+      "imageSrc": "./campaign-modules/2027/S07/brandPopups-v1.webp",
       "keywords": [
         "时尚艺术",
         "城市夜游",
