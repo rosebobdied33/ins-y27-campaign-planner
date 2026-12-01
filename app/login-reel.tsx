@@ -105,17 +105,18 @@ export function LoginReel({busy,error,onLogin,onResume}:{
         <span className="reel-year-caption" aria-hidden="true">{year}</span>
       </div>
       <span className="reel-edition">{archive?'CAMPAIGN ARCHIVE':'THE CAMPAIGN EDITION'}</span>
+      {!archive&&<button type="button" className="reel-workshop-link" onClick={enter}>Enter Workshop <ArrowUpRight size={15}/></button>}
 
     </header>
 
     <h1 className="reel-greeting" key={year}><span>Hi {year}</span></h1>
 
-    <div className="reel-intro">
+    {archive&&<div className="reel-intro">
       <button type="button" className="reel-enter reel-entry-window" onClick={enter}>
         <span className="reel-entry-kicker">INS LAND / CAMPAIGN PLANNING</span>
         <strong>Enter Workspace</strong><ArrowUpRight size={22} aria-hidden="true"/>
       </button>
-    </div>
+    </div>}
 
     <section ref={stage} className="reel-stage" aria-label="Seven campaign editions"
       onPointerDown={event=>{
@@ -159,7 +160,7 @@ export function LoginReel({busy,error,onLogin,onResume}:{
                   <>
                     <span className="reel-card-code"><span>{item.code} / EDITION</span><span>{year}</span></span>
                     <span className="reel-card-art"/>
-                    <span className="reel-card-title">{item.title}</span>
+                    <span className="reel-card-title">{archive?item.title:<img src={publicAsset('campaign-wordmarks/2027/'+item.code+'-v1.png')} alt={item.title}/>}</span>
                     <span className="reel-paper-imprint">INS LAND <span>ARCHIVE PRINT</span></span>
                   </>}
               </span>
@@ -194,7 +195,7 @@ export function LoginReel({busy,error,onLogin,onResume}:{
     </dialog>
 
     <footer className="reel-footer">
-      <div className="reel-caption" aria-live={playing?'off':'polite'}><span>{edition.code}</span><strong>{edition.title}</strong></div>
+      <div className="reel-caption" aria-live={playing?'off':'polite'}><span>{edition.code}</span>{archive?<strong>{edition.title}</strong>:<img className="reel-art-wordmark" src={publicAsset('campaign-wordmarks/2027/'+edition.code+'-v1.png')} alt={edition.title}/>}</div>
       <div className="reel-slider">
         <input type="range" aria-label="Select campaign edition" min={0} max={scenes.length-1} value={active} aria-valuetext={edition.title}
           onChange={event=>{setPlaying(false);setFlipped(false);setActive(Number(event.target.value));}}/>

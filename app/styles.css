@@ -2681,3 +2681,13 @@ body:has(.project-edit-dialog[open]){overflow:hidden}
 @media(max-width:700px){.showcase-overview,.showcase-modules{height:100%;min-height:0}.showcase-modules>h2 .showcase-art-heading{font-size:clamp(36px,10vw,52px)}}
 @media(min-width:701px){.showcase-card,.showcase-card:nth-child(n){height:365px}.showcase-card-copy{min-height:190px}.showcase-row{padding-top:10px;padding-bottom:24px}.showcase-media{min-height:120px}}
 @media(min-width:701px) and (max-width:1100px){.showcase-card-copy{min-height:225px}}
+/* Showcase-first annual cover. Archive layout is intentionally unchanged. */
+.login-reel[data-year="2027"] .reel-header{position:relative}
+.reel-workshop-link{display:inline-flex;align-items:center;gap:8px;border:1px solid #ffffff30;border-radius:8px;padding:9px 12px;background:#ffffff08;color:#f6e7ef;font:11px Arial,"PingFang SC",sans-serif;letter-spacing:.05em;cursor:pointer}
+.login-reel[data-year="2027"] .reel-edition{margin-left:auto;margin-right:20px}
+.login-reel[data-year="2027"] .reel-greeting{margin-top:clamp(18px,3vh,36px);margin-bottom:clamp(12px,2vh,24px);font-size:clamp(92px,min(17vw,23vh),300px)}
+.login-reel[data-year="2027"] .reel-stage{margin-top:0}
+.reel-art-wordmark{display:block;width:clamp(130px,19vw,270px);height:72px;object-fit:contain;object-position:left center}
+@media(max-width:700px){.login-reel[data-year="2027"] .reel-edition{display:none}.reel-workshop-link{font-size:10px;padding:8px 9px}.login-reel[data-year="2027"] .reel-greeting{font-size:clamp(85px,23vw,145px);margin:30px 0 22px}.reel-art-wordmark{width:160px;height:56px}}
+.login-reel[data-year="2027"] .reel-card-title img{display:block;width:100%;height:100%;max-height:88px;object-fit:contain;object-position:left center}
+.login-reel[data-year="2027"] .reel-card-title{height:23%;display:flex;align-items:center;letter-spacing:0}
