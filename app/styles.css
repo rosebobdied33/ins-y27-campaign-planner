@@ -1,4 +1,9 @@
 @font-face{
+  font-family:"INS Campaign Art";
+  src:url("./fonts/campaign-art-title.woff2") format("woff2");
+  font-style:normal;font-weight:400;font-display:swap;
+}
+@font-face{
   font-family:"Bodoni Moda";
   src:url("./fonts/bodoni-moda-italic.woff2") format("woff2");
   font-style:italic;font-weight:400;font-display:swap;
@@ -2752,3 +2757,10 @@ body:has(.project-edit-dialog[open]){overflow:hidden}
 .timeline-diamond svg{width:50px;height:50px}
 @media(max-width:700px){.login-reel[data-year="2027"]>.reel-footer>.crystal-timeline-ornamental{width:98vw;padding-inline:43px}.crystal-timeline-ornamental .timeline-filigree{left:13px;width:calc(100% - 26px)}.login-reel[data-year="2027"] .crystal-timeline-ornamental .timeline-diamond{width:32px;min-height:44px;top:0}.timeline-diamond svg{width:32px;height:38px}}
 @media(min-width:1101px){.showcase-card,.showcase-card:nth-child(n){height:365px}.showcase-card-copy{min-height:185px;padding:14px 17px 16px}.showcase-media{min-height:130px}.showcase-card h3{margin-bottom:10px}.showcase-module-tags{margin-bottom:10px}.showcase-card-copy .showcase-module-description{font-size:14px;line-height:1.65}.showcase-modules>h2.showcase-modules-heading{margin-top:4px;margin-bottom:10px}.showcase-modules-heading .showcase-art-heading{font-size:46px}}
+
+/* A shared selectable art face for both campaign title locations. */
+.showcase-copy h2,.showcase-modules>h2 .showcase-art-heading{font-family:"INS Campaign Art","PingFang SC","Microsoft YaHei",sans-serif;font-weight:400;font-synthesis:none;letter-spacing:0;gap:0;line-height:1.16}
+.showcase-copy h2{font-size:clamp(52px,5.8vw,90px)}
+.showcase-modules>h2 .showcase-art-heading{font-size:54px}
+.showcase-copy h2:after,.showcase-art-heading:after{opacity:.45;right:15%}
+@media(max-width:700px){.showcase-copy h2{font-size:clamp(48px,13vw,68px)}.showcase-modules>h2 .showcase-art-heading{font-size:46px}}
