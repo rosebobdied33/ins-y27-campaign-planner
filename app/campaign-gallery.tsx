@@ -1,4 +1,6 @@
 'use client';
+import {hasCurrentCampaignArtwork} from './campaign-opening-media';
+import {campaignCopy} from './campaign-showcase';
 import {useRef,type CSSProperties} from 'react';
 import {ArrowLeft,ArrowRight,ArrowUpRight} from 'lucide-react';
 import {durationDays} from '../lib/planner';
@@ -28,11 +30,14 @@ export function CampaignGallery({projects,artwork,activeId,onSelect,openProject,
   useHorizontalWheel(direction=>go(index+direction),visible&&Boolean(project));
   if(!project)return null;
   const palette=campaignTitles[project.id];
-  const image=fullArtwork??artwork[project.id];
+  const current=project.start.startsWith('2027-')?campaignCopy[project.id as keyof typeof campaignCopy]:undefined;
+  const displayName=current?.name??project.name;
+  const image=current&&!hasCurrentCampaignArtwork(project.id)?undefined:fullArtwork??artwork[project.id];
   const window=weekdayWindows([project])[0];
   const neighbors=[{item:items[index-1],offset:-1},{item:items[index+1],offset:1}];
   const days=durationDays(project.start,project.end);
-  const brief=campaignBrief(project);
+  const savedBrief=campaignBrief(current?{id:project.id}:project);
+  const brief=current?{...savedBrief,positioning:current.slogan,keywords:current.keywords}:savedBrief;
   const keywords=brief?.keywords.map(value=>value.trim()).filter(Boolean)??[];
   return <section className="campaign-gallery edition-screening" aria-labelledby="campaign-gallery-title"
     onKeyDown={event=>{
@@ -50,17 +55,17 @@ export function CampaignGallery({projects,artwork,activeId,onSelect,openProject,
         const distance=e.clientX-swipe.current;swipe.current=null;
         if(Math.abs(distance)>35)go(index+(distance<0?1:-1));
       }}>
-      {image?<img key={project.id} src={image} alt={project.name+' 项目封面'} width={1920} height={1080} decoding="async"/>:
+      {image?<img key={project.id} src={image} alt={displayName+' 项目封面'} width={1920} height={1080} decoding="async"/>:
         <div className="edition-screen-fallback" aria-hidden="true">{project.code}</div>}
     </div>
-    {neighbors.map(({item,offset})=>item&&artwork[item.id]&&<button key={item.id} className="screening-neighbor" data-side={offset<0?'previous':'next'}
-      aria-label={'预览 '+item.name} onClick={()=>go(index+offset)}>
+    {neighbors.map(({item,offset})=>item&&(!item.start.startsWith('2027-')||hasCurrentCampaignArtwork(item.id))&&artwork[item.id]&&<button key={item.id} className="screening-neighbor" data-side={offset<0?'previous':'next'}
+      aria-label={'预览 '+(item.start.startsWith('2027-')?campaignCopy[item.id as keyof typeof campaignCopy]?.name??item.name:item.name)} onClick={()=>go(index+offset)}>
       <img src={artwork[item.id]} alt="" width={1920} height={1080} decoding="async"/>
     </button>)}
     </div>
     <div className="edition-screen-guide">
       <div className="edition-screen-index"><span id="campaign-gallery-title">S 级场景档案</span><small>{String(index+1).padStart(2,'0')} / {String(items.length).padStart(2,'0')}</small></div>
-      <div className="edition-screen-text" aria-live="polite"><small>{project.code} / {project.status}</small><p lang="en">{palette.title}</p><h2 className="screening-chinese-title">{project.name||'未命名项目'}</h2></div>
+      <div className="edition-screen-text" aria-live="polite"><small>{project.code} / {project.status}</small><p lang="en">{palette.title}</p><h2 className="screening-chinese-title">{displayName||'未命名项目'}</h2></div>
       <p className="screening-positioning">{brief?.positioning.trim()||'主题定位待补充'}</p>
       <div className="screening-store-direction" aria-live="polite">
         <span>STORE CREATIVE DIRECTION</span>
@@ -69,8 +74,8 @@ export function CampaignGallery({projects,artwork,activeId,onSelect,openProject,
       </div>
       <div className="screening-editorial" aria-live="polite">
         <dl>
-          <div className="screening-direction"><dt lang="en">PRIMARY DIRECTION</dt><dd>{brief?.direction.trim()||'待补充'}</dd></div>
-          <div className="screening-difference"><dt lang="en">KEY DIFFERENCE</dt><dd>{brief?.difference.trim()||'待补充'}</dd></div>
+          <div className="screening-direction"><dt lang="en">PRIMARY DIRECTION</dt><dd>{brief?.direction?.trim()||'待补充'}</dd></div>
+          <div className="screening-difference"><dt lang="en">KEY DIFFERENCE</dt><dd>{brief?.difference?.trim()||'待补充'}</dd></div>
         </dl>
         {keywords.length>0&&<ul aria-label="内容关键词">{keywords.map((word,i)=><li key={i}>{word}</li>)}</ul>}
       </div>
@@ -104,17 +109,17 @@ export function CampaignGallery({projects,artwork,activeId,onSelect,openProject,
     <div className="edition-screen-rail" aria-label="跳转到项目封面">
       {items.map((item,i)=><button type="button" key={item.id} aria-pressed={index===i}
         style={{'--edition-swatch':campaignTitles[item.id].glow} as CSSProperties}
-        aria-label={'浏览 '+item.name} onClick={()=>go(i)}>{item.code}</button>)}
+        aria-label={'浏览 '+(item.start.startsWith('2027-')?campaignCopy[item.id as keyof typeof campaignCopy]?.name??item.name:item.name)} onClick={()=>go(i)}>{item.code}</button>)}
     </div>
   </section>;
 }
 
 export const campaignTitles:Record<string,{title:string;glow:string;wash:string;cover:readonly [string,string,string]}>={
-  S01:{title:'INS LUCKY TOWN',glow:'#f3bb93',wash:'#b19acc',cover:['#342039','#8c536e','#efbda4']},
-  S02:{title:'Spring Market',glow:'#f5a5b8',wash:'#73b5aa',cover:['#203436','#557370','#d8a6be']},
-  S03:{title:'Game World 4',glow:'#f481cb',wash:'#ad80c9',cover:['#302039','#793e77','#d998d6']},
-  S04:{title:'Summer Pool',glow:'#b7ebf7',wash:'#73abd9',cover:['#213047','#4d6687','#b1d4ec']},
-  S05:{title:'Rockwood',glow:'#fbbb72',wash:'#dc8868',cover:['#3a2531','#865152','#e7ad87']},
-  S06:{title:'Misty Theatre',glow:'#ee8eb1',wash:'#a78bb8',cover:['#342035','#753854','#ed9fba']},
-  S07:{title:'Winter Museum',glow:'#edca91',wash:'#81a49e',cover:['#272b38','#6b454d','#e4c2a5']},
+  S01:{title:campaignCopy.S01.title,glow:'#f3bb93',wash:'#b19acc',cover:['#342039','#8c536e','#efbda4']},
+  S02:{title:campaignCopy.S02.title,glow:'#f5a5b8',wash:'#73b5aa',cover:['#203436','#557370','#d8a6be']},
+  S03:{title:campaignCopy.S03.title,glow:'#f481cb',wash:'#ad80c9',cover:['#302039','#793e77','#d998d6']},
+  S04:{title:campaignCopy.S04.title,glow:'#b7ebf7',wash:'#73abd9',cover:['#213047','#4d6687','#b1d4ec']},
+  S05:{title:campaignCopy.S05.title,glow:'#fbbb72',wash:'#dc8868',cover:['#3a2531','#865152','#e7ad87']},
+  S06:{title:campaignCopy.S06.title,glow:'#ee8eb1',wash:'#a78bb8',cover:['#342035','#753854','#ed9fba']},
+  S07:{title:campaignCopy.S07.title,glow:'#edca91',wash:'#81a49e',cover:['#272b38','#6b454d','#e4c2a5']},
 };

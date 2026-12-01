@@ -1,3 +1,4 @@
+import {campaignCopy,type CampaignCode} from '../app/campaign-showcase';
 import {z} from 'zod';
 
 export const briefLimits={positioning:36,direction:24,difference:48,keyword:12,keywordCount:3,storeTitle:24,storeDirection:80} as const;
@@ -56,16 +57,18 @@ const suggestions:Readonly<Partial<Record<string,PlanningBrief>>>={
     storeTitle:'世界戏剧之夜',storeDirection:'各门店化身不同国家与风格的剧场，呈现沉浸式演绎。',
   },
   S07:{
-    positioning:'把冬日的奇想收藏进一座博物馆。',
-    direction:'艺术展陈 × 节庆体验',
-    difference:'从常规节庆装饰，转向可参观、可探索的展览世界。',
-    keywords:['主题藏品','互动展陈','跨年事件'],
-    storeTitle:'全楼奇妙博物馆',storeDirection:'各门店化身独立展馆，打造专属镇馆藏品与互动展览。',
+    positioning:'让每一种夜生活，都在这座幻城里登场。',
+    direction:'年度盛典 × 多元夜生活',
+    difference:'以年度高光与跨年节点串联全楼夜生活体验。',
+    keywords:['年度盛典','多元夜生活','全城跨年'],
+    storeTitle:'全楼盛典接力',storeDirection:'各门店呈现不同夜生活内容，形成盛典期间的跨店体验。',
   },
 };
 
 export function campaignBrief(project:{id:string;planningBrief?:PlanningBrief|null}) {
-  const suggested=suggestions[project.id];
+  const base=suggestions[project.id];
+  const copy=campaignCopy[project.id as CampaignCode];
+  const suggested=base&&copy?{...base,positioning:copy.slogan,keywords:copy.keywords}:base;
   const saved=project.planningBrief;
   if(!suggested)return saved??undefined;
   // Older saved briefs predate the store-direction fields. Merge defaults so

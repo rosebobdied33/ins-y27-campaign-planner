@@ -4,6 +4,7 @@ import {ArrowDown,ArrowLeft,ArrowRight,ArrowUpRight,Pause,Play,X} from 'lucide-r
 import {durationDays} from '../lib/planner';
 import {loginEditions,type EditionYear} from './login-editions';
 import {ArchiveMotion,archiveMotion} from './archive-motion';
+import {hasCurrentCampaignArtwork} from './campaign-opening-media';
 import {CampaignOpening} from './campaign-opening';
 import {useHorizontalWheel} from './use-horizontal-wheel';
 import {DreamscapeWorld,useDreamscapeNavigation} from './dreamscape-world';
@@ -89,7 +90,7 @@ export function LoginReel({busy,error,onLogin,onResume}:{
   return <div className="opening-chapters"><main ref={home} className="login-reel" data-year={year} data-suspended={!world.atHome||open||flipped||!!opening} data-opening={!!opening} style={{
     '--scene-glow':edition.glow,'--scene-wash':edition.wash,'--scene-deep':edition.deep,
     '--scene-x':(active%3)*50+'%','--scene-y':Math.floor(active/3)*50+'%',
-    ...(!archive&&image?{'--reel-image':'url('+image+')'}:{}),
+    ...(!archive&&image&&hasCurrentCampaignArtwork(edition.code)?{'--reel-image':'url('+image+')'}:{'--reel-image':'none'}),
     ...(edition.poster?{'--scene-poster':'url('+publicAsset(edition.poster)+')'}:{}),
   } as CSSProperties} lang="en">
     <div className="reel-atmosphere" aria-hidden="true"/>
@@ -138,6 +139,7 @@ export function LoginReel({busy,error,onLogin,onResume}:{
             style={{
               '--slot':relative,'--distance':Math.abs(relative),
               '--tile-x':(index%3)*50+'%','--tile-y':Math.floor(index/3)*50+'%',
+              ...(!archive&&!hasCurrentCampaignArtwork(item.code)?{'--reel-image':'none'}:{}),
               '--card-glow':item.glow,'--card-wash':item.wash,'--card-deep':item.deep,
             } as CSSProperties}
             onClick={event=>{

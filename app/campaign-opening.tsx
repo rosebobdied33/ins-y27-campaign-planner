@@ -3,11 +3,10 @@
 import {useEffect,useLayoutEffect,useRef,useState,type CSSProperties,type ReactNode,type RefObject} from 'react';
 import {ArrowLeft,ArrowRight,ArrowUpRight,X} from 'lucide-react';
 import {durationDays} from '../lib/planner';
-import {campaignBrief} from '../lib/planning-brief';
 import {loginEditions} from './login-editions';
-import {campaignShowcase,showcaseModules,type CampaignCode} from './campaign-showcase';
+import {campaignShowcase,campaignCopy,showcaseModules,type CampaignCode} from './campaign-showcase';
 import {CampaignTimeline} from './campaign-timeline';
-import {openingMedia} from './campaign-opening-media';
+import {openingMedia,hasCurrentCampaignArtwork} from './campaign-opening-media';
 
 const editions=loginEditions[2027];
 const pageTurnMs=240;
@@ -16,32 +15,37 @@ const openingMs=540;
 const reduced=()=>window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const decodedPosters=new Map<string,Promise<string|null>>();
+const posterImages=new Map<string,HTMLImageElement>();
 
 function preparePoster(index:number) {
+  if(!hasCurrentCampaignArtwork(editions[index]?.code))return Promise.resolve(null);
   const original=openingMedia[editions[index]?.code]?.stillImage;
   if(!original)return Promise.resolve(null);
   const mobile=window.innerWidth<=700;
-  const width=mobile?window.innerWidth*.8:Math.min(window.innerWidth-48,(window.innerHeight-48)*16/9)*.8;
+  const width=mobile?window.innerWidth*.94:Math.min(window.innerWidth*.96,1600)*.65;
   const pixels=width*Math.min(window.devicePixelRatio||1,2);
   const size=pixels<=1024?1024:pixels<=1600?1600:2560;
   const src=original.replace(/cover\.webp(?=\?|$)/, `cover-${size}.webp`);
   const cached=decodedPosters.get(src);
   if(cached)return cached;
   const img=new Image();
+  img.fetchPriority='high';
   img.src=src;
-  const decoded=img.decode().then(()=>src,()=>{
-    decodedPosters.delete(src);
-    return null;
+  const decoded=img.decode().then(()=>{posterImages.set(src,img);return src;},async()=>{
+    // A sparse workspace or an older release may only contain the original.
+    img.src=original;
+    try{await img.decode();posterImages.set(original,img);return original;}
+    catch{decodedPosters.delete(src);return null;}
   });
   decodedPosters.set(src,decoded);
   return decoded;
 }
 
-function OpeningPoster({index,modules,onExplore,onBack}:{index:number;modules:boolean;onExplore:()=>void;onBack:()=>void}) {
+function OpeningPoster({index,src,modules,onExplore,onBack}:{index:number;src:string|null;modules:boolean;onExplore:()=>void;onBack:()=>void}) {
   const edition=editions[index];
-  const brief=campaignBrief({id:edition.code});
+  const copy=campaignCopy[edition.code as CampaignCode];
   const [kvFailed,setKvFailed]=useState(false);
-  const kv=openingMedia[edition.code]?.stillImage;
+  const kv=src;
   useEffect(()=>setKvFailed(false),[index]);
   const [sample,setSample]=useState<{src:string;deep:string;accent:string}|null>(null);
   function sampleArtwork(image:HTMLImageElement) {
@@ -68,19 +72,19 @@ function OpeningPoster({index,modules,onExplore,onBack}:{index:number;modules:bo
     <div className="showcase-atmosphere" aria-hidden="true">{kv&&!kvFailed&&<img src={kv} alt="" onLoad={event=>sampleArtwork(event.currentTarget)}/>}</div>
     {modules?<section className="showcase-modules" key="modules">
       <button className="showcase-link" onClick={onBack}>← CAMPAIGN OVERVIEW</button>
-      <h2>{edition.name} <span>Four Experience Modules</span></h2>
+      <h2 className="showcase-modules-heading"><span className="showcase-art-heading" aria-label={edition.name}>{Array.from(edition.name).map((char,i)=><span key={i} aria-hidden="true" className={/\d/.test(char)?"showcase-title-digit":undefined}>{char}</span>)}</span><span className="showcase-modules-subtitle">Four Experience Modules</span></h2>
       <div className="showcase-row">{showcaseModules.map((module,i)=>{
         const content=campaignShowcase[edition.code as CampaignCode][module.key];
         return <article className="showcase-card" key={module.key} aria-label={module.name}>
-          <div className="showcase-media"><span>{String(i+1).padStart(2,'0')}</span>{content.imageSrc?<img src={content.imageSrc} alt={module.name} onError={e=>{e.currentTarget.hidden=true;}}/>:<small>IMAGE / 待完善</small>}</div>
-          <div className="showcase-card-copy"><h3>{module.name}</h3><p>{content.keywords.length?content.keywords.join(' · '):'待完善 · 待完善'}</p><p>{content.description||'内容待完善'}</p></div>
+          <div className="showcase-media"><span>{String(i+1).padStart(2,'0')}</span>{content.imageSrc?<img src={content.imageSrc} alt={module.name} onError={e=>{e.currentTarget.hidden=true;}}/>:<small>图片待补充 / IMAGE RESERVED</small>}</div>
+          <div className="showcase-card-copy"><h3>{module.name}</h3><ul className="showcase-module-tags" aria-label="创意关键词">{(content.keywords.length?content.keywords:['待完善']).map(keyword=><li key={keyword}>{keyword}</li>)}</ul><p className="showcase-module-description">{content.description||'内容待完善'}</p></div>
         </article>;
       })}</div>
     </section>:<section className="showcase-overview" key="overview">
-      <div className={"showcase-kv"+(kv&&!kvFailed?" has-artwork":"")} >{kv&&!kvFailed?<img src={kv} alt={edition.name+" 主 KV"} onError={()=>setKvFailed(true)}/>:<><span>MAIN KV / 16:9</span><small>图片待完善</small></>}</div>
-      <div className="showcase-copy"><small>{edition.code} / 2027</small><h2 aria-label={edition.name}>{Array.from(edition.name).map((char,i)=><span key={i} aria-hidden="true">{char}</span>)}</h2><p className="showcase-english">{edition.title}</p>
+      <div className={"showcase-kv"+(kv&&!kvFailed?" has-artwork":"")} >{kv&&!kvFailed?<img src={kv} decoding="sync" fetchPriority="high" alt={edition.name+" 主 KV"} onError={()=>setKvFailed(true)}/>:<><span>MAIN KV / 16:9</span><small>主题 KV 待更新</small></>}</div>
+      <div className="showcase-copy"><small>{edition.code} / 2027</small><h2 aria-label={edition.name}>{Array.from(edition.name).map((char,i)=><span key={i} className={/\d/.test(char)?"showcase-title-digit":undefined} aria-hidden="true">{char}</span>)}</h2><p className="showcase-english">{edition.title}</p>
         <p className="showcase-date">{edition.start.replaceAll('-','.')} — {edition.end.replaceAll('-','.')} / {durationDays(edition.start,edition.end)} DAYS</p>
-        <p className="showcase-slogan">{brief?.positioning||'待完善'}</p><p className="showcase-keywords">{brief?.keywords.slice(0,3).join(' · ')||'待完善'}</p>
+        <p className="showcase-slogan">{copy.slogan}</p><p className="showcase-keywords">{copy.keywords.join(' · ')}</p>
         <button className="showcase-link" onClick={onExplore}>EXPLORE FOUR MODULES →</button>
       </div>
     </section>}
@@ -119,6 +123,8 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
 
   useEffect(()=>{
     void preparePoster(index);
+    if(index>0)void preparePoster(index-1);
+    if(index+1<editions.length)void preparePoster(index+1);
   },[index]);
 
   useEffect(()=>{
@@ -264,7 +270,7 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
   const front=editions[focusIndex];
   const poster=(posterIndex:number,classes:string):ReactNode=>
     <div key={posterIndex} className={classes} style={{'--opening-slip':direction*100+'%'} as CSSProperties}>
-      <OpeningPoster index={posterIndex} modules={modules} onExplore={()=>setModules(true)} onBack={()=>setModules(false)}/>
+      <OpeningPoster index={posterIndex} src={stills[posterIndex]??null} modules={modules} onExplore={()=>setModules(true)} onBack={()=>setModules(false)}/>
     </div>;
 
   return <dialog ref={dialog} className="campaign-opening" aria-label={editions[index].name} lang="zh-CN"
@@ -303,7 +309,7 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
         <div className="opening-front reel-paper-front" aria-hidden="true" style={{
           '--tile-x':focusIndex%3*50+'%','--tile-y':Math.floor(focusIndex/3)*50+'%',
           '--card-glow':front.glow,'--card-deep':front.deep,'--card-wash':front.wash,
-          ...(image?{'--reel-image':'url('+image+')'}:{}),
+          ...(image&&hasCurrentCampaignArtwork(front.code)?{'--reel-image':'url('+image+')'}:{'--reel-image':'none'}),
         } as CSSProperties}>
           <span className="reel-card-code"><span>{front.code} / EDITION</span><span>2027</span></span>
           <span className="reel-card-art"/>

@@ -2677,3 +2677,37 @@ body:has(.project-edit-dialog[open]){overflow:hidden}
 .campaign-opening .crystal-timeline strong{font:10px Arial,"PingFang SC",sans-serif}
 .campaign-opening .crystal-timeline button[aria-pressed=true]{color:#fff}
 @media(max-width:700px){.campaign-opening .opening-frame{height:90dvh}.showcase{padding:60px 18px 105px}.showcase-topline{padding-left:16px;font-size:8px;gap:8px}.showcase-topline>span:last-child{display:none}.showcase-row{gap:22px}.showcase-card,.showcase-card:nth-child(n){height:auto}.campaign-opening .opening-navigation{left:12px;right:12px;gap:2px}.campaign-opening .crystal-timeline strong{display:none}.campaign-opening .crystal-timeline i{width:17px;height:31px}.showcase-kv{margin-top:0}}
+/* Editorial copy fit: full module descriptions and longer official titles. */
+.showcase-card-copy{min-height:158px;display:flex;flex-direction:column}
+.showcase-card-copy p{line-height:1.65}
+.showcase-card-copy p:last-child{margin-top:auto;padding-top:10px;min-height:64px}
+.showcase-card,.showcase-card:nth-child(n){height:clamp(350px,43vh,420px)}
+.showcase .showcase-english{font-size:clamp(19px,2vw,32px);letter-spacing:-.025em;overflow-wrap:normal;line-height:1.15}
+.showcase-copy h2 span:last-child:not(:first-child){font-variant-numeric:lining-nums}
+@media(max-width:1000px) and (min-width:701px){.showcase-card-copy{padding-inline:12px;min-height:190px}.showcase-card-copy p{font-size:11px}.showcase-card,.showcase-card:nth-child(n){height:430px}}
+@media(max-width:700px){.showcase-card,.showcase-card:nth-child(n){height:auto}.showcase-card-copy{min-height:155px}.showcase-card-copy p{font-size:13px}.showcase .showcase-english{font-size:clamp(19px,6vw,28px)}}
+.showcase-copy h2 .showcase-title-digit{font-size:.78em;align-self:baseline;margin-left:.04em;letter-spacing:0}
+/* Readable module copy: outlined keywords and a clear description hierarchy. */
+.showcase-card-copy{min-height:190px;gap:0}
+.showcase-card h3{margin-bottom:14px}
+.showcase-module-tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0;list-style:none;text-shadow:none}
+.showcase-module-tags li{border:1px solid #ffffff55;border-radius:5px;background:#ffffff0a;padding:4px 7px;color:#fff;font:400 11px/1.45 Arial,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;white-space:nowrap;letter-spacing:.02em}
+.showcase-card-copy .showcase-module-description{font-size:14px;line-height:1.75;color:#fff;font-weight:400;margin:0!important;padding:12px 0 0!important;min-height:0;border-top:1px solid #ffffff30;text-wrap:pretty}
+.showcase-card,.showcase-card:nth-child(n){height:clamp(390px,48vh,450px)}
+@media(max-width:1100px) and (min-width:701px){.showcase-card-copy{min-height:235px;padding-inline:12px}.showcase-module-tags{gap:5px}.showcase-module-tags li{padding:3px 5px;font-size:11px}.showcase-card,.showcase-card:nth-child(n){height:470px}.showcase-card-copy .showcase-module-description{font-size:13px;line-height:1.7}}
+@media(max-width:700px){.showcase-card,.showcase-card:nth-child(n){height:auto}.showcase-card-copy{min-height:0;padding:20px}.showcase-module-tags li{font-size:12px;padding:5px 8px}.showcase-card-copy .showcase-module-description{font-size:15px;line-height:1.8}}
+/* Shared art direction for the campaign title on both showcase layers. */
+.showcase-copy h2,.showcase-art-heading{font-family:"Songti SC",STSong,"Noto Serif CJK SC",SimSun,serif;font-weight:700;font-size:clamp(46px,5.2vw,84px);line-height:1.22;letter-spacing:-.065em;color:#fff;display:flex;align-items:baseline;white-space:nowrap;text-shadow:0 2px 16px #0002}
+.showcase-copy h2{margin:14px 0 6px -3px}
+.showcase-copy h2>span,.showcase-art-heading>span{position:relative;display:inline-block}
+.showcase-copy h2>span:nth-child(2),.showcase-art-heading>span:nth-child(2){color:var(--show-glow)}
+.showcase-copy h2>span:nth-child(2):after,.showcase-art-heading>span:nth-child(2):after{content:"";position:absolute;left:15%;right:8%;bottom:-.04em;height:1px;background:currentColor;opacity:.7}
+.showcase .showcase-english{font-family:"Bodoni Moda",Didot,Baskerville,Georgia,serif;font-size:clamp(22px,2.2vw,35px);font-style:italic;line-height:1.2;letter-spacing:-.035em;color:#ffffffe0}
+.showcase-modules>h2.showcase-modules-heading{display:flex;align-items:baseline;gap:22px;margin:8px 0 22px;flex-wrap:wrap}
+.showcase-modules-heading .showcase-art-heading{font-size:clamp(34px,3.5vw,56px);margin:0}
+.showcase-modules-heading .showcase-art-heading>span{margin:0;font:inherit;color:inherit}
+.showcase-modules-heading .showcase-art-heading>span:nth-child(2){color:var(--show-glow)}
+.showcase-modules-heading .showcase-modules-subtitle{font:italic 400 clamp(16px,1.7vw,25px)/1.2 "Bodoni Moda",Didot,Georgia,serif;color:#ffffffb8;margin:0;letter-spacing:-.02em}
+.showcase-art-heading .showcase-title-digit{font-size:.78em!important;letter-spacing:0;margin-left:.05em!important}
+@media(max-width:1100px) and (min-width:701px){.showcase-copy h2{font-size:5.1vw}.showcase-modules>h2.showcase-modules-heading{margin-bottom:14px}}
+@media(max-width:700px){.showcase-copy h2{font-size:clamp(43px,12vw,64px)}.showcase-modules-heading .showcase-art-heading{font-size:clamp(36px,10vw,52px)}.showcase-modules>h2.showcase-modules-heading{gap:10px;flex-direction:column;margin:12px 0 24px}.showcase-modules-heading .showcase-modules-subtitle{font-size:19px}}
