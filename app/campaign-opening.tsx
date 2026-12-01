@@ -1,10 +1,12 @@
 'use client';
 
 import {useEffect,useLayoutEffect,useRef,useState,type CSSProperties,type ReactNode,type RefObject} from 'react';
-import {ArrowLeft,ArrowRight,ArrowUpRight,Pause,Play,X} from 'lucide-react';
+import {ArrowLeft,ArrowRight,ArrowUpRight,X} from 'lucide-react';
 import {durationDays} from '../lib/planner';
 import {campaignBrief} from '../lib/planning-brief';
 import {loginEditions} from './login-editions';
+import {campaignShowcase,showcaseModules,type CampaignCode} from './campaign-showcase';
+import {CampaignTimeline} from './campaign-timeline';
 import {openingMedia} from './campaign-opening-media';
 
 const editions=loginEditions[2027];
@@ -35,69 +37,53 @@ function preparePoster(index:number) {
   return decoded;
 }
 
-function OpeningPoster({index,play,src,atlas}:{index:number;play:boolean;src:string|null;atlas:string}) {
+function OpeningPoster({index,modules,onExplore,onBack}:{index:number;modules:boolean;onExplore:()=>void;onBack:()=>void}) {
   const edition=editions[index];
   const brief=campaignBrief({id:edition.code});
-  const media=openingMedia[edition.code];
-  const [ready,setReady]=useState(false);
-  const [paused,setPaused]=useState(false);
-  const [failed,setFailed]=useState(false);
-  const [stillVisible,setStillVisible]=useState(true);
-  const [motion,setMotion]=useState(false);
-  const video=useRef<HTMLVideoElement>(null);
-  const enabled=!!(media?.videoEnabled&&(media.videoMp4||media.videoWebm));
-  useEffect(()=>{
-    const preference=window.matchMedia('(prefers-reduced-motion: reduce)');
-    const update=()=>setMotion(!preference.matches);
-    update();
-    preference.addEventListener('change',update);
-    return ()=>preference.removeEventListener('change',update);
-  },[]);
-  useEffect(()=>{
-    const player=video.current;
-    if(!player)return;
-    let current=true;
-    if(play&&motion&&!paused&&!failed) {
-      void player.play().catch(()=>{
-        if(current){setReady(false);setPaused(true);}
-      });
-    }else {
-      player.pause();
-      setReady(false);
-    }
-    return ()=>{current=false;player.pause();};
-  },[play,motion,paused,failed]);
-  return <article className="opening-poster" style={{
-    '--opening-deep':media?.shade??edition.deep,'--opening-wash':edition.wash,
-    '--opening-ink':edition.glow,'--opening-video-inset':media?.videoInset??'0',
-  } as CSSProperties}>
-    <div className="opening-art">
-      {src&&stillVisible?<img src={src} alt="" draggable={false} onError={()=>setStillVisible(false)}/>:
-        atlas&&<div className="opening-atlas" style={{backgroundImage:`url(${atlas})`,
-          backgroundPosition:`${index%3*50}% ${Math.floor(index/3)*50}%`}}/>}
-      {enabled&&play&&motion&&<video ref={video} muted loop playsInline preload="none"
-        className={ready&&!paused?'is-playing':undefined}
-        onPlaying={()=>setReady(true)} onError={()=>{setReady(false);setFailed(true);}}>
-        {media?.videoMp4&&<source src={media.videoMp4} type="video/mp4"/>}
-        {media?.videoWebm&&<source src={media.videoWebm} type="video/webm"/>}
-      </video>}
-    </div>
-    <div className="opening-copy">
-      <div className="opening-code">{edition.code} / 2027</div>
-      <h2 className="opening-title">{edition.name}</h2>
-      <div className="opening-dates">{edition.start.replaceAll('-','.')} — {edition.end.startsWith('2027-')?edition.end.slice(5).replace('-','.'):edition.end.replaceAll('-','.')} <span>/ {durationDays(edition.start,edition.end)} DAYS</span></div>
-      <p className="opening-direction">{brief?.direction}</p>
-      <p className="opening-slogan">{brief?.positioning}</p>
-      <p className="opening-difference">{brief?.difference}</p>
-      {brief?.storeTitle&&<section className="opening-store">
-        <p lang="en">STORE CREATIVE DIRECTION</p>
-        <h3>{brief.storeTitle}</h3>
-        <p>{brief.storeDirection}</p>
-      </section>}
-      <ul className="opening-keywords">{brief?.keywords.map(keyword=><li key={keyword}>{keyword}</li>)}</ul>
-    </div>
-    {enabled&&play&&motion&&!failed&&<button type="button" className="opening-play" onClick={()=>setPaused(value=>!value)}
-      aria-label={paused?'播放动态画面':'暂停动态画面'}>{paused?<Play size={17}/>:<Pause size={17}/>}</button>}
+  const [kvFailed,setKvFailed]=useState(false);
+  const kv=openingMedia[edition.code]?.stillImage;
+  useEffect(()=>setKvFailed(false),[index]);
+  const [sample,setSample]=useState<{src:string;deep:string;accent:string}|null>(null);
+  function sampleArtwork(image:HTMLImageElement) {
+    try {
+      const canvas=document.createElement('canvas');canvas.width=32;canvas.height=24;
+      const context=canvas.getContext('2d');if(!context)return;
+      context.drawImage(image,0,0,32,24);
+      const pixels=context.getImageData(0,0,32,24).data;
+      let r=0,g=0,b=0,total=0;let accent=[220,220,220],best=-1;
+      for(let i=0;i<pixels.length;i+=4){
+        const red=pixels[i],green=pixels[i+1],blue=pixels[i+2];
+        r+=red;g+=green;b+=blue;total++;
+        const hi=Math.max(red,green,blue),lo=Math.min(red,green,blue);
+        const score=(hi-lo)*(1-Math.abs((hi+lo)/2-155)/255);
+        if(score>best){best=score;accent=[red,green,blue];}
+      }
+      const rgb=(values:number[])=>'rgb('+values.map(v=>Math.round(v)).join(' ')+')';
+      setSample({src:kv!,deep:rgb([r/total,g/total,b/total]),accent:rgb(accent.map(v=>v*.5+127.5))});
+    }catch{/* The existing palette remains available when image sampling is unavailable. */}
+  }
+  const sampled=sample?.src===kv?sample:null;
+
+  return <article className="showcase" style={{'--show-deep':edition.deep,'--show-wash':edition.wash,'--show-glow':sampled?.accent??edition.glow,'--show-sampled':sampled?.deep??edition.deep} as CSSProperties}>
+    <div className="showcase-atmosphere" aria-hidden="true">{kv&&!kvFailed&&<img src={kv} alt="" onLoad={event=>sampleArtwork(event.currentTarget)}/>}</div>
+    {modules?<section className="showcase-modules" key="modules">
+      <button className="showcase-link" onClick={onBack}>← CAMPAIGN OVERVIEW</button>
+      <h2>{edition.name} <span>Four Experience Modules</span></h2>
+      <div className="showcase-row">{showcaseModules.map((module,i)=>{
+        const content=campaignShowcase[edition.code as CampaignCode][module.key];
+        return <article className="showcase-card" key={module.key} aria-label={module.name}>
+          <div className="showcase-media"><span>{String(i+1).padStart(2,'0')}</span>{content.imageSrc?<img src={content.imageSrc} alt={module.name} onError={e=>{e.currentTarget.hidden=true;}}/>:<small>IMAGE / 待完善</small>}</div>
+          <div className="showcase-card-copy"><h3>{module.name}</h3><p>{content.keywords.length?content.keywords.join(' · '):'待完善 · 待完善'}</p><p>{content.description||'内容待完善'}</p></div>
+        </article>;
+      })}</div>
+    </section>:<section className="showcase-overview" key="overview">
+      <div className={"showcase-kv"+(kv&&!kvFailed?" has-artwork":"")} >{kv&&!kvFailed?<img src={kv} alt={edition.name+" 主 KV"} onError={()=>setKvFailed(true)}/>:<><span>MAIN KV / 16:9</span><small>图片待完善</small></>}</div>
+      <div className="showcase-copy"><small>{edition.code} / 2027</small><h2 aria-label={edition.name}>{Array.from(edition.name).map((char,i)=><span key={i} aria-hidden="true">{char}</span>)}</h2><p className="showcase-english">{edition.title}</p>
+        <p className="showcase-date">{edition.start.replaceAll('-','.')} — {edition.end.replaceAll('-','.')} / {durationDays(edition.start,edition.end)} DAYS</p>
+        <p className="showcase-slogan">{brief?.positioning||'待完善'}</p><p className="showcase-keywords">{brief?.keywords.slice(0,3).join(' · ')||'待完善'}</p>
+        <button className="showcase-link" onClick={onExplore}>EXPLORE FOUR MODULES →</button>
+      </div>
+    </section>}
   </article>;
 }
 
@@ -113,6 +99,7 @@ type OpeningProps={
 };
 
 export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWorkshop}:OpeningProps) {
+  const [modules,setModules]=useState(false);
   const dialog=useRef<HTMLDialogElement>(null);
   const frame=useRef<HTMLDivElement>(null);
   const flip=useRef<HTMLDivElement>(null);
@@ -155,6 +142,7 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
     element.showModal();
     const overflow=document.body.style.overflow;
     document.body.style.overflow='hidden';
+    setModules(false);
     changePhase('opening');
     setFocusIndex(index);
     const origin=request.origin.getBoundingClientRect();
@@ -201,6 +189,7 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
       setPrevious(reduced()?null:index);
       setFocusIndex(next);
       changePhase('switching');
+      setModules(false);
       onIndex(next);
       switchTimer.current=window.setTimeout(()=>{
         setPrevious(null);
@@ -248,6 +237,7 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
     const wheel=(event:WheelEvent)=>{
       // The mobile copy scrolls independently of gestures on the artwork.
       if(window.innerWidth<=700&&event.target instanceof Element&&event.target.closest('.opening-copy'))return;
+      if(event.target instanceof Element&&event.target.closest('.showcase'))return;
       event.preventDefault();
       const now=event.timeStamp;
       const horizontal=Math.abs(event.deltaX)>Math.abs(event.deltaY);
@@ -272,9 +262,9 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
   const touch=useRef<{x:number;y:number}|null>(null);
   const suppressClick=useRef(0);
   const front=editions[focusIndex];
-  const poster=(posterIndex:number,classes:string,play:boolean):ReactNode=>
+  const poster=(posterIndex:number,classes:string):ReactNode=>
     <div key={posterIndex} className={classes} style={{'--opening-slip':direction*100+'%'} as CSSProperties}>
-      <OpeningPoster index={posterIndex} play={play} src={stills[posterIndex]??null} atlas={image}/>
+      <OpeningPoster index={posterIndex} modules={modules} onExplore={()=>setModules(true)} onBack={()=>setModules(false)}/>
     </div>;
 
   return <dialog ref={dialog} className="campaign-opening" aria-label={editions[index].name} lang="zh-CN"
@@ -289,11 +279,10 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
     }}
     onClick={event=>{
       if(event.button!==0||performance.now()<=suppressClick.current||!(event.target instanceof Element)||event.target.closest('button'))return;
-      if(event.target.closest('.opening-back'))step(1);
-      else close();
+      if(event.target===event.currentTarget)close();
     }}
     onTouchStart={event=>{
-      if(event.target instanceof Element&&event.target.closest('button,.opening-copy'))return;
+      if(event.target instanceof Element&&event.target.closest('button,.opening-copy,.showcase-row'))return;
       const point=event.touches[0];
       touch.current={x:point.clientX,y:point.clientY};
     }}
@@ -322,15 +311,16 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
           <span className="reel-paper-imprint">INS LAND <span>ARCHIVE PRINT</span></span>
         </div>
         <div className="opening-back">
-          {previous!==null&&poster(previous,'opening-layer opening-out',false)}
-          {poster(index,'opening-layer'+(previous!==null?' opening-in':''),status==='expanded')}
+          <div className="showcase-topline"><span className="showcase-window-dots" aria-hidden="true"><i/><i/><i/></span>{editions[index].code} / 2027 CAMPAIGN <span>{modules?'FOUR MODULES':'THEME OVERVIEW'}</span></div>
+          {previous!==null&&poster(previous,'opening-layer opening-out')}
+          {poster(index,'opening-layer'+(previous!==null?' opening-in':''))}
           <div className="opening-controls">
             <button type="button" aria-label="进入 Workshop" onClick={()=>close(true)}>Workshop <ArrowUpRight size={15}/></button>
             <button type="button" aria-label="关闭画册" onClick={()=>close()} autoFocus><X size={20}/></button>
           </div>
           <nav className="opening-navigation" aria-label="浏览主题">
             <button type="button" aria-label="上一主题" disabled={index===0} onClick={()=>step(-1)}><ArrowLeft size={18}/></button>
-            <span>{editions[index].code} / 07</span>
+            <CampaignTimeline active={index} onChange={next=>step(next-index)} disabled={status!=='expanded'}/>
             <button type="button" aria-label="下一主题" disabled={index===editions.length-1} onClick={()=>step(1)}><ArrowRight size={18}/></button>
           </nav>
         </div>
