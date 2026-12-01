@@ -1,12 +1,13 @@
 'use client';
-import {useRef,type CSSProperties} from 'react';
+import {useRef,useId,type CSSProperties} from 'react';
 import {crystalThemes} from './crystal-themes';
 export function CampaignTimeline({active,onChange,disabled=false,ornamental=false}:{active:number;onChange:(index:number)=>void;disabled?:boolean;ornamental?:boolean}){
+ const bandId=useId();
  const drag=useRef<{start:number;width:number;moved:boolean}|null>(null);
  const locate=(x:number)=>{
   const element=track.current;if(!element)return active;
   const full=element.getBoundingClientRect();
-  const inset=ornamental?(window.innerWidth<=700?29:54):0;
+  const inset=ornamental?(window.innerWidth<=700?30:62):0;
   const box={left:full.left+inset,width:full.width-inset*2};
   return Math.max(0,Math.min(6,Math.round((x-box.left-box.width/14)/(box.width/7))));
  };
@@ -33,13 +34,18 @@ export function CampaignTimeline({active,onChange,disabled=false,ornamental=fals
   }
  }}>
  {ornamental?<>
-   <svg className="timeline-filigree" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="currentColor" strokeWidth=".8"><path d="M24 39 C110 10 170 14 238 37 S376 68 500 39 S722 12 786 38 S914 68 976 39"/><path d="M24 39 C126 69 186 67 250 43 S398 15 500 39 S734 68 804 42 S931 18 976 39"/><path d="M76 43 Q118 82 226 57 M774 57 Q882 82 924 43 M360 57 Q500 106 640 57"/><path d="M474 76 L500 88 L526 76 M488 88 L500 97 L512 88"/></g><g fill="currentColor"><path d="M500 83l4 5-4 5-4-5z"/><circle cx="245" cy="55" r="1.5"/><circle cx="755" cy="55" r="1.5"/></g></svg>
+   <svg className="timeline-filigree" viewBox="0 0 1000 68" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id={bandId} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#f8f6ff" stopOpacity=".95"/><stop offset=".22" stopColor="#dbd9f3" stopOpacity=".72"/><stop offset=".48" stopColor="#a8b4ce" stopOpacity=".3"/><stop offset=".55" stopColor="#868ab5" stopOpacity=".55"/><stop offset=".8" stopColor="#d1bee8" stopOpacity=".65"/><stop offset="1" stopColor="#f1dbe9" stopOpacity=".85"/></linearGradient></defs>
+    <path d="M22 24Q45 19 72 19H928Q955 19 978 24Q955 29 928 29H72Q45 29 22 24Z" fill={`url(#${bandId})`} stroke="#eeecff" strokeOpacity=".65" strokeWidth=".7"/>
+    <path d="M54 21H946M55 27H945" fill="none" stroke="#fff" strokeOpacity=".6" strokeWidth=".7"/><path d="M74 24H926" stroke="#ead9fa" strokeOpacity=".45"/>
+    <path d="M85 19l14 10 14-10 14 10M355 19l14 10 14-10 14 10M625 19l14 10 14-10 14 10M885 19l14 10 14-10" fill="none" stroke="#dce6f8" strokeOpacity=".45" strokeWidth=".7"/>
+    <path d="M22 24C35 24 38 8 63 8C78 8 81 18 68 24M978 24C965 24 962 8 937 8C922 8 919 18 932 24" fill="none" stroke="#e4d8f0" strokeWidth="1.1"/>
+   </svg>
    {([-1,1] as const).map(offset=><button data-terminal key={offset} className={'timeline-diamond '+(offset<0?'timeline-diamond-left':'timeline-diamond-right')} type="button" aria-label={offset<0?'上一主题':'下一主题'} disabled={disabled||(offset<0?active===0:active===6)} onClick={event=>{event.stopPropagation();onChange(active+offset);}}>
-     <svg viewBox="0 0 52 72" aria-hidden="true"><path d="M26 2L49 24 42 54 26 70 10 54 3 24Z" fill="#d8e7ed"/><path d="M26 2L17 25 3 24Z" fill="#ecffd9"/><path d="M26 2L35 25 49 24Z" fill="#c8a4dc"/><path d="M17 25L26 13 35 25 31 51 26 70 21 51Z" fill="#eefaff"/><path d="M3 24L17 25 21 51 10 54Z" fill="#5a8c9e"/><path d="M49 24L35 25 31 51 42 54Z" fill="#9398cf"/><path d="M10 54L21 51 26 70Z" fill="#b6d7aa"/><path d="M42 54L31 51 26 70Z" fill="#eaacb6"/><path d="M26 2L17 25 21 51 26 70M26 2L35 25 31 51 26 70M3 24L49 24M10 54L42 54" fill="none" stroke="#ffffff9c" strokeWidth=".5"/><path d={offset<0?'M30 29L23 36 30 43':'M22 29L29 36 22 43'} fill="none" stroke="#243744" strokeWidth="2"/></svg>
-     <span>{offset<0?'上一主题':'下一主题'}</span>
+     <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M28 3C30 19 37 26 53 28C37 30 30 37 28 53C26 37 19 30 3 28C19 26 26 19 28 3Z" fill="none" stroke="currentColor" strokeWidth="1.5"/><path d={offset<0?'M35 28H20M26 21L19 28 26 35':'M21 28H36M30 21L37 28 30 35'} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"/></svg>
    </button>)}
  </>:<><span className="timeline-terminal timeline-terminal-left" aria-hidden="true"/><span className="timeline-terminal timeline-terminal-right" aria-hidden="true"/></>}
  {crystalThemes.map((theme,index)=><button key={theme.themeId} data-index={index} type="button" disabled={disabled} aria-pressed={active===index}
- onClick={()=>onChange(index)}><i aria-hidden="true"><b/><em/></i><span>{theme.themeId}</span><strong>{theme.themeName}</strong></button>)}
+ onClick={()=>onChange(index)}><i aria-hidden="true"><b/><em/></i><span>{theme.themeId}</span>{!ornamental&&<strong>{theme.themeName}</strong>}</button>)}
  </nav>;
 }
