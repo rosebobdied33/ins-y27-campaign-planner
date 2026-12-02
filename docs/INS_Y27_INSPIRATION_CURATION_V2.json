@@ -1,0 +1,871 @@
+{
+  "reviewDate": "2026-12-02",
+  "status": "authorized-for-release-2026-12-02",
+  "criteria": [
+    "近年品牌或创作者原始来源",
+    "明确作者与年份",
+    "构图、材料、光线与网站视觉相容",
+    "说明对业务的具体转译价值",
+    "不将历史案例包装为2027确定安排"
+  ],
+  "assets": {
+    "hermes-paper-0": {
+      "image": "./inspiration-references/curated-2026/hermes-paper-0.webp",
+      "sourceName": "Everyday Wonders on the Move",
+      "creator": "Lanzavecchia + Wai / Hermès",
+      "year": "2026",
+      "sourceUrl": "https://www.lanzavecchia-wai.com/work/hermes-windows-display-paris-cdg-2026/",
+      "imageUrl": "https://www.lanzavecchia-wai.com/wp-content/uploads/2026/05/Hermes_Q12026_Everyday_Wonder_in_the_move_-27-e1778667169527.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 800,
+      "height": 1127
+    },
+    "drift-manar-2": {
+      "image": "./inspiration-references/curated-2026/drift-manar-2.webp",
+      "sourceName": "Manar Abu Dhabi: Unfold / Whispers / Wind of Change",
+      "creator": "DRIFT / Arjen van Eijk, Xinix Films",
+      "year": "2025—2026",
+      "sourceUrl": "https://studiodrift.com/drift-debuts-three-new-outdoor-installations-at-manar-abu-dhabi/",
+      "imageUrl": "https://i0.wp.com/studiodrift.com/wp-content/uploads/2025/11/1.-Totaal-Leeg_D3A5321.jpeg?resize=1024%2C683&ssl=1",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 1024,
+      "height": 683
+    },
+    "hermes-paper-3": {
+      "image": "./inspiration-references/curated-2026/hermes-paper-3.webp",
+      "sourceName": "Everyday Wonders on the Move",
+      "creator": "Lanzavecchia + Wai / Hermès",
+      "year": "2026",
+      "sourceUrl": "https://www.lanzavecchia-wai.com/work/hermes-windows-display-paris-cdg-2026/",
+      "imageUrl": "https://www.lanzavecchia-wai.com/wp-content/uploads/2026/05/Hermes_Q12026_Everyday_Wonder_in_the_move_-53.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 1536,
+      "height": 1920
+    },
+    "hermes-paper-4": {
+      "image": "./inspiration-references/curated-2026/hermes-paper-4.webp",
+      "sourceName": "Everyday Wonders on the Move",
+      "creator": "Lanzavecchia + Wai / Hermès",
+      "year": "2026",
+      "sourceUrl": "https://www.lanzavecchia-wai.com/work/hermes-windows-display-paris-cdg-2026/",
+      "imageUrl": "https://www.lanzavecchia-wai.com/wp-content/uploads/2026/05/Hermes_Q12026_Everyday_Wonder_in_the_move_-43.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 1536,
+      "height": 1920
+    },
+    "grolet-patio-8": {
+      "image": "./inspiration-references/curated-2026/grolet-patio-8.webp",
+      "sourceName": "Cédric Grolet Monte-Carlo Patio",
+      "creator": "Atelier Cibé",
+      "year": "2025",
+      "sourceUrl": "https://www.ateliercibe.com/project/le-patio-cedric-grolet-monaco/",
+      "imageUrl": "https://www.ateliercibe.com/wp-content/themes/ateliercibe-wp/assets/images/home_bg.webp",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 3024,
+      "height": 1964
+    },
+    "grolet-patio-3": {
+      "image": "./inspiration-references/curated-2026/grolet-patio-3.webp",
+      "sourceName": "Cédric Grolet Monte-Carlo Patio",
+      "creator": "Atelier Cibé",
+      "year": "2025",
+      "sourceUrl": "https://www.ateliercibe.com/project/le-patio-cedric-grolet-monaco/",
+      "imageUrl": "https://www.ateliercibe.com/wp-content/uploads/2026/09/IMG_3123-1.jpeg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 1311,
+      "height": 1750
+    },
+    "drift-aeolus-0": {
+      "image": "./inspiration-references/curated-2026/drift-aeolus-0.webp",
+      "sourceName": "Aeolus",
+      "creator": "DRIFT / Benjamin Baccarani",
+      "year": "2026",
+      "sourceUrl": "https://studiodrift.com/drift-presents-aeolus-at-ladbroke-hall/",
+      "imageUrl": "https://studiodrift.com/wp-content/uploads/2026/10/2026_DRIFT_Aeolus_Ladbroke-Hall_Photo-by-Benjamin-Baccarani_02-scaled.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 2560,
+      "height": 2048
+    },
+    "hermes-space-6": {
+      "image": "./inspiration-references/curated-2026/hermes-space-6.webp",
+      "sourceName": "Space Oddity",
+      "creator": "Panter&Tourron；摄影 Alicia Dubuis / Jagoda Wisniewska（原文署名）",
+      "year": "2026",
+      "sourceUrl": "https://www.pantertourron.com/space-oddity-hermes",
+      "imageUrl": "https://cdn.sanity.io/images/r80j6scb/production/e1551281199bd3d6f715c5364f463f7bb2a9cb47-2500x1875.jpg?w=1200&auto=format",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 1200,
+      "height": 900
+    },
+    "gm-bouquet-5": {
+      "image": "./inspiration-references/curated-2026/gm-bouquet-5.webp",
+      "sourceName": "2026 Bouquet Collection",
+      "creator": "Gentle Monster",
+      "year": "2026",
+      "sourceUrl": "https://www.gentlemonster.com/cn/zh-CN/stories/2026-collection",
+      "imageUrl": "https://gm-prd-resource.gentlemonster.com/assets/stories/2026-collection/img_popup_01-pc.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 2224,
+      "height": 1390
+    },
+    "hermes-water-4": {
+      "image": "./inspiration-references/curated-2026/hermes-water-4.webp",
+      "sourceName": "A piece of adventure in every window",
+      "creator": "Hermès",
+      "year": "2026",
+      "sourceUrl": "https://lanterne.hermes.com/en/local-window/local-window-26summer/",
+      "imageUrl": "https://lanterne.hermes.com/cms/3c85e5fa683f42a69726304c371e0ff3/560cf3a2b5424d889700a59f90ac38e8/26SU_interview_nagoya_3.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 670,
+      "height": 836
+    },
+    "gm-bouquet-9": {
+      "image": "./inspiration-references/curated-2026/gm-bouquet-9.webp",
+      "sourceName": "2026 Bouquet Collection",
+      "creator": "Gentle Monster",
+      "year": "2026",
+      "sourceUrl": "https://www.gentlemonster.com/cn/zh-CN/stories/2026-collection",
+      "imageUrl": "https://gm-prd-resource.gentlemonster.com/assets/stories/2026-collection/img_popup_03-pc.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 2224,
+      "height": 1390
+    },
+    "hermes-water-1": {
+      "image": "./inspiration-references/curated-2026/hermes-water-1.webp",
+      "sourceName": "A piece of adventure in every window",
+      "creator": "Hermès",
+      "year": "2026",
+      "sourceUrl": "https://lanterne.hermes.com/en/local-window/local-window-26summer/",
+      "imageUrl": "https://lanterne.hermes.com/cms/3c85e5fa683f42a69726304c371e0ff3/ea300809c86843cb939a12ee7e49d1a9/26SU_interview_osaka_2.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 670,
+      "height": 836
+    },
+    "gm-bouquet-7": {
+      "image": "./inspiration-references/curated-2026/gm-bouquet-7.webp",
+      "sourceName": "2026 Bouquet Collection",
+      "creator": "Gentle Monster",
+      "year": "2026",
+      "sourceUrl": "https://www.gentlemonster.com/cn/zh-CN/stories/2026-collection",
+      "imageUrl": "https://gm-prd-resource.gentlemonster.com/assets/stories/2026-collection/img_popup_02-pc.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 2224,
+      "height": 1390
+    },
+    "jacquemus-2026-0": {
+      "image": "./inspiration-references/curated-2026/jacquemus-2026-0.webp",
+      "sourceName": "Jacquemus × Monte-Carlo Beach",
+      "creator": "Jacquemus / Monte-Carlo SBM；Avenue Montaigne发布",
+      "year": "2026",
+      "sourceUrl": "https://avenuemontaigneparis.com/en/jacquemus-x-monte-carlo-beach/",
+      "imageUrl": "https://avenuemontaigneparis.com/wp-content/uploads/Jacquemus-x-Monte-Carlo-Beach-2026-@Monte-Carlo-SBM-2-scaled-1-1024x683.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 1024,
+      "height": 683
+    },
+    "loewe-world-5": {
+      "image": "./inspiration-references/curated-2026/loewe-world-5.webp",
+      "sourceName": "Crafted World Tokyo",
+      "creator": "LOEWE / OMA / LVMH",
+      "year": "2025",
+      "sourceUrl": "https://www.lvmh.com/en/news-lvmh/loewe-celebrates-craft-with-crafted-world-immersive-exhibition-in-tokyo/",
+      "imageUrl": "https://images.prismic.io/lvmh-com/Z_kiNevxEdbNO7Gv_LOEWE_TOKYO_EXHIBITION_SPACE_CAPTURE_RGB_CROPPED_4X5_11.jpg?w=1200&auto=format",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 1200,
+      "height": 1500
+    },
+    "gm-haus-7": {
+      "image": "./inspiration-references/curated-2026/gm-haus-7.webp",
+      "sourceName": "HAUS NOWHERE SEOUL",
+      "creator": "Gentle Monster",
+      "year": "2025开幕／官网持续展示",
+      "sourceUrl": "https://www.gentlemonster.com/int/en/stores/detail/779149716700285432",
+      "imageUrl": "https://gm-prd-resource.gentlemonster.com/store/175707258293437_8.jpg?width=1200",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 1400,
+      "height": 945
+    },
+    "hermes-space-8": {
+      "image": "./inspiration-references/curated-2026/hermes-space-8.webp",
+      "sourceName": "Space Oddity",
+      "creator": "Panter&Tourron；摄影 Alicia Dubuis / Jagoda Wisniewska（原文署名）",
+      "year": "2026",
+      "sourceUrl": "https://www.pantertourron.com/space-oddity-hermes",
+      "imageUrl": "https://cdn.sanity.io/images/r80j6scb/production/6f2d274df026f2ff597ebad952a8a3f7e39c4eeb-2000x2500.jpg?w=1200&auto=format",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 1200,
+      "height": 1500
+    },
+    "uva-embodied-0": {
+      "image": "./inspiration-references/curated-2026/uva-embodied-0.webp",
+      "sourceName": "Embodied Architecture I–II",
+      "creator": "United Visual Artists；摄影 Eric Yanguas",
+      "year": "2026",
+      "sourceUrl": "https://www.uva.co.uk/features/embodied-architecture-i-ii",
+      "imageUrl": "http://static1.squarespace.com/static/5cfd3effe02806000151e559/5cfe3ad82ad8ec0001ec25cc/6a429ced552a5934c47d2a96/1788175062692/EA_Grid.jpg?format=1500w",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 2000,
+      "height": 1334
+    },
+    "gm-haus-6": {
+      "image": "./inspiration-references/curated-2026/gm-haus-6.webp",
+      "sourceName": "HAUS NOWHERE SEOUL",
+      "creator": "Gentle Monster",
+      "year": "2025开幕／官网持续展示",
+      "sourceUrl": "https://www.gentlemonster.com/int/en/stores/detail/779149716700285432",
+      "imageUrl": "https://gm-prd-resource.gentlemonster.com/store/175707257540383_7.jpg?width=1200",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 1400,
+      "height": 945
+    },
+    "jacquemus-2026-6": {
+      "image": "./inspiration-references/curated-2026/jacquemus-2026-6.webp",
+      "sourceName": "Jacquemus × Monte-Carlo Beach",
+      "creator": "Jacquemus / Monte-Carlo SBM；Avenue Montaigne发布",
+      "year": "2026",
+      "sourceUrl": "https://avenuemontaigneparis.com/en/jacquemus-x-monte-carlo-beach/",
+      "imageUrl": "https://avenuemontaigneparis.com/wp-content/uploads/Jacquemus-x-Monte-Carlo-Beach-2026-@Monte-Carlo-SBM-1-scaled-1-scaled.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 2560,
+      "height": 1917
+    },
+    "uva-embodied-5": {
+      "image": "./inspiration-references/curated-2026/uva-embodied-5.webp",
+      "sourceName": "Embodied Architecture I–II",
+      "creator": "United Visual Artists；摄影 Eric Yanguas",
+      "year": "2026",
+      "sourceUrl": "https://www.uva.co.uk/features/embodied-architecture-i-ii",
+      "imageUrl": "https://images.squarespace-cdn.com/content/v1/5cfd3effe02806000151e559/1782750859906-3NRH82D3MMECFSX3DLBP/EA03.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 2000,
+      "height": 1334
+    },
+    "hermes-water-3": {
+      "image": "./inspiration-references/curated-2026/hermes-water-3.webp",
+      "sourceName": "A piece of adventure in every window",
+      "creator": "Hermès",
+      "year": "2026",
+      "sourceUrl": "https://lanterne.hermes.com/en/local-window/local-window-26summer/",
+      "imageUrl": "https://lanterne.hermes.com/cms/3c85e5fa683f42a69726304c371e0ff3/6199ee1aa9a741de9a3912c20ad1d61b/26SU_interview_nagoya_2.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 670,
+      "height": 836
+    },
+    "uva-live-6": {
+      "image": "./inspiration-references/curated-2026/uva-live-6.webp",
+      "sourceName": "Massive Attack tour",
+      "creator": "United Visual Artists；摄影 UVA / James Medcraft",
+      "year": "2024—2026",
+      "sourceUrl": "https://www.uva.co.uk/features/massive-attack-world-tour-2024-2025",
+      "imageUrl": "https://images.squarespace-cdn.com/content/v1/5cfd3effe02806000151e559/1736769989279-HXFZSE355WM34722NRQP/MA24_08.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 2000,
+      "height": 1125
+    },
+    "drift-shy-0": {
+      "image": "./inspiration-references/curated-2026/drift-shy-0.webp",
+      "sourceName": "Shy Society, Venice",
+      "creator": "DRIFT / Arjen van Eijk, Xinix Films",
+      "year": "2026",
+      "sourceUrl": "https://studiodrift.com/drift-presents-shy-society-on-venice-grand-canal-during-the-61st-biennale-di-venezia/",
+      "imageUrl": "https://studiodrift.com/wp-content/uploads/2026/06/2026_DRIFT_Shy-Society_Venice-Biennale_Photo-by-Arjen-van-Eijk-Xinix-Films_8-scaled.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 2560,
+      "height": 1707
+    },
+    "uva-live-11": {
+      "image": "./inspiration-references/curated-2026/uva-live-11.webp",
+      "sourceName": "Massive Attack tour",
+      "creator": "United Visual Artists；摄影 UVA / James Medcraft",
+      "year": "2024—2026",
+      "sourceUrl": "https://www.uva.co.uk/features/massive-attack-world-tour-2024-2025",
+      "imageUrl": "https://images.squarespace-cdn.com/content/v1/5cfd3effe02806000151e559/1736769983463-8DTH6D8JSNUWWSVLYZL3/MA24_06.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 1951,
+      "height": 1097
+    },
+    "hermes-water-5": {
+      "image": "./inspiration-references/curated-2026/hermes-water-5.webp",
+      "sourceName": "A piece of adventure in every window",
+      "creator": "Hermès",
+      "year": "2026",
+      "sourceUrl": "https://lanterne.hermes.com/en/local-window/local-window-26summer/",
+      "imageUrl": "https://lanterne.hermes.com/cms/3c85e5fa683f42a69726304c371e0ff3/e23f7699d1fd41e3874edabc88c29bae/26SU_interview_nagoya_4.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 674,
+      "height": 842
+    },
+    "hermes-space-3": {
+      "image": "./inspiration-references/curated-2026/hermes-space-3.webp",
+      "sourceName": "Space Oddity",
+      "creator": "Panter&Tourron；摄影 Alicia Dubuis / Jagoda Wisniewska（原文署名）",
+      "year": "2026",
+      "sourceUrl": "https://www.pantertourron.com/space-oddity-hermes",
+      "imageUrl": "https://cdn.sanity.io/images/r80j6scb/production/7966ce2a1b753a2aebdfb6b926250b0bf1a05921-2000x2500.jpg?w=1200&auto=format",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 1200,
+      "height": 1500
+    },
+    "loewe-world-2": {
+      "image": "./inspiration-references/curated-2026/loewe-world-2.webp",
+      "sourceName": "Crafted World Tokyo",
+      "creator": "LOEWE / OMA / LVMH",
+      "year": "2025",
+      "sourceUrl": "https://www.lvmh.com/en/news-lvmh/loewe-celebrates-craft-with-crafted-world-immersive-exhibition-in-tokyo/",
+      "imageUrl": "https://images.prismic.io/lvmh-com/Z_kiKuvxEdbNO7Go_LOEWE_TOKYO_EXHIBITION_SPACE_CAPTURE_RGB_CROPPED_4X5_7.jpg?w=1200&auto=format",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 1200,
+      "height": 1500
+    },
+    "uva-suns-6": {
+      "image": "./inspiration-references/curated-2026/uva-suns-6.webp",
+      "sourceName": "Seven Suns",
+      "creator": "United Visual Artists；摄影 Eric Yanguas",
+      "year": "2026",
+      "sourceUrl": "https://www.uva.co.uk/features/seven-suns",
+      "imageUrl": "https://images.squarespace-cdn.com/content/v1/5cfd3effe02806000151e559/1782747086276-QGWF1976WN7A7H9TU5F6/SS04.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 1600,
+      "height": 2000
+    },
+    "uva-embodied-6": {
+      "image": "./inspiration-references/curated-2026/uva-embodied-6.webp",
+      "sourceName": "Embodied Architecture I–II",
+      "creator": "United Visual Artists；摄影 Eric Yanguas",
+      "year": "2026",
+      "sourceUrl": "https://www.uva.co.uk/features/embodied-architecture-i-ii",
+      "imageUrl": "https://images.squarespace-cdn.com/content/v1/5cfd3effe02806000151e559/1782750861477-1XRG87ALBNZ2YE2NHIVW/EA06.jpg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 2000,
+      "height": 1333
+    },
+    "drift-manar-0": {
+      "image": "./inspiration-references/curated-2026/drift-manar-0.webp",
+      "sourceName": "Manar Abu Dhabi: Unfold / Whispers / Wind of Change",
+      "creator": "DRIFT / Arjen van Eijk, Xinix Films",
+      "year": "2025—2026",
+      "sourceUrl": "https://studiodrift.com/drift-debuts-three-new-outdoor-installations-at-manar-abu-dhabi/",
+      "imageUrl": "https://studiodrift.com/wp-content/uploads/2025/11/D3A5037-1-scaled.jpeg",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 2560,
+      "height": 1707
+    },
+    "drift-manar-6": {
+      "image": "./inspiration-references/curated-2026/drift-manar-6.webp",
+      "sourceName": "Manar Abu Dhabi: Unfold / Whispers / Wind of Change",
+      "creator": "DRIFT / Arjen van Eijk, Xinix Films",
+      "year": "2025—2026",
+      "sourceUrl": "https://studiodrift.com/drift-debuts-three-new-outdoor-installations-at-manar-abu-dhabi/",
+      "imageUrl": "https://i0.wp.com/studiodrift.com/wp-content/uploads/2025/11/D3A5083-1.jpeg?resize=1024%2C683&ssl=1",
+      "rightsStatus": "内部策划参考 · 商用授权未核实",
+      "width": 1024,
+      "height": 683
+    }
+  },
+  "placements": [
+    {
+      "campaign": "S01",
+      "business": "insland",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/hermes-paper-0.webp",
+          "caption": "原创节庆道具｜借鉴纸艺物件与红色舞台的组合"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/drift-manar-2.webp",
+          "caption": "自然形态光场｜将新春灯光转成克制的发光路径"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/hermes-paper-3.webp",
+          "caption": "微型奇想空间｜用一组道具讲清一个好运故事"
+        }
+      ]
+    },
+    {
+      "campaign": "S01",
+      "business": "insClubs",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/hermes-paper-4.webp",
+          "caption": "物件即角色｜把一只杯、一件小物做成门店记忆点"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/grolet-patio-8.webp",
+          "caption": "围桌社交｜研究门店限定餐酒的共享桌尺度"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/hermes-paper-0.webp",
+          "caption": "限定产品陈列｜用少量红色道具建立新春识别"
+        }
+      ]
+    },
+    {
+      "campaign": "S01",
+      "business": "inssea",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/grolet-patio-3.webp",
+          "caption": "庭院桌席｜借鉴植物围合、遮蔽与小型聚会尺度"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/drift-manar-2.webp",
+          "caption": "夜间花穗光场｜参考灯光与自然场域的关系"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/drift-aeolus-0.webp",
+          "caption": "轻量玻璃光雕｜以一件作品形成夜宴焦点"
+        }
+      ]
+    },
+    {
+      "campaign": "S01",
+      "business": "brandPopups",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/hermes-paper-0.webp",
+          "caption": "纸艺与产品联动｜参考传统手工如何进入当代品牌表达"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/hermes-space-6.webp",
+          "caption": "原创奇异符号｜研究生肖创作的材料与体量，而非套用角色"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/drift-aeolus-0.webp",
+          "caption": "艺术家委约语言｜研究可署名、可近看的节庆光作品"
+        }
+      ]
+    },
+    {
+      "campaign": "S02",
+      "business": "insland",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/gm-bouquet-5.webp",
+          "caption": "巨型花植入口｜以可穿行的植物装置组织春日路线"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/hermes-water-4.webp",
+          "caption": "层叠植物橱窗｜参考小尺度花市摊位的前后层次"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/gm-bouquet-9.webp",
+          "caption": "银色与花瓣材质｜把花卉主题转成完整空间语言"
+        }
+      ]
+    },
+    {
+      "campaign": "S02",
+      "business": "insClubs",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/grolet-patio-3.webp",
+          "caption": "花园餐饮入口｜用植物与桌席连接限定菜单"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/grolet-patio-8.webp",
+          "caption": "共享桌与自然光｜研究咖啡、花器与小型活动的关系"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/hermes-water-1.webp",
+          "caption": "产品成为花艺主角｜借鉴单件物品与植物的展示关系"
+        }
+      ]
+    },
+    {
+      "campaign": "S02",
+      "business": "inssea",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/grolet-patio-3.webp",
+          "caption": "庭院下午茶｜参考草坪花园桌的围合与停留尺度"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/gm-bouquet-7.webp",
+          "caption": "超现实花园装置｜参考花艺工作坊的主题焦点"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/jacquemus-2026-0.webp",
+          "caption": "遮阳与休闲节奏｜转译到春日户外餐酒的座位系统"
+        }
+      ]
+    },
+    {
+      "campaign": "S02",
+      "business": "brandPopups",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/gm-bouquet-5.webp",
+          "caption": "整季花卉语言｜让产品、装置与空间表达同一主题"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/hermes-water-4.webp",
+          "caption": "艺术橱窗与植物叙事｜参考青年艺术小展的展示密度"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/loewe-world-5.webp",
+          "caption": "材料与纸艺花园｜借鉴小物件如何形成可近看的春日世界"
+        }
+      ]
+    },
+    {
+      "campaign": "S03",
+      "business": "insland",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/gm-haus-7.webp",
+          "caption": "超现实关卡符号｜用一个巨型物件形成路线记忆"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/hermes-space-8.webp",
+          "caption": "异星微场景｜借鉴原创地图与关卡入口的空间叙事"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/uva-embodied-0.webp",
+          "caption": "身体与数字画面｜研究玩家动作如何成为视觉反馈"
+        }
+      ]
+    },
+    {
+      "campaign": "S03",
+      "business": "insClubs",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/gm-haus-6.webp",
+          "caption": "未来据点界面｜将原有吧台转译为可识别的任务入口"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/hermes-paper-3.webp",
+          "caption": "道具化的游戏线索｜把一件门店小物变成任务提示"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/grolet-patio-8.webp",
+          "caption": "小队围桌关系｜给玩家社交与限定产品留出实际位置"
+        }
+      ]
+    },
+    {
+      "campaign": "S03",
+      "business": "inssea",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/jacquemus-2026-6.webp",
+          "caption": "户外座位分组｜参考玩家营地的休息与观赛席位"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/uva-embodied-5.webp",
+          "caption": "动作与反馈｜借鉴团队参与的可视化提示方式"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/hermes-space-8.webp",
+          "caption": "原创异星符号｜研究轻量营地装置，而非复制游戏IP"
+        }
+      ]
+    },
+    {
+      "campaign": "S03",
+      "business": "brandPopups",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/gm-haus-7.webp",
+          "caption": "品牌道具世界观｜研究游戏IP与真实物件的空间接口"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/uva-embodied-0.webp",
+          "caption": "数字互动作品｜从动作捕捉与反馈研究原创玩法"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/hermes-space-6.webp",
+          "caption": "可识别的单一符号｜为外设与独立游戏保留清晰体验焦点"
+        }
+      ]
+    },
+    {
+      "campaign": "S04",
+      "business": "insland",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/hermes-water-3.webp",
+          "caption": "水与光的材料语言｜将夏日水纹转译成楼内空间"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/jacquemus-2026-0.webp",
+          "caption": "统一的蓝白物件系统｜让入口、座位与产品属于同一色系"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/gm-haus-6.webp",
+          "caption": "银色反射与低位界面｜研究昼夜过渡中的空间质感"
+        }
+      ]
+    },
+    {
+      "campaign": "S04",
+      "business": "insClubs",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/jacquemus-2026-0.webp",
+          "caption": "座位与品牌色｜借鉴夏日门店物件的统一设计"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/uva-live-6.webp",
+          "caption": "音乐与灯光节奏｜研究DJ接力的现场能量"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/hermes-water-1.webp",
+          "caption": "物件与场景叙事｜为夏日限定饮品寻找轻量陈列方法"
+        }
+      ]
+    },
+    {
+      "campaign": "S04",
+      "business": "inssea",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/jacquemus-2026-6.webp",
+          "caption": "池畔度假物件系统｜参考遮阳、躺椅与动线的一致性"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/jacquemus-2026-0.webp",
+          "caption": "水边停留尺度｜研究日落餐酒与座位预约的承接"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/drift-shy-0.webp",
+          "caption": "水岸与柔性装置｜参考夜间演艺对场地的轻介入"
+        }
+      ]
+    },
+    {
+      "campaign": "S04",
+      "business": "brandPopups",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/jacquemus-2026-6.webp",
+          "caption": "品牌接管真实使用场景｜从座位、织物到限定物件"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/hermes-water-3.webp",
+          "caption": "夏日水世界叙事｜以材料表达主题，而非只贴品牌标识"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/uva-live-11.webp",
+          "caption": "音乐设备与舞台语言｜研究一段可辨认的现场体验"
+        }
+      ]
+    },
+    {
+      "campaign": "S05",
+      "business": "insland",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/hermes-water-5.webp",
+          "caption": "自然物件与旅行叙事｜提取秋日路线的材质线索"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/drift-manar-2.webp",
+          "caption": "植物光场与步行节奏｜研究假日街区的夜间延续"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/hermes-space-3.webp",
+          "caption": "时尚物件的微型舞台｜为城市漫游设置一个清晰路标"
+        }
+      ]
+    },
+    {
+      "campaign": "S05",
+      "business": "insClubs",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/grolet-patio-8.webp",
+          "caption": "自然光中的围桌关系｜参考秋季产品与门店社交"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/loewe-world-2.webp",
+          "caption": "材质与生活小物｜研究门店限定花器与杯具的陈列"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/hermes-water-5.webp",
+          "caption": "旅行物件与穿搭线索｜让Passport路线有具体视觉记忆"
+        }
+      ]
+    },
+    {
+      "campaign": "S05",
+      "business": "inssea",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/grolet-patio-3.webp",
+          "caption": "庭院休闲尺度｜参考秋日草坪餐酒的桌席关系"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/drift-manar-2.webp",
+          "caption": "自然场域的小型光介入｜为日落演艺保留植物主角"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/hermes-water-5.webp",
+          "caption": "织物与日常物件｜提取秋日微度假的温暖质感"
+        }
+      ]
+    },
+    {
+      "campaign": "S05",
+      "business": "brandPopups",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/hermes-space-3.webp",
+          "caption": "产品与色彩舞台｜研究小型Runway与物件发布的焦点"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/loewe-world-2.webp",
+          "caption": "手工材料与当代设计｜给秋季品牌联名具体的合作媒介"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/grolet-patio-3.webp",
+          "caption": "庭院作为发布场地｜参考时尚与餐酒共同发生的尺度"
+        }
+      ]
+    },
+    {
+      "campaign": "S06",
+      "business": "insland",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/uva-embodied-5.webp",
+          "caption": "身体进入叙事｜用动作与数字影像形成可读线索"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/drift-aeolus-0.webp",
+          "caption": "光在玻璃中的行进｜以一件作品引导空间探索"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/uva-suns-6.webp",
+          "caption": "镜面与时间错位｜研究观众和空间的观看关系"
+        }
+      ]
+    },
+    {
+      "campaign": "S06",
+      "business": "insClubs",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/drift-aeolus-0.webp",
+          "caption": "一件道具的叙事力｜让门店分场有清晰的视觉线索"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/uva-embodied-6.webp",
+          "caption": "角色与数字影像｜参考短时剧情的反馈形式"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/grolet-patio-8.webp",
+          "caption": "围桌观看尺度｜研究剧情任务与日常服务如何共存"
+        }
+      ]
+    },
+    {
+      "campaign": "S06",
+      "business": "inssea",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/drift-shy-0.webp",
+          "caption": "水岸与柔性演出｜参考户外夜间体验的低干预方式"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/drift-manar-2.webp",
+          "caption": "自然场域与定时光演出｜研究夜宴之外的短时共同观看"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/drift-aeolus-0.webp",
+          "caption": "声光焦点的尺度｜给晚餐与表演保留清楚的主次"
+        }
+      ]
+    },
+    {
+      "campaign": "S06",
+      "business": "brandPopups",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/uva-suns-6.webp",
+          "caption": "机械与镜面艺术｜研究青年创作者可展开的材料命题"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/uva-embodied-0.webp",
+          "caption": "数字身体作品｜研究技术与表演结合的委约方向"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/drift-aeolus-0.webp",
+          "caption": "玻璃、光与观众｜以真实作品标准定义艺术合作接口"
+        }
+      ]
+    },
+    {
+      "campaign": "S07",
+      "business": "insland",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/uva-live-6.webp",
+          "caption": "现场音乐与灯光｜参考盛典舞台的节奏密度"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/drift-manar-0.webp",
+          "caption": "公共场域的共同观看｜研究年度盛典的共同时间节点"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/drift-aeolus-0.webp",
+          "caption": "有材质的光作品｜用一件署名装置建立盛典入口"
+        }
+      ]
+    },
+    {
+      "campaign": "S07",
+      "business": "insClubs",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/uva-live-11.webp",
+          "caption": "分场音乐与视觉识别｜给各门店保留不同的音乐性格"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/hermes-space-3.webp",
+          "caption": "时尚物件与灯光色块｜研究Dress Code的拍照界面"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/grolet-patio-8.webp",
+          "caption": "相聚的桌席尺度｜让年度限定餐酒承接派对停留"
+        }
+      ]
+    },
+    {
+      "campaign": "S07",
+      "business": "inssea",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/drift-shy-0.webp",
+          "caption": "滨水夜景与柔性光线｜研究冬季夜宴的观看焦点"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/grolet-patio-8.webp",
+          "caption": "小规模围桌相聚｜转译为暖Lounge的座位关系"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/drift-manar-6.webp",
+          "caption": "共同抬头的庆典时刻｜参考跨年仪式的节奏，而非复制规模"
+        }
+      ]
+    },
+    {
+      "campaign": "S07",
+      "business": "brandPopups",
+      "images": [
+        {
+          "path": "./inspiration-references/curated-2026/uva-live-6.webp",
+          "caption": "音乐与数字视觉的合作｜研究盛典联名的具体作品接口"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/drift-aeolus-0.webp",
+          "caption": "艺术家作品而非装饰堆砌｜参考署名灯光委约的完成度"
+        },
+        {
+          "path": "./inspiration-references/curated-2026/hermes-space-3.webp",
+          "caption": "时尚物件的主题舞台｜给潮流联名一个明确的视觉主角"
+        }
+      ]
+    }
+  ]
+}
