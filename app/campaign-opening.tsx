@@ -289,10 +289,12 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
     const wheel=(event:WheelEvent)=>{
       // The mobile copy scrolls independently of gestures on the artwork.
       if(window.innerWidth<=700&&event.target instanceof Element&&event.target.closest('.opening-copy'))return;
-      if(event.target instanceof Element&&event.target.closest('.showcase'))return;
-      event.preventDefault();
-      const now=event.timeStamp;
       const horizontal=Math.abs(event.deltaX)>Math.abs(event.deltaY);
+      // Content keeps native vertical reading; horizontal trackpad gestures navigate this dialog.
+      if(event.ctrlKey||event.target instanceof Element&&event.target.closest('.showcase')&&!horizontal)return;
+      event.preventDefault();
+      event.stopPropagation();
+      const now=event.timeStamp;
       const delta=(horizontal?event.deltaX:event.deltaY)*(event.deltaMode===1?16:event.deltaMode===2?innerHeight:1);
       if(!delta)return;
       const idle=now-last;
@@ -334,7 +336,8 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
       if(event.target===event.currentTarget)close();
     }}
     onPointerDown={event=>{
-      if(event.pointerType==='mouse'&&event.button===0&&event.target instanceof Element&&event.target.closest('.showcase-row')&&!event.target.closest('button,.inspiration-board')){touch.current={x:event.clientX,y:event.clientY};}
+      event.stopPropagation();
+      if(event.pointerType==='mouse'&&event.button===0&&event.target instanceof Element&&event.target.closest('.showcase-row')&&!event.target.closest('button')){touch.current={x:event.clientX,y:event.clientY};}
     }}
     onPointerMove={event=>{if(event.pointerType==='mouse'&&touch.current&&Math.abs(touch.current.x-event.clientX)>10)event.currentTarget.setPointerCapture(event.pointerId);}}
     onPointerUp={event=>{
@@ -345,6 +348,7 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
     }}
     onPointerCancel={()=>{touch.current=null;}}
     onTouchStart={event=>{
+      event.stopPropagation();
       if(event.target instanceof Element&&event.target.closest('button,.opening-copy'))return;
       const point=event.touches[0];
       touch.current={x:point.clientX,y:point.clientY};

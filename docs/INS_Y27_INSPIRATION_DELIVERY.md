@@ -8,7 +8,7 @@
 - 新增 app/campaign-inspiration.ts：统一类型与查询。
 - 新增 app/inspiration-board.tsx：原位翻转、背面阅读、返回与键盘操作。
 - 修改 app/campaign-opening.tsx：单卡翻转接入；业务层切主题保持层级；拖动与点击分离；修复切层焦点。
-- 修改 app/styles.css：浅色杂志背面、内部滚动、响应式与减少动画。
+- 修改 app/styles.css：主题色磨砂背面、内部滚动、响应式与减少动画。
 - 延续前一轮任务 app/campaign-gallery.tsx 与对应CSS：Workshop右侧紧凑排版、KV水平翻转。
 - public/inspiration-references/：34张压缩WebP，约2.9 MiB。
 - tests/inspiration.test.ts：内容覆盖与状态边界回归。
@@ -107,7 +107,7 @@
 - 23/23 Node测试通过；包含28组合、真实静态图片、来源字段、未确认合作及S07旧语义检查。
 - 1440px桌面、390px手机：分别逐一翻阅28背面，5个内容分区、80图位加载、内部横向溢出、返回、Enter、切主题重置翻面、ESC通过。
 - 二级页左右键、桌面拖动、手机触摸、底部直接选S01–S07：保持业务层通过；回概览后切主题保持概览。
-- 截图人工核对：移除背面继承的文字阴影，保持暖白底、普通UI字体、无嵌套卡片与外部跳转。
+- 截图人工核对：移除背面继承的文字阴影，保持主题色磨砂底、普通UI字体、无嵌套卡片与外部跳转。
 - 生产构建使用现有webpack/WASM路径；macOS原生SWC签名警告仍存在，未安装新依赖。
 - 项目没有配置单独lint脚本，未声称lint通过。
 
@@ -119,3 +119,14 @@
 - review/inspiration-390-references.png
 - review/workshop-compact-1440.png
 - review/workshop-compact-390.png
+
+## 可视化与滑动修正
+
+- 翻面后在原模块网格中展开宽幅阅读区；其余三张保留，向下滚动可见。返回恢复四张排列。未新增弹窗、路由或图片Lightbox。
+- 背面继承Campaign深色、模块色与半透明磨砂材质，取消暖白背景。
+- 桌面连续文字在左、三图组合在右；手机先展示主图，再读热点和资源。图片来源保留。
+- 复现触控板横向wheel被内容区直接忽略的问题，修复横向事件路由；竖向保持原生阅读滚动。
+- 正常动画下1440、834、390px检查S01–S07触控板横滑、正面拖动／触摸、背面横滑与纵向阅读，始终保持业务层。
+- 浏览器真实移动触摸序列验证正反面横滑，不只手动派发DOM Touch事件。
+- 23项测试、TypeScript与生产构建通过；桌面与手机逐一核查28张翻面内容、80个图片位。
+- 新预览：review/inspiration-redesign-1440.png、review/inspiration-redesign-834.png、review/inspiration-redesign-390.png。

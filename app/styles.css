@@ -2841,3 +2841,68 @@ body:has(.project-edit-dialog[open]){overflow:hidden}
 @media(prefers-reduced-motion:reduce){.inspiration-turn-inner{transition:none}}
 .showcase .inspiration-board,.showcase .inspiration-board *{text-shadow:none}
 .inspiration-references figcaption small{color:#8b8175}
+
+/* A flipped card becomes a wide reading surface in the existing module grid. */
+.showcase{touch-action:pan-y}
+.showcase-row:has(.inspiration-turn[data-flipped=true]){grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.showcase-card:has(.inspiration-turn[data-flipped=true]){grid-column:1/-1;grid-row:1;height:clamp(380px,calc(72dvh - 260px),620px);rotate:0deg;top:0;background:color-mix(in srgb,var(--show-deep) 75%,transparent)}
+.showcase-row:has(.inspiration-turn[data-flipped=true])>.showcase-card:not(:has([data-flipped=true])){top:0;rotate:0deg}
+.showcase-modules:has(.inspiration-turn[data-flipped=true])>.showcase-modules-heading{margin:0 0 8px!important}
+.showcase-modules:has(.inspiration-turn[data-flipped=true]) .showcase-art-heading{font-size:30px;padding-bottom:0}
+.showcase-modules:has(.inspiration-turn[data-flipped=true]) .showcase-modules-subtitle{font-size:19px}
+.showcase .inspiration-board{--board-muted:#f8f2edbb;--board-line:#fff3;background:color-mix(in srgb,var(--show-deep) 88%,transparent);color:#fff8f0;padding:0 26px 26px;backdrop-filter:blur(24px) saturate(115%);-webkit-backdrop-filter:blur(24px) saturate(115%);box-shadow:inset 0 1px 0 #ffffff38,0 18px 38px #0003;scrollbar-color:var(--module-tone) transparent}
+.inspiration-board::selection,.inspiration-board *::selection{background:var(--module-tone);color:#201b29}
+.inspiration-masthead{background:color-mix(in srgb,var(--show-deep) 95%,transparent);border-color:var(--board-line);padding:12px 0;backdrop-filter:blur(18px)}
+.inspiration-masthead>span{font-size:11px;letter-spacing:.09em;color:var(--module-tone)}
+.inspiration-masthead button{color:#fff8f0!important;display:inline-flex;align-items:center;gap:6px;font-size:12px!important}
+.inspiration-masthead button:focus-visible{outline:2px solid var(--module-tone);outline-offset:2px}
+.inspiration-spread{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:24px 32px;padding-top:24px}
+.inspiration-intro{grid-column:1;grid-row:1}
+.inspiration-signals{grid-column:1;grid-row:2}
+.inspiration-theme{grid-column:1;grid-row:3}
+.inspiration-radar{grid-column:2;grid-row:3}
+.inspiration-activation{grid-column:1/-1;grid-row:4}
+.inspiration-board h4{font-size:clamp(24px,2.1vw,34px);line-height:1.3;max-width:21ch;margin:0 0 10px;color:#fff8f0}
+.showcase .inspiration-board p,.showcase .inspiration-board .inspiration-deck{font-size:14px;color:#f8f2edda;line-height:1.8}
+.showcase .inspiration-board .inspiration-deck{margin:0 0 14px}
+.inspiration-keywords{font-size:12px;gap:8px 15px;color:#fff5e8}
+.inspiration-keywords li{border-color:var(--module-tone);padding-bottom:4px}
+.inspiration-board section{margin:0;padding-top:18px;border-color:var(--board-line)}
+.inspiration-board h5{font-size:11px;color:#fff3e3;gap:8px;margin-bottom:13px}
+.inspiration-board h5>span{color:var(--module-tone);font-size:28px}
+.inspiration-board h5>small{color:var(--board-muted);font-size:12px}
+.inspiration-signal>strong{font-size:15px;color:#fff6eb}.inspiration-signal>small{font-size:11px;color:var(--board-muted)}
+.inspiration-resources dt{font-size:14px;color:#fff6eb}.inspiration-resources dt small{font-size:11px;color:var(--module-tone)}
+.inspiration-resources dd{font-size:13px;color:#f8f2edd4}.inspiration-resources em{font-size:11px;color:var(--board-muted)}
+.inspiration-visuals{grid-column:2;grid-row:1/span 2;border-top:0!important;padding-top:0!important}
+.inspiration-references{gap:18px 16px}
+.inspiration-references img{background:#ffffff0a;border-radius:9px;border:1px solid #ffffff26;aspect-ratio:16/10;object-fit:contain}
+.inspiration-references figure:not(:first-child) img{aspect-ratio:4/3}
+.inspiration-references figcaption{color:#f8f2edb8;font-size:11px}
+.inspiration-references figcaption b{font-size:12px;color:#fff5e9;font-weight:500}
+.inspiration-references figcaption span{font-size:10px;color:#f8f2edb8}
+.inspiration-references figcaption small{font-size:9px;color:#f8f2eda6}
+.inspiration-bridges{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.inspiration-bridges>div+div{margin-top:0}.inspiration-bridges dt{font-size:10px;color:var(--module-tone)}.inspiration-bridges dd{font-size:14px;color:#fff5e9}
+.inspiration-notes{border-color:var(--board-line)}.showcase .inspiration-board .inspiration-notes p{color:#f8f2eda8;font-size:10px}
+.inspiration-invitation>svg{margin-left:auto}
+@media(max-width:1100px) and (min-width:701px){.showcase-row:has(.inspiration-turn[data-flipped=true]){grid-template-columns:repeat(2,minmax(0,1fr))}.inspiration-spread{gap:22px}.inspiration-board h4{font-size:25px}.showcase .inspiration-board p{font-size:13px}.inspiration-bridges{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.showcase-row:has(.inspiration-turn[data-flipped=true]){grid-template-columns:minmax(0,1fr)}.showcase-card:has(.inspiration-turn[data-flipped=true]){height:clamp(430px,calc(90dvh - 240px),750px)}.showcase-card:has(.inspiration-turn[data-flipped=true]) .inspiration-turn,.showcase-card:has(.inspiration-turn[data-flipped=true]) .inspiration-turn-inner{height:100%}.showcase .inspiration-board{padding-inline:18px}.inspiration-masthead>span{font-size:10px}.inspiration-spread{display:flex;flex-direction:column;gap:24px;padding-top:18px}.inspiration-intro{order:0}.inspiration-visuals{order:1}.inspiration-signals{order:2}.inspiration-theme{order:3}.inspiration-radar{order:4}.inspiration-activation{order:5}.inspiration-board h4{font-size:26px}.inspiration-board h5{font-size:10px}.inspiration-bridges{grid-template-columns:1fr 1fr}.showcase-modules:has(.inspiration-turn[data-flipped=true]) .showcase-art-heading{font-size:28px}.showcase-modules:has(.inspiration-turn[data-flipped=true]) .showcase-modules-subtitle{display:none}}
+/* Keep the text column continuous, with three useful image views beside it. */
+.showcase-card:has(.inspiration-turn[data-flipped=true]){background:#ffffff0a}
+.showcase .inspiration-board{background:linear-gradient(135deg,color-mix(in srgb,var(--module-tone) 13%,transparent),#ffffff02),color-mix(in srgb,var(--show-deep) 68%,transparent)}
+.inspiration-story{grid-column:1;grid-row:1;min-width:0}
+.inspiration-story .inspiration-signals,.inspiration-story .inspiration-theme{margin-top:24px}
+.inspiration-visuals{grid-row:1}
+.inspiration-radar{grid-column:1/-1;grid-row:2}
+.inspiration-resources{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.inspiration-resources>div+div{margin-top:0}
+.inspiration-activation{grid-row:3}
+.inspiration-references{grid-template-columns:1.1fr 1fr;gap:18px;align-items:start}
+.inspiration-references figure:first-child{grid-column:1;grid-row:1/span 2}
+.inspiration-references figure:first-child img{height:300px;aspect-ratio:auto}
+.inspiration-references figure:not(:first-child){grid-column:2}
+.inspiration-references figure:not(:first-child) img{height:120px;aspect-ratio:auto}
+.inspiration-references figcaption b{font-size:11px}.inspiration-references figcaption span{font-size:9px}.inspiration-references figcaption small{font-size:8px}
+@media(max-width:1100px) and (min-width:701px){.inspiration-references{grid-template-columns:1fr}.inspiration-references figure:first-child{grid-column:1;grid-row:auto}.inspiration-references figure:not(:first-child){grid-column:1}.inspiration-references figure:first-child img{height:230px}.inspiration-references figure:not(:first-child) img{height:180px}.inspiration-resources{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.inspiration-story{display:contents}.inspiration-story .inspiration-signals,.inspiration-story .inspiration-theme{margin-top:0}.inspiration-references{grid-template-columns:1fr 1fr;gap:18px 12px}.inspiration-references figure:first-child{grid-column:1/-1;grid-row:auto}.inspiration-references figure:first-child img{height:210px}.inspiration-references figure:not(:first-child){grid-column:auto}.inspiration-references figure:not(:first-child) img{height:150px}.inspiration-resources{grid-template-columns:1fr}.inspiration-references figcaption b{font-size:11px}.inspiration-references figcaption span{font-size:9px}}
