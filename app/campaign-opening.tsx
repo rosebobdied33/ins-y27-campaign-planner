@@ -313,6 +313,14 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
     element.addEventListener('wheel',wheel,{passive:false});
     return ()=>element.removeEventListener('wheel',wheel);
   },[request]);
+  function backOneLayer(){
+    if(phase.current!=='expanded')return;
+    const returnCard=dialog.current?.querySelector<HTMLButtonElement>('.opening-layer:not(.opening-out) [data-flipped="true"] .inspiration-crystal-return');
+    if(returnCard){returnCard.click();return;}
+    if(modules){setModules(false);return;}
+    close();
+  }
+
   const touch=useRef<{x:number;y:number}|null>(null);
   const suppressClick=useRef(0);
   const front=editions[focusIndex];
@@ -323,9 +331,14 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
 
   return <dialog ref={dialog} className="campaign-opening" aria-label={editions[index].name} lang="zh-CN"
     data-phase={status}
-    onCancel={event=>{event.preventDefault();close();}}
+    onCancel={event=>{event.preventDefault();backOneLayer();}}
     onKeyDown={event=>{
       if(event.altKey||event.ctrlKey||event.metaKey)return;
+      if(event.key==='Escape'){
+        event.preventDefault();event.stopPropagation();
+        if(!event.repeat)backOneLayer();
+        return;
+      }
       if(event.key==='ArrowLeft'||event.key==='ArrowRight'){
         event.preventDefault();
         if(!event.repeat)step(event.key==='ArrowLeft'?-1:1);
