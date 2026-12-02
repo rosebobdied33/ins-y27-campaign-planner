@@ -1,0 +1,2894 @@
+[
+  {
+    "campaignId": "S01",
+    "businessId": "insland",
+    "title": "一幢可以寻好运的唐人街",
+    "subtitle": "把年俗从布景变成楼层探索",
+    "seasonalAngle": "把年俗从布景变成楼层探索",
+    "keywords": [
+      "生肖羊",
+      "灯彩路线",
+      "好运任务",
+      "街区门头"
+    ],
+    "themeInspiration": "原创羊形灯、店招和楼层路标组成好运街区；不借用现成动画角色。",
+    "seasonalSignals": [
+      {
+        "name": "新春灯会与商业街区",
+        "description": "2026豫园及多个街区有灯会公开记录；2027安排待核。 INS关注：多片区灯会提供入口与终点的串联范式。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "迎新消费窗口",
+        "description": "上海已公布2026年12月至2027年2月迎新零售推广；适用业态与参与资格需核实。 INS关注：迎新零售活动可研究跨业态引流，不预设INS参与资格。",
+        "status": "已公布",
+        "source": "https://www.shio.gov.cn/TrueCMS/shxwbgs/ywts/content/2e8aa3e7-ca19-4fd4-b1cc-39b82a5b05b5.htm",
+        "year": "2026.12—2027.02"
+      }
+    ],
+    "resources": [
+      {
+        "name": "豫园灯会",
+        "category": "城市节庆",
+        "status": "周期性资源",
+        "potentialValue": "研究灯彩与街区商业的串联；2027档期待核",
+        "source": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html"
+      },
+      {
+        "name": "原创生肖艺术家",
+        "category": "艺术委约",
+        "status": "灵感方向",
+        "potentialValue": "按原创羊形与灯彩工艺筛选作者，具体名单待补",
+        "source": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html"
+      },
+      {
+        "name": "喜羊羊与灰太狼",
+        "category": "动画IP",
+        "status": "待接洽",
+        "potentialValue": "仅研究授权路径；未获许可不使用角色图像",
+        "source": ""
+      }
+    ],
+    "activationIdeas": {
+      "space": "灯彩门头串联楼层入口",
+      "experience": "领取好运地图并完成三处寻宝",
+      "commerce": "终点兑换参与门店的新春小食",
+      "content": "把找到的好运组成个人路线图"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/lantern-0.webp",
+        "caption": "豫园生肖灯彩｜看中心符号如何成为到访记忆点",
+        "sourceName": "上海市政府国际服务门户｜新春灯会",
+        "creator": "图源：Yuyuan Garden Malls（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/9b/9b14ac2ed6cf41b99e2ec0f0316b48fd/cd14c3b2c2985217a33ee49c373a1b59.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 1620
+      },
+      {
+        "image": "./inspiration-references/lantern-3.webp",
+        "caption": "今潮8弄灯会｜参考商业街区的多层入口与夜间人流",
+        "sourceName": "上海市政府国际服务门户｜新春灯会",
+        "creator": "图源：Shanghai Municipal Administration of Culture and Tourism（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/e9/e965fe5faaa54d4296643efeb48b2226/7e2825a514417e449bcd89c36416491f.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 982
+      },
+      {
+        "image": "./inspiration-references/lantern-4.webp",
+        "caption": "南翔古镇灯彩｜参考小尺度店招与节日灯光",
+        "sourceName": "上海市政府国际服务门户｜新春灯会",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/13/1376acca3dc54e4eb655822c3b7145b0/295ddc92092d7d79ec1ffc163e9b1c03.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 2769,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "campaignId": "S01",
+    "businessId": "insClubs",
+    "title": "把好运带进每一家店",
+    "subtitle": "一张好运路线连接各店消费",
+    "seasonalAngle": "一张好运路线连接各店消费",
+    "keywords": [
+      "限定酒单",
+      "门店好运签",
+      "跨店集章",
+      "红包礼遇"
+    ],
+    "themeInspiration": "每家店保留自己的菜单与性格，用同一张好运签连接各家据点。",
+    "seasonalSignals": [
+      {
+        "name": "新春灯会与商业街区",
+        "description": "2026豫园及多个街区有灯会公开记录；2027安排待核。 INS关注：灯会与商业街区相连，值得研究停留到消费的承接。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "迎新消费窗口",
+        "description": "上海已公布2026年12月至2027年2月迎新零售推广；适用业态与参与资格需核实。 INS关注：迎新消费档期提醒门店提前准备限定产品。",
+        "status": "已公布",
+        "source": "https://www.shio.gov.cn/TrueCMS/shxwbgs/ywts/content/2e8aa3e7-ca19-4fd4-b1cc-39b82a5b05b5.htm",
+        "year": "2026.12—2027.02"
+      }
+    ],
+    "resources": [
+      {
+        "name": "豫园灯会",
+        "category": "城市节庆",
+        "status": "周期性资源",
+        "potentialValue": "研究灯彩与街区商业的串联；2027档期待核",
+        "source": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html"
+      },
+      {
+        "name": "原创生肖艺术家",
+        "category": "艺术委约",
+        "status": "灵感方向",
+        "potentialValue": "按原创羊形与灯彩工艺筛选作者，具体名单待补",
+        "source": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html"
+      },
+      {
+        "name": "喜羊羊与灰太狼",
+        "category": "动画IP",
+        "status": "待接洽",
+        "potentialValue": "仅研究授权路径；未获许可不使用角色图像",
+        "source": ""
+      }
+    ],
+    "activationIdeas": {
+      "space": "各店设置小型好运签台",
+      "experience": "用不同消费体验集齐好运签",
+      "commerce": "限定饮品与跨店兑换分别核算",
+      "content": "主理人发布各自的年度好运配方"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/lantern-3.webp",
+        "caption": "今潮8弄灯会｜参考商业街区的多层入口与夜间人流",
+        "sourceName": "上海市政府国际服务门户｜新春灯会",
+        "creator": "图源：Shanghai Municipal Administration of Culture and Tourism（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/e9/e965fe5faaa54d4296643efeb48b2226/7e2825a514417e449bcd89c36416491f.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 982
+      },
+      {
+        "image": "./inspiration-references/lantern-4.webp",
+        "caption": "南翔古镇灯彩｜参考小尺度店招与节日灯光",
+        "sourceName": "上海市政府国际服务门户｜新春灯会",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/13/1376acca3dc54e4eb655822c3b7145b0/295ddc92092d7d79ec1ffc163e9b1c03.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 2769,
+        "height": 2160
+      },
+      {
+        "image": "./inspiration-references/lantern-0.webp",
+        "caption": "豫园生肖灯彩｜看中心符号如何成为到访记忆点",
+        "sourceName": "上海市政府国际服务门户｜新春灯会",
+        "creator": "图源：Yuyuan Garden Malls（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/9b/9b14ac2ed6cf41b99e2ec0f0316b48fd/cd14c3b2c2985217a33ee49c373a1b59.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 1620
+      }
+    ]
+  },
+  {
+    "campaignId": "S01",
+    "businessId": "inssea",
+    "title": "灯下的一晚城市假期",
+    "subtitle": "在INSSEA把赶场改成慢下来",
+    "seasonalAngle": "在INSSEA把赶场改成慢下来",
+    "keywords": [
+      "庭院灯影",
+      "新春夜宴",
+      "城市微度假",
+      "节日社交"
+    ],
+    "themeInspiration": "独立场地以低位灯、庭院桌席和迎宾茶承接新春社交，不复制楼内寻宝。",
+    "seasonalSignals": [
+      {
+        "name": "新春灯会与商业街区",
+        "description": "2026豫园及多个街区有灯会公开记录；2027安排待核。 INS关注：水乡鱼灯提供低照度庭院氛围参考。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "迎新消费窗口",
+        "description": "上海已公布2026年12月至2027年2月迎新零售推广；适用业态与参与资格需核实。 INS关注：城市迎新活动提示团聚客流，但INSSEA容量与排期需独立核算。",
+        "status": "已公布",
+        "source": "https://www.shio.gov.cn/TrueCMS/shxwbgs/ywts/content/2e8aa3e7-ca19-4fd4-b1cc-39b82a5b05b5.htm",
+        "year": "2026.12—2027.02"
+      }
+    ],
+    "resources": [
+      {
+        "name": "豫园灯会",
+        "category": "城市节庆",
+        "status": "周期性资源",
+        "potentialValue": "研究灯彩与街区商业的串联；2027档期待核",
+        "source": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html"
+      },
+      {
+        "name": "原创生肖艺术家",
+        "category": "艺术委约",
+        "status": "灵感方向",
+        "potentialValue": "按原创羊形与灯彩工艺筛选作者，具体名单待补",
+        "source": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html"
+      },
+      {
+        "name": "喜羊羊与灰太狼",
+        "category": "动画IP",
+        "status": "待接洽",
+        "potentialValue": "仅研究授权路径；未获许可不使用角色图像",
+        "source": ""
+      }
+    ],
+    "activationIdeas": {
+      "space": "餐桌与水岸灯影形成小型庭院",
+      "experience": "预约一段灯下晚餐与祝福时刻",
+      "commerce": "双人夜宴和热饮组合分时售卖",
+      "content": "记录席间灯影与朋友的祝福"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/lantern-2.webp",
+        "caption": "蟠龙新天地鱼灯｜参考水面、低位光与庭院停留",
+        "sourceName": "上海市政府国际服务门户｜新春灯会",
+        "creator": "图源：Panlong Xintiandi（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/1a/1ac52714c80e4066ad06ed6e5a5937a0/c35abe5fdbb22f2d1ddc34106149f1b5.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 1620
+      },
+      {
+        "image": "./inspiration-references/lantern-1.webp",
+        "caption": "泗泾古镇灯会｜参考灯彩与街巷路径的关系",
+        "sourceName": "上海市政府国际服务门户｜新春灯会",
+        "creator": "图源：Shanghai Municipal Administration of Culture and Tourism（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/f7/f771a293ab014ad5a88d12eca5871cd9/cb6e405bb38ffab4ab7712326ad11d41.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 2160,
+        "height": 2656
+      },
+      {
+        "image": "./inspiration-references/lantern-4.webp",
+        "caption": "南翔古镇灯彩｜参考小尺度店招与节日灯光",
+        "sourceName": "上海市政府国际服务门户｜新春灯会",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/13/1376acca3dc54e4eb655822c3b7145b0/295ddc92092d7d79ec1ffc163e9b1c03.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 2769,
+        "height": 2160
+      }
+    ]
+  },
+  {
+    "campaignId": "S01",
+    "businessId": "brandPopups",
+    "title": "让一盏灯成为一次合作",
+    "subtitle": "非遗技艺与原创生肖的轻量联名",
+    "seasonalAngle": "非遗技艺与原创生肖的轻量联名",
+    "keywords": [
+      "非遗灯彩",
+      "生肖艺术",
+      "原创羊形",
+      "授权待接洽"
+    ],
+    "themeInspiration": "以灯彩工艺为合作切口，优先原创生肖与可售的小型节庆物件。",
+    "seasonalSignals": [
+      {
+        "name": "新春灯会与商业街区",
+        "description": "2026豫园及多个街区有灯会公开记录；2027安排待核。 INS关注：豫园灯会证明灯彩可形成独立到访理由。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "迎新消费窗口",
+        "description": "上海已公布2026年12月至2027年2月迎新零售推广；适用业态与参与资格需核实。 INS关注：迎新零售推广可研究礼赠需求，合作条件仍需核实。",
+        "status": "已公布",
+        "source": "https://www.shio.gov.cn/TrueCMS/shxwbgs/ywts/content/2e8aa3e7-ca19-4fd4-b1cc-39b82a5b05b5.htm",
+        "year": "2026.12—2027.02"
+      }
+    ],
+    "resources": [
+      {
+        "name": "豫园灯会",
+        "category": "城市节庆",
+        "status": "周期性资源",
+        "potentialValue": "研究灯彩与街区商业的串联；2027档期待核",
+        "source": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html"
+      },
+      {
+        "name": "原创生肖艺术家",
+        "category": "艺术委约",
+        "status": "灵感方向",
+        "potentialValue": "按原创羊形与灯彩工艺筛选作者，具体名单待补",
+        "source": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html"
+      },
+      {
+        "name": "喜羊羊与灰太狼",
+        "category": "动画IP",
+        "status": "待接洽",
+        "potentialValue": "仅研究授权路径；未获许可不使用角色图像",
+        "source": ""
+      }
+    ],
+    "activationIdeas": {
+      "space": "一处可近看的灯彩工艺展示位",
+      "experience": "预约小灯制作或艺术家分享",
+      "commerce": "编号小灯与门店礼盒组合",
+      "content": "记录从材料到点亮的制作过程"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/lantern-0.webp",
+        "caption": "豫园生肖灯彩｜看中心符号如何成为到访记忆点",
+        "sourceName": "上海市政府国际服务门户｜新春灯会",
+        "creator": "图源：Yuyuan Garden Malls（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/9b/9b14ac2ed6cf41b99e2ec0f0316b48fd/cd14c3b2c2985217a33ee49c373a1b59.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 1620
+      },
+      {
+        "image": "./inspiration-references/lantern-1.webp",
+        "caption": "泗泾古镇灯会｜参考灯彩与街巷路径的关系",
+        "sourceName": "上海市政府国际服务门户｜新春灯会",
+        "creator": "图源：Shanghai Municipal Administration of Culture and Tourism（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/f7/f771a293ab014ad5a88d12eca5871cd9/cb6e405bb38ffab4ab7712326ad11d41.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 2160,
+        "height": 2656
+      },
+      {
+        "image": "./inspiration-references/lantern-3.webp",
+        "caption": "今潮8弄灯会｜参考商业街区的多层入口与夜间人流",
+        "sourceName": "上海市政府国际服务门户｜新春灯会",
+        "creator": "图源：Shanghai Municipal Administration of Culture and Tourism（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/e9/e965fe5faaa54d4296643efeb48b2226/7e2825a514417e449bcd89c36416491f.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 982
+      }
+    ]
+  },
+  {
+    "campaignId": "S02",
+    "businessId": "insland",
+    "title": "把花鸟市场搬进城市日常",
+    "subtitle": "借花卉节的城市关注，做有货可买的春日街区",
+    "seasonalAngle": "借花卉节的城市关注，做有货可买的春日街区",
+    "keywords": [
+      "花鸟市场",
+      "园艺生活",
+      "花卉供应链",
+      "青年摊主"
+    ],
+    "themeInspiration": "以宝丰花鸟市场为待调研线索；不在未核实前写地址、营业信息或合作关系。",
+    "seasonalSignals": [
+      {
+        "name": "城市花卉节",
+        "description": "2026上海国际花卉节覆盖植物园与商业片区；2027时间与合作入口待核。 INS关注：花卉节多片区布局说明花可以组织城市路线。",
+        "status": "周期性资源",
+        "source": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "青年创作公开展",
+        "description": "SIVA在2026公开毕业展与作品；新的展览排期与INS合作分开确认。 INS关注：高校毕业展提供青年创作者渠道，不能等同合作已落地。",
+        "status": "周期性资源",
+        "source": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "上海国际花卉节",
+        "category": "城市节庆",
+        "status": "周期性资源",
+        "potentialValue": "研究花卉供应链与城市分会场；2027档期待核",
+        "source": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html"
+      },
+      {
+        "name": "上海视觉艺术学院",
+        "category": "高校",
+        "status": "洽谈中",
+        "potentialValue": "按33提供信息为洽谈中／规划中，未确认落地",
+        "source": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm"
+      },
+      {
+        "name": "中国国际花卉园艺展览会",
+        "category": "行业展会",
+        "status": "周期性资源",
+        "potentialValue": "2026北京展为历史依据；研究花材与园艺供应商，2027城市、日期和参展商另核",
+        "source": "https://www.hortiflorexpo.com/"
+      },
+      {
+        "name": "宝丰花鸟市场",
+        "category": "在地调研线索",
+        "status": "灵感方向",
+        "potentialValue": "用户指定线索；营业状态、地址及可合作商户待实地核验",
+        "source": ""
+      }
+    ],
+    "activationIdeas": {
+      "space": "用花架与摊位编号组织春日街区",
+      "experience": "从认花到配盆完成一条体验路线",
+      "commerce": "鲜花小束和园艺入门包即时售卖",
+      "content": "让摊主讲清一种植物的养护故事"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/flowers-1.webp",
+        "caption": "2026花卉节场景｜参考植物与步行尺度的组合",
+        "sourceName": "上海市政府｜上海国际花卉节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html",
+        "imageUrl": "https://www.shanghai.gov.cn/cmsres/c9/c9a357b300954eb79d744a072b71dede/e206b2053d9f367b843e8438c8e832dc.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 600,
+        "height": 375
+      },
+      {
+        "image": "./inspiration-references/flowers-3.webp",
+        "caption": "花卉节黄浦片区｜参考植物装置作为街区路标",
+        "sourceName": "上海市政府｜上海国际花卉节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html",
+        "imageUrl": "https://www.shanghai.gov.cn/cmsres/3f/3f234e5a9e464822933afde70f37651c/0161290a9cd8bb5f200df744d44a7ead.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 600,
+        "height": 375
+      },
+      {
+        "image": "./inspiration-references/flowers-6.webp",
+        "caption": "花卉节徐汇片区｜参考公共花园与城市日常的关系",
+        "sourceName": "上海市政府｜上海国际花卉节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html",
+        "imageUrl": "https://www.shanghai.gov.cn/cmsres/19/19b97160d1604eb6aebbe7e91b1f439f/bc1eebf827d1012196aaa9542ac507e9.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 600,
+        "height": 375
+      }
+    ]
+  },
+  {
+    "campaignId": "S02",
+    "businessId": "insClubs",
+    "title": "门店长出一份春日菜单",
+    "subtitle": "让花艺与咖啡餐酒共同成为可购买内容",
+    "seasonalAngle": "让花艺与咖啡餐酒共同成为可购买内容",
+    "keywords": [
+      "花器小物",
+      "花艺主理人",
+      "春日菜单",
+      "限定产品"
+    ],
+    "themeInspiration": "一店一款花色、一件花器，把春日消费做成具体产品而非统一换装。",
+    "seasonalSignals": [
+      {
+        "name": "城市花卉节",
+        "description": "2026上海国际花卉节覆盖植物园与商业片区；2027时间与合作入口待核。 INS关注：花卉节将园艺带入商业街区，门店可承接小额购买。",
+        "status": "周期性资源",
+        "source": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "青年创作公开展",
+        "description": "SIVA在2026公开毕业展与作品；新的展览排期与INS合作分开确认。 INS关注：青年设计作品提示产品包装合作的可研究方向。",
+        "status": "周期性资源",
+        "source": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "上海国际花卉节",
+        "category": "城市节庆",
+        "status": "周期性资源",
+        "potentialValue": "研究花卉供应链与城市分会场；2027档期待核",
+        "source": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html"
+      },
+      {
+        "name": "上海视觉艺术学院",
+        "category": "高校",
+        "status": "洽谈中",
+        "potentialValue": "按33提供信息为洽谈中／规划中，未确认落地",
+        "source": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm"
+      },
+      {
+        "name": "中国国际花卉园艺展览会",
+        "category": "行业展会",
+        "status": "周期性资源",
+        "potentialValue": "2026北京展为历史依据；研究花材与园艺供应商，2027城市、日期和参展商另核",
+        "source": "https://www.hortiflorexpo.com/"
+      },
+      {
+        "name": "宝丰花鸟市场",
+        "category": "在地调研线索",
+        "status": "灵感方向",
+        "potentialValue": "用户指定线索；营业状态、地址及可合作商户待实地核验",
+        "source": ""
+      }
+    ],
+    "activationIdeas": {
+      "space": "吧台一角作为花艺主理人摊位",
+      "experience": "买一杯饮品并学习一枝花的搭配",
+      "commerce": "菜单与小花束分别标价组合推荐",
+      "content": "由主理人解释菜单的花色灵感"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/flowers-3.webp",
+        "caption": "花卉节黄浦片区｜参考植物装置作为街区路标",
+        "sourceName": "上海市政府｜上海国际花卉节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html",
+        "imageUrl": "https://www.shanghai.gov.cn/cmsres/3f/3f234e5a9e464822933afde70f37651c/0161290a9cd8bb5f200df744d44a7ead.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 600,
+        "height": 375
+      },
+      {
+        "image": "./inspiration-references/flowers-6.webp",
+        "caption": "花卉节徐汇片区｜参考公共花园与城市日常的关系",
+        "sourceName": "上海市政府｜上海国际花卉节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html",
+        "imageUrl": "https://www.shanghai.gov.cn/cmsres/19/19b97160d1604eb6aebbe7e91b1f439f/bc1eebf827d1012196aaa9542ac507e9.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 600,
+        "height": 375
+      },
+      {
+        "image": "./inspiration-references/sivafashion-2.webp",
+        "caption": "SIVA时尚设计毕业展｜参考物件、颜色与步行界面",
+        "sourceName": "上海视觉艺术学院｜时尚设计与传播毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/12/39/6549246a46f5b4b4004734fb45df/c0078bb1-93b1-4269-8edc-8918fe5f7a0e.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 718
+      }
+    ]
+  },
+  {
+    "campaignId": "S02",
+    "businessId": "inssea",
+    "title": "春日草坪上的一张桌",
+    "subtitle": "INSSEA独立呈现花园与日落餐酒",
+    "seasonalAngle": "INSSEA独立呈现花园与日落餐酒",
+    "keywords": [
+      "草坪野餐",
+      "园艺体验",
+      "日落餐酒",
+      "花园下午茶"
+    ],
+    "themeInspiration": "把可坐、可吃、可动手的花园桌放在中心，植物选择随场地养护条件调整。",
+    "seasonalSignals": [
+      {
+        "name": "城市花卉节",
+        "description": "2026上海国际花卉节覆盖植物园与商业片区；2027时间与合作入口待核。 INS关注：植物园花卉展示提供可近距离学习的园艺语言。",
+        "status": "周期性资源",
+        "source": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "青年创作公开展",
+        "description": "SIVA在2026公开毕业展与作品；新的展览排期与INS合作分开确认。 INS关注：城市分会场的公共花园提示短距离微度假的到访理由。",
+        "status": "周期性资源",
+        "source": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "上海国际花卉节",
+        "category": "城市节庆",
+        "status": "周期性资源",
+        "potentialValue": "研究花卉供应链与城市分会场；2027档期待核",
+        "source": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html"
+      },
+      {
+        "name": "上海视觉艺术学院",
+        "category": "高校",
+        "status": "洽谈中",
+        "potentialValue": "按33提供信息为洽谈中／规划中，未确认落地",
+        "source": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm"
+      },
+      {
+        "name": "中国国际花卉园艺展览会",
+        "category": "行业展会",
+        "status": "周期性资源",
+        "potentialValue": "2026北京展为历史依据；研究花材与园艺供应商，2027城市、日期和参展商另核",
+        "source": "https://www.hortiflorexpo.com/"
+      },
+      {
+        "name": "宝丰花鸟市场",
+        "category": "在地调研线索",
+        "status": "灵感方向",
+        "potentialValue": "用户指定线索；营业状态、地址及可合作商户待实地核验",
+        "source": ""
+      }
+    ],
+    "activationIdeas": {
+      "space": "在草坪设置花园共享桌",
+      "experience": "小型插花课衔接日落餐酒",
+      "commerce": "预约下午茶并加购花材包",
+      "content": "拍摄同一张桌从白天到黄昏"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/flowers-5.webp",
+        "caption": "植物园花卉展示｜参考可近看、可学习的园艺陈列",
+        "sourceName": "上海市政府｜上海国际花卉节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html",
+        "imageUrl": "https://www.shanghai.gov.cn/cmsres/67/678c66e008514d0db69dd00d4b251664/37001756eb7741468ec4af26368b6c13.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 600,
+        "height": 375
+      },
+      {
+        "image": "./inspiration-references/flowers-6.webp",
+        "caption": "花卉节徐汇片区｜参考公共花园与城市日常的关系",
+        "sourceName": "上海市政府｜上海国际花卉节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html",
+        "imageUrl": "https://www.shanghai.gov.cn/cmsres/19/19b97160d1604eb6aebbe7e91b1f439f/bc1eebf827d1012196aaa9542ac507e9.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 600,
+        "height": 375
+      },
+      {
+        "image": "./inspiration-references/flowers-3.webp",
+        "caption": "花卉节黄浦片区｜参考植物装置作为街区路标",
+        "sourceName": "上海市政府｜上海国际花卉节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html",
+        "imageUrl": "https://www.shanghai.gov.cn/cmsres/3f/3f234e5a9e464822933afde70f37651c/0161290a9cd8bb5f200df744d44a7ead.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 600,
+        "height": 375
+      }
+    ]
+  },
+  {
+    "campaignId": "S02",
+    "businessId": "brandPopups",
+    "title": "花与青年艺术共同开场",
+    "subtitle": "从城市花卉资源接到可落地的艺术小展",
+    "seasonalAngle": "从城市花卉资源接到可落地的艺术小展",
+    "keywords": [
+      "国际花卉节",
+      "花卉园艺展",
+      "SIVA",
+      "春季小展"
+    ],
+    "themeInspiration": "让花艺设计师与青年艺术家围绕一件花器或一组材料共同创作。",
+    "seasonalSignals": [
+      {
+        "name": "城市花卉节",
+        "description": "2026上海国际花卉节覆盖植物园与商业片区；2027时间与合作入口待核。 INS关注：2026花卉节给出跨片区合作历史依据。",
+        "status": "周期性资源",
+        "source": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "青年创作公开展",
+        "description": "SIVA在2026公开毕业展与作品；新的展览排期与INS合作分开确认。 INS关注：SIVA公开毕业展证明真实创作者来源，INS合作仍为洽谈中。",
+        "status": "周期性资源",
+        "source": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "上海国际花卉节",
+        "category": "城市节庆",
+        "status": "周期性资源",
+        "potentialValue": "研究花卉供应链与城市分会场；2027档期待核",
+        "source": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html"
+      },
+      {
+        "name": "上海视觉艺术学院",
+        "category": "高校",
+        "status": "洽谈中",
+        "potentialValue": "按33提供信息为洽谈中／规划中，未确认落地",
+        "source": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm"
+      },
+      {
+        "name": "中国国际花卉园艺展览会",
+        "category": "行业展会",
+        "status": "周期性资源",
+        "potentialValue": "2026北京展为历史依据；研究花材与园艺供应商，2027城市、日期和参展商另核",
+        "source": "https://www.hortiflorexpo.com/"
+      },
+      {
+        "name": "宝丰花鸟市场",
+        "category": "在地调研线索",
+        "status": "灵感方向",
+        "potentialValue": "用户指定线索；营业状态、地址及可合作商户待实地核验",
+        "source": ""
+      }
+    ],
+    "activationIdeas": {
+      "space": "花材与青年作品共同组成一处小展",
+      "experience": "小型导览接续花艺工作坊",
+      "commerce": "花器联名与小作品寄售先明确分成",
+      "content": "公布创作过程与材料档案"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/flowers-6.webp",
+        "caption": "花卉节徐汇片区｜参考公共花园与城市日常的关系",
+        "sourceName": "上海市政府｜上海国际花卉节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html",
+        "imageUrl": "https://www.shanghai.gov.cn/cmsres/19/19b97160d1604eb6aebbe7e91b1f439f/bc1eebf827d1012196aaa9542ac507e9.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 600,
+        "height": 375
+      },
+      {
+        "image": "./inspiration-references/sivafashion-1.webp",
+        "caption": "SIVA时尚设计毕业展｜参考青年创作与小尺度展示",
+        "sourceName": "上海视觉艺术学院｜时尚设计与传播毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/12/39/6549246a46f5b4b4004734fb45df/cb9d9959-417c-4429-a216-ea21ad926489.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 718
+      },
+      {
+        "image": "./inspiration-references/sivafashion-3.webp",
+        "caption": "SIVA时尚设计毕业展｜参考作品组与展签的信息密度",
+        "sourceName": "上海视觉艺术学院｜时尚设计与传播毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/12/39/6549246a46f5b4b4004734fb45df/6946ced9-edcc-4624-b0ff-873a903f5eab.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 718
+      }
+    ]
+  },
+  {
+    "campaignId": "S03",
+    "businessId": "insland",
+    "title": "把整幢楼变成现实副本",
+    "subtitle": "用路线与反馈形成能完成的玩家任务",
+    "seasonalAngle": "用路线与反馈形成能完成的玩家任务",
+    "keywords": [
+      "现实关卡",
+      "楼层地图",
+      "玩家任务",
+      "进度反馈"
+    ],
+    "themeInspiration": "用原创关卡图标和任务反馈设计现实副本；未获许可不使用商业游戏角色。",
+    "seasonalSignals": [
+      {
+        "name": "暑期玩家聚集",
+        "description": "2026 BW于7月举办；2027日程尚需官方核对。 INS关注：BW历史档期在7月，与本季玩家兴趣相接。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260702/d4d4d8cb1c9644b2849b5e6bcff46324.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "游戏与数字交互",
+        "description": "SIVA 2026展览包含游戏设计与交互装置；ChinaJoy为7月底的延伸参考。 INS关注：高校交互毕业展提供低成本实体反馈原型参考。",
+        "status": "周期性资源",
+        "source": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "Minecraft中国版",
+        "category": "游戏IP",
+        "status": "待接洽",
+        "potentialValue": "单独核验网易／Mojang等当前权利主体与范围，不归属腾讯",
+        "source": "https://ir.netease.com/node/9046"
+      },
+      {
+        "name": "腾讯游戏",
+        "category": "游戏平台",
+        "status": "待接洽",
+        "potentialValue": "按具体游戏分别核授权与商业使用许可",
+        "source": "https://game.qq.com/"
+      },
+      {
+        "name": "SIVA数字交互创作者",
+        "category": "高校／独立作者",
+        "status": "待接洽",
+        "potentialValue": "从公开作品研究实体任务与原创游戏原型",
+        "source": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm"
+      },
+      {
+        "name": "BW／ChinaJoy",
+        "category": "游戏活动",
+        "status": "周期性资源",
+        "potentialValue": "仅历史社群与参展案例，2027日程及合作待核",
+        "source": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260702/d4d4d8cb1c9644b2849b5e6bcff46324.html"
+      }
+    ],
+    "activationIdeas": {
+      "space": "楼层入口设置明确关卡编号",
+      "experience": "任务完成即时给出进度反馈",
+      "commerce": "终点兑换门店体验而非付费抽奖",
+      "content": "玩家分享自己的通关路线"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/gaming-5.webp",
+        "caption": "Joy Universe 3.0城市商业场景｜参考据点式主题入口",
+        "sourceName": "上海市政府国际服务门户｜夏季动漫游戏活动",
+        "creator": "图源：Jing'an district（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260702/d4d4d8cb1c9644b2849b5e6bcff46324.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/df/df94f1f82acf4fa9904eacc8a72aa179/1af89fed0bc8bd12f596dd0bc5507bde.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 720
+      },
+      {
+        "image": "./inspiration-references/gaming-2.webp",
+        "caption": "BilibiliWorld官方活动海报｜参考社群聚集与活动节奏",
+        "sourceName": "上海市政府国际服务门户｜夏季动漫游戏活动",
+        "creator": "图源：BilibiliWorld（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260702/d4d4d8cb1c9644b2849b5e6bcff46324.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/4c/4c017eecd0f24b95b938699b369ae462/470acdc21feb1a5253079b06299d26d9.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 2048,
+        "height": 1150
+      },
+      {
+        "image": "./inspiration-references/siva-2.webp",
+        "caption": "SIVA数字交互毕业展现场｜参考观众与作品的距离",
+        "sourceName": "上海视觉艺术学院｜超前反馈毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/ea/21/d6d7eb5c4e11a3c042943565a41a/fbb93dda-f2bb-4c6a-b82f-41f6e2b93ef0.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 576,
+        "height": 383
+      }
+    ]
+  },
+  {
+    "campaignId": "S03",
+    "businessId": "insClubs",
+    "title": "每家门店都是一个副本",
+    "subtitle": "让挑战与真实门店消费相互承接",
+    "seasonalAngle": "让挑战与真实门店消费相互承接",
+    "keywords": [
+      "门店挑战",
+      "玩家集章",
+      "限定菜单",
+      "队友协作"
+    ],
+    "themeInspiration": "每店只保留一项易理解任务，避免让员工承担复杂游戏主持。",
+    "seasonalSignals": [
+      {
+        "name": "暑期玩家聚集",
+        "description": "2026 BW于7月举办；2027日程尚需官方核对。 INS关注：暑期游戏展聚集同好，门店可提供会后聚会内容。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260702/d4d4d8cb1c9644b2849b5e6bcff46324.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "游戏与数字交互",
+        "description": "SIVA 2026展览包含游戏设计与交互装置；ChinaJoy为7月底的延伸参考。 INS关注：城市游戏商业联动提供据点式路径参考。",
+        "status": "周期性资源",
+        "source": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "Minecraft中国版",
+        "category": "游戏IP",
+        "status": "待接洽",
+        "potentialValue": "单独核验网易／Mojang等当前权利主体与范围，不归属腾讯",
+        "source": "https://ir.netease.com/node/9046"
+      },
+      {
+        "name": "腾讯游戏",
+        "category": "游戏平台",
+        "status": "待接洽",
+        "potentialValue": "按具体游戏分别核授权与商业使用许可",
+        "source": "https://game.qq.com/"
+      },
+      {
+        "name": "SIVA数字交互创作者",
+        "category": "高校／独立作者",
+        "status": "待接洽",
+        "potentialValue": "从公开作品研究实体任务与原创游戏原型",
+        "source": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm"
+      },
+      {
+        "name": "BW／ChinaJoy",
+        "category": "游戏活动",
+        "status": "周期性资源",
+        "potentialValue": "仅历史社群与参展案例，2027日程及合作待核",
+        "source": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260702/d4d4d8cb1c9644b2849b5e6bcff46324.html"
+      }
+    ],
+    "activationIdeas": {
+      "space": "门店用统一关卡牌表达规则",
+      "experience": "两人完成一项短时协作挑战",
+      "commerce": "任务权益与限定菜单分开说明",
+      "content": "记录不同队伍的店内通关瞬间"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/gaming-5.webp",
+        "caption": "Joy Universe 3.0城市商业场景｜参考据点式主题入口",
+        "sourceName": "上海市政府国际服务门户｜夏季动漫游戏活动",
+        "creator": "图源：Jing'an district（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260702/d4d4d8cb1c9644b2849b5e6bcff46324.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/df/df94f1f82acf4fa9904eacc8a72aa179/1af89fed0bc8bd12f596dd0bc5507bde.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 720
+      },
+      {
+        "image": "./inspiration-references/gaming-4.webp",
+        "caption": "豫园游戏联动场景｜参考实体街区与玩家文化的连接",
+        "sourceName": "上海市政府国际服务门户｜夏季动漫游戏活动",
+        "creator": "图源：Huangpu district（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260702/d4d4d8cb1c9644b2849b5e6bcff46324.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/aa/aa5376f7bca74119b90f4b6703c965ea/033ccde81b74a28945a97c73f6eac8fa.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 1080
+      },
+      {
+        "image": "./inspiration-references/gaming-1.webp",
+        "caption": "CCG EXPO官方活动资料｜参考玩家身份与入场信息表达",
+        "sourceName": "上海市政府国际服务门户｜夏季动漫游戏活动",
+        "creator": "图源：CCG Expo（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260702/d4d4d8cb1c9644b2849b5e6bcff46324.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/3c/3c398fad4bd3454ebef39bfa74a99d34/c89912851cb115bcd254ef29ca22d4ae.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 560,
+        "height": 260
+      }
+    ]
+  },
+  {
+    "campaignId": "S03",
+    "businessId": "inssea",
+    "title": "户外组队的一局游戏",
+    "subtitle": "在INSSEA做独立的玩家营地与观赛",
+    "seasonalAngle": "在INSSEA做独立的玩家营地与观赛",
+    "keywords": [
+      "户外营地",
+      "团队挑战",
+      "玩家社群",
+      "观赛授权"
+    ],
+    "themeInspiration": "以可移动任务桌和休息区组织玩家聚会，赛事转播先取得许可。",
+    "seasonalSignals": [
+      {
+        "name": "暑期玩家聚集",
+        "description": "2026 BW于7月举办；2027日程尚需官方核对。 INS关注：BW历史玩家活动提示暑期社群需求。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260702/d4d4d8cb1c9644b2849b5e6bcff46324.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "游戏与数字交互",
+        "description": "SIVA 2026展览包含游戏设计与交互装置；ChinaJoy为7月底的延伸参考。 INS关注：ChinaJoy为7月底延伸参考，不误写为本季已确认同期活动。",
+        "status": "周期性资源",
+        "source": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "Minecraft中国版",
+        "category": "游戏IP",
+        "status": "待接洽",
+        "potentialValue": "单独核验网易／Mojang等当前权利主体与范围，不归属腾讯",
+        "source": "https://ir.netease.com/node/9046"
+      },
+      {
+        "name": "腾讯游戏",
+        "category": "游戏平台",
+        "status": "待接洽",
+        "potentialValue": "按具体游戏分别核授权与商业使用许可",
+        "source": "https://game.qq.com/"
+      },
+      {
+        "name": "SIVA数字交互创作者",
+        "category": "高校／独立作者",
+        "status": "待接洽",
+        "potentialValue": "从公开作品研究实体任务与原创游戏原型",
+        "source": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm"
+      },
+      {
+        "name": "BW／ChinaJoy",
+        "category": "游戏活动",
+        "status": "周期性资源",
+        "potentialValue": "仅历史社群与参展案例，2027日程及合作待核",
+        "source": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260702/d4d4d8cb1c9644b2849b5e6bcff46324.html"
+      }
+    ],
+    "activationIdeas": {
+      "space": "营地任务桌与观赛休息区分开",
+      "experience": "小队接力任务控制每轮时长",
+      "commerce": "预约组队餐饮套餐承接停留",
+      "content": "记录队友分工与最终协作结果"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/gaming-3.webp",
+        "caption": "ChinaJoy现场资料｜参考玩家参与与可见的互动反馈",
+        "sourceName": "上海市政府国际服务门户｜夏季动漫游戏活动",
+        "creator": "图源：VCG（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260702/d4d4d8cb1c9644b2849b5e6bcff46324.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/82/820ec444afd948af9f39ef5bb53d1cc5/6e060a9ad2bd71cc997d6cd7fc09d03c.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1024,
+        "height": 639
+      },
+      {
+        "image": "./inspiration-references/gaming-2.webp",
+        "caption": "BilibiliWorld官方活动海报｜参考社群聚集与活动节奏",
+        "sourceName": "上海市政府国际服务门户｜夏季动漫游戏活动",
+        "creator": "图源：BilibiliWorld（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260702/d4d4d8cb1c9644b2849b5e6bcff46324.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/4c/4c017eecd0f24b95b938699b369ae462/470acdc21feb1a5253079b06299d26d9.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 2048,
+        "height": 1150
+      },
+      {
+        "image": "./inspiration-references/siva-3.webp",
+        "caption": "SIVA数字交互毕业展现场｜参考任务节点与信息节奏",
+        "sourceName": "上海视觉艺术学院｜超前反馈毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/ea/21/d6d7eb5c4e11a3c042943565a41a/1c56d969-68a7-4256-8eb3-5261d55aea3b.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 575,
+        "height": 382
+      }
+    ]
+  },
+  {
+    "campaignId": "S03",
+    "businessId": "brandPopups",
+    "title": "先厘清IP，再谈联名",
+    "subtitle": "授权路径和独立游戏原型同时研究",
+    "seasonalAngle": "授权路径和独立游戏原型同时研究",
+    "keywords": [
+      "Minecraft",
+      "腾讯游戏",
+      "独立工作室",
+      "设备体验"
+    ],
+    "themeInspiration": "Minecraft中国版与腾讯游戏分两条资源线，先核权利主体与使用范围。",
+    "seasonalSignals": [
+      {
+        "name": "暑期玩家聚集",
+        "description": "2026 BW于7月举办；2027日程尚需官方核对。 INS关注：官方游戏展有真实参展与社群场景可研究。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260702/d4d4d8cb1c9644b2849b5e6bcff46324.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "游戏与数字交互",
+        "description": "SIVA 2026展览包含游戏设计与交互装置；ChinaJoy为7月底的延伸参考。 INS关注：高校数字交互展提供非商业IP的原型合作入口。",
+        "status": "周期性资源",
+        "source": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "Minecraft中国版",
+        "category": "游戏IP",
+        "status": "待接洽",
+        "potentialValue": "单独核验网易／Mojang等当前权利主体与范围，不归属腾讯",
+        "source": "https://ir.netease.com/node/9046"
+      },
+      {
+        "name": "腾讯游戏",
+        "category": "游戏平台",
+        "status": "待接洽",
+        "potentialValue": "按具体游戏分别核授权与商业使用许可",
+        "source": "https://game.qq.com/"
+      },
+      {
+        "name": "SIVA数字交互创作者",
+        "category": "高校／独立作者",
+        "status": "待接洽",
+        "potentialValue": "从公开作品研究实体任务与原创游戏原型",
+        "source": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm"
+      },
+      {
+        "name": "BW／ChinaJoy",
+        "category": "游戏活动",
+        "status": "周期性资源",
+        "potentialValue": "仅历史社群与参展案例，2027日程及合作待核",
+        "source": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260702/d4d4d8cb1c9644b2849b5e6bcff46324.html"
+      }
+    ],
+    "activationIdeas": {
+      "space": "独立游戏试玩桌采用原创画面",
+      "experience": "开发者现场解释一个玩法原型",
+      "commerce": "外设试用与门店权益分开兑现",
+      "content": "邀请玩家记录一次原型反馈"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/gaming-1.webp",
+        "caption": "CCG EXPO官方活动资料｜参考玩家身份与入场信息表达",
+        "sourceName": "上海市政府国际服务门户｜夏季动漫游戏活动",
+        "creator": "图源：CCG Expo（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260702/d4d4d8cb1c9644b2849b5e6bcff46324.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/3c/3c398fad4bd3454ebef39bfa74a99d34/c89912851cb115bcd254ef29ca22d4ae.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 560,
+        "height": 260
+      },
+      {
+        "image": "./inspiration-references/gaming-3.webp",
+        "caption": "ChinaJoy现场资料｜参考玩家参与与可见的互动反馈",
+        "sourceName": "上海市政府国际服务门户｜夏季动漫游戏活动",
+        "creator": "图源：VCG（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-MajorConsumerEvents/20260702/d4d4d8cb1c9644b2849b5e6bcff46324.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/82/820ec444afd948af9f39ef5bb53d1cc5/6e060a9ad2bd71cc997d6cd7fc09d03c.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1024,
+        "height": 639
+      },
+      {
+        "image": "./inspiration-references/siva-5.webp",
+        "caption": "SIVA毕业作品展示资料｜参考原创游戏与反馈界面",
+        "sourceName": "上海视觉艺术学院｜超前反馈毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/ea/21/d6d7eb5c4e11a3c042943565a41a/de0fbd0c-37e4-4bb1-8bfc-a2342f494c21.png",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 594,
+        "height": 618
+      }
+    ]
+  },
+  {
+    "campaignId": "S04",
+    "businessId": "insland",
+    "title": "从蓝白日光走向夏夜",
+    "subtitle": "夏日空间需要一条清晰的昼夜过渡",
+    "seasonalAngle": "夏日空间需要一条清晰的昼夜过渡",
+    "keywords": [
+      "蓝白空间",
+      "日落动线",
+      "夏夜入口",
+      "光影变化"
+    ],
+    "themeInspiration": "以反射、水纹与低位光建立夏日空间，楼内不承诺新增真实泳池。",
+    "seasonalSignals": [
+      {
+        "name": "城市内的泳池休闲",
+        "description": "Amara上海官网提供户外泳池场景；仅面向住客，不把它写成公众派对资源。 INS关注：真实酒店户外泳池提供夏日尺度参考。",
+        "status": "周期性资源",
+        "source": "https://shanghai.amarahotels.com/facilities",
+        "year": "官网未标年份"
+      },
+      {
+        "name": "从日落到夜间消费",
+        "description": "2026上海夜生活系列已有多点餐饮、音乐与夜间活动公开记录；2027安排待核。 INS关注：上海夜生活历史活动提供从傍晚接到夜间的内容依据。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-PlanANightOut/20260608/6a9a6187e3f54378b534ec023a0b805a.html",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "Amara Shanghai",
+        "category": "空间案例",
+        "status": "灵感方向",
+        "potentialValue": "参考官方泳池尺度与休闲场景，不代表开放公众或合作",
+        "source": "https://shanghai.amarahotels.com/facilities"
+      },
+      {
+        "name": "AlphaTheta",
+        "category": "音乐设备",
+        "status": "待接洽",
+        "potentialValue": "研究便携DJ系统与设备体验；本地供货、试用和商业合作未确认",
+        "source": "https://alphatheta.com/en/"
+      },
+      {
+        "name": "Speedo",
+        "category": "泳装品牌",
+        "status": "待接洽",
+        "potentialValue": "研究泳装试用与池边物件；中国团队、授权范围及联名条件待接洽",
+        "source": "https://speedo.com/"
+      }
+    ],
+    "activationIdeas": {
+      "space": "入口设置轻量水纹反射界面",
+      "experience": "用日落时段串联到夜场入口",
+      "commerce": "夏日轻饮衔接门店夜间消费",
+      "content": "同一机位记录日光到夜灯"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/pool-3.webp",
+        "caption": "Amara上海官方户外泳池图｜参考池边休闲尺度；不是INS现场",
+        "sourceName": "Amara Shanghai｜酒店官方设施",
+        "creator": "发布：Amara Shanghai；摄影者未单列",
+        "year": "官网未标年份",
+        "sourceUrl": "https://shanghai.amarahotels.com/facilities",
+        "imageUrl": "https://shanghai.amarahotels.com/sites/hotels/files/styles/facility_thumbnail/public/facility/Pool.jpg.webp?itok=9jGKh7iL",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1400,
+        "height": 788
+      },
+      {
+        "image": "./inspiration-references/light-0.webp",
+        "caption": "TOP中央公园光影活动现场｜参考音乐、光影与小型聚集",
+        "sourceName": "上海市政府国际服务门户｜普陀光影节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/4716d7bd3c2744ae90d43357245fe0aa.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/67/67622697624748628d61bab4a07f9bd4/2382c315a6ba396be1932dd8dafaff52.png",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1269,
+        "height": 846
+      }
+    ]
+  },
+  {
+    "campaignId": "S04",
+    "businessId": "insClubs",
+    "title": "一份酒单接力一个夜晚",
+    "subtitle": "门店DJ接力与限定产品各自有节奏",
+    "seasonalAngle": "门店DJ接力与限定产品各自有节奏",
+    "keywords": [
+      "DJ接力",
+      "夏日菜单",
+      "穿搭社交",
+      "夜间路线"
+    ],
+    "themeInspiration": "让各店用不同音乐时段与酒单表达夏夜，演出人员与版权单独确认。",
+    "seasonalSignals": [
+      {
+        "name": "城市内的泳池休闲",
+        "description": "Amara上海官网提供户外泳池场景；仅面向住客，不把它写成公众派对资源。 INS关注：上海夜生活活动显示多点串联的历史实践。",
+        "status": "周期性资源",
+        "source": "https://shanghai.amarahotels.com/facilities",
+        "year": "官网未标年份"
+      },
+      {
+        "name": "从日落到夜间消费",
+        "description": "2026上海夜生活系列已有多点餐饮、音乐与夜间活动公开记录；2027安排待核。 INS关注：户外泳池的休闲节奏可转译为早场轻饮，不宣称酒店合作。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-PlanANightOut/20260608/6a9a6187e3f54378b534ec023a0b805a.html",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "Amara Shanghai",
+        "category": "空间案例",
+        "status": "灵感方向",
+        "potentialValue": "参考官方泳池尺度与休闲场景，不代表开放公众或合作",
+        "source": "https://shanghai.amarahotels.com/facilities"
+      },
+      {
+        "name": "AlphaTheta",
+        "category": "音乐设备",
+        "status": "待接洽",
+        "potentialValue": "研究便携DJ系统与设备体验；本地供货、试用和商业合作未确认",
+        "source": "https://alphatheta.com/en/"
+      },
+      {
+        "name": "Speedo",
+        "category": "泳装品牌",
+        "status": "待接洽",
+        "potentialValue": "研究泳装试用与池边物件；中国团队、授权范围及联名条件待接洽",
+        "source": "https://speedo.com/"
+      }
+    ],
+    "activationIdeas": {
+      "space": "以时间牌标出各店音乐时段",
+      "experience": "按喜好选择一段DJ接力路线",
+      "commerce": "夏日限定饮品保持单店结算",
+      "content": "发布穿搭与音乐片段的短记录"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/light-0.webp",
+        "caption": "TOP中央公园光影活动现场｜参考音乐、光影与小型聚集",
+        "sourceName": "上海市政府国际服务门户｜普陀光影节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/4716d7bd3c2744ae90d43357245fe0aa.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/67/67622697624748628d61bab4a07f9bd4/2382c315a6ba396be1932dd8dafaff52.png",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1269,
+        "height": 846
+      },
+      {
+        "image": "./inspiration-references/pool-3.webp",
+        "caption": "Amara上海官方户外泳池图｜参考池边休闲尺度；不是INS现场",
+        "sourceName": "Amara Shanghai｜酒店官方设施",
+        "creator": "发布：Amara Shanghai；摄影者未单列",
+        "year": "官网未标年份",
+        "sourceUrl": "https://shanghai.amarahotels.com/facilities",
+        "imageUrl": "https://shanghai.amarahotels.com/sites/hotels/files/styles/facility_thumbnail/public/facility/Pool.jpg.webp?itok=9jGKh7iL",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1400,
+        "height": 788
+      }
+    ]
+  },
+  {
+    "campaignId": "S04",
+    "businessId": "inssea",
+    "title": "Poolside不是大型舞台",
+    "subtitle": "INSSEA以池边停留和日落音乐为主角",
+    "seasonalAngle": "INSSEA以池边停留和日落音乐为主角",
+    "keywords": [
+      "Poolside Day Club",
+      "池畔餐酒",
+      "日落DJ",
+      "轻度假"
+    ],
+    "themeInspiration": "躺椅、遮阳、餐酒与小型DJ位保持尺度关系；泳池运营条件另行验收。",
+    "seasonalSignals": [
+      {
+        "name": "城市内的泳池休闲",
+        "description": "Amara上海官网提供户外泳池场景；仅面向住客，不把它写成公众派对资源。 INS关注：上海酒店官方泳池说明城市内存在短途休闲供给。",
+        "status": "周期性资源",
+        "source": "https://shanghai.amarahotels.com/facilities",
+        "year": "官网未标年份"
+      },
+      {
+        "name": "从日落到夜间消费",
+        "description": "2026上海夜生活系列已有多点餐饮、音乐与夜间活动公开记录；2027安排待核。 INS关注：本地夜间消费活动提示可衔接晚餐与音乐时段。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-PlanANightOut/20260608/6a9a6187e3f54378b534ec023a0b805a.html",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "Amara Shanghai",
+        "category": "空间案例",
+        "status": "灵感方向",
+        "potentialValue": "参考官方泳池尺度与休闲场景，不代表开放公众或合作",
+        "source": "https://shanghai.amarahotels.com/facilities"
+      },
+      {
+        "name": "AlphaTheta",
+        "category": "音乐设备",
+        "status": "待接洽",
+        "potentialValue": "研究便携DJ系统与设备体验；本地供货、试用和商业合作未确认",
+        "source": "https://alphatheta.com/en/"
+      },
+      {
+        "name": "Speedo",
+        "category": "泳装品牌",
+        "status": "待接洽",
+        "potentialValue": "研究泳装试用与池边物件；中国团队、授权范围及联名条件待接洽",
+        "source": "https://speedo.com/"
+      }
+    ],
+    "activationIdeas": {
+      "space": "池边座位与干湿动线先行划分",
+      "experience": "预约池畔时段衔接日落DJ",
+      "commerce": "座位预约与餐酒加购清楚标价",
+      "content": "记录水面与音乐随天色变化"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/pool-3.webp",
+        "caption": "Amara上海官方户外泳池图｜参考池边休闲尺度；不是INS现场",
+        "sourceName": "Amara Shanghai｜酒店官方设施",
+        "creator": "发布：Amara Shanghai；摄影者未单列",
+        "year": "官网未标年份",
+        "sourceUrl": "https://shanghai.amarahotels.com/facilities",
+        "imageUrl": "https://shanghai.amarahotels.com/sites/hotels/files/styles/facility_thumbnail/public/facility/Pool.jpg.webp?itok=9jGKh7iL",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1400,
+        "height": 788
+      },
+      {
+        "image": "./inspiration-references/light-0.webp",
+        "caption": "TOP中央公园光影活动现场｜参考音乐、光影与小型聚集",
+        "sourceName": "上海市政府国际服务门户｜普陀光影节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/4716d7bd3c2744ae90d43357245fe0aa.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/67/67622697624748628d61bab4a07f9bd4/2382c315a6ba396be1932dd8dafaff52.png",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1269,
+        "height": 846
+      }
+    ]
+  },
+  {
+    "campaignId": "S04",
+    "businessId": "brandPopups",
+    "title": "把夏日物件变成体验",
+    "subtitle": "泳装与音乐设备从试用而非贴标开始",
+    "seasonalAngle": "泳装与音乐设备从试用而非贴标开始",
+    "keywords": [
+      "泳装试穿",
+      "音乐设备",
+      "户外用品",
+      "夏日联名"
+    ],
+    "themeInspiration": "先研究泳装、便携音响与户外用品的真实使用场景，再筛品牌。",
+    "seasonalSignals": [
+      {
+        "name": "城市内的泳池休闲",
+        "description": "Amara上海官网提供户外泳池场景；仅面向住客，不把它写成公众派对资源。 INS关注：官方泳池场景提示防水与遮阳物件需求。",
+        "status": "周期性资源",
+        "source": "https://shanghai.amarahotels.com/facilities",
+        "year": "官网未标年份"
+      },
+      {
+        "name": "从日落到夜间消费",
+        "description": "2026上海夜生活系列已有多点餐饮、音乐与夜间活动公开记录；2027安排待核。 INS关注：城市夜间活动提供音乐设备使用情境，品牌均待接洽。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-PlanANightOut/20260608/6a9a6187e3f54378b534ec023a0b805a.html",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "Amara Shanghai",
+        "category": "空间案例",
+        "status": "灵感方向",
+        "potentialValue": "参考官方泳池尺度与休闲场景，不代表开放公众或合作",
+        "source": "https://shanghai.amarahotels.com/facilities"
+      },
+      {
+        "name": "AlphaTheta",
+        "category": "音乐设备",
+        "status": "待接洽",
+        "potentialValue": "研究便携DJ系统与设备体验；本地供货、试用和商业合作未确认",
+        "source": "https://alphatheta.com/en/"
+      },
+      {
+        "name": "Speedo",
+        "category": "泳装品牌",
+        "status": "待接洽",
+        "potentialValue": "研究泳装试用与池边物件；中国团队、授权范围及联名条件待接洽",
+        "source": "https://speedo.com/"
+      }
+    ],
+    "activationIdeas": {
+      "space": "一处可移动的夏日物件试用台",
+      "experience": "用耳机或设备完成短音乐体验",
+      "commerce": "品牌试用与门店购买权益分开",
+      "content": "用物件清单呈现一晚的夏日行装"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/pool-3.webp",
+        "caption": "Amara上海官方户外泳池图｜参考池边休闲尺度；不是INS现场",
+        "sourceName": "Amara Shanghai｜酒店官方设施",
+        "creator": "发布：Amara Shanghai；摄影者未单列",
+        "year": "官网未标年份",
+        "sourceUrl": "https://shanghai.amarahotels.com/facilities",
+        "imageUrl": "https://shanghai.amarahotels.com/sites/hotels/files/styles/facility_thumbnail/public/facility/Pool.jpg.webp?itok=9jGKh7iL",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1400,
+        "height": 788
+      },
+      {
+        "image": "./inspiration-references/light-0.webp",
+        "caption": "TOP中央公园光影活动现场｜参考音乐、光影与小型聚集",
+        "sourceName": "上海市政府国际服务门户｜普陀光影节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/4716d7bd3c2744ae90d43357245fe0aa.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/67/67622697624748628d61bab4a07f9bd4/2382c315a6ba396be1932dd8dafaff52.png",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1269,
+        "height": 846
+      }
+    ]
+  },
+  {
+    "campaignId": "S05",
+    "businessId": "insland",
+    "title": "从公园走进枫林假日",
+    "subtitle": "用真实秋日路线连接街区和楼内",
+    "seasonalAngle": "用真实秋日路线连接街区和楼内",
+    "keywords": [
+      "复兴公园",
+      "秋日漫游",
+      "自然材料",
+      "假日路线"
+    ],
+    "themeInspiration": "从复兴公园的树影与步行节奏提取空间语言，公园合作及活动许可另核。",
+    "seasonalSignals": [
+      {
+        "name": "公园秋日内容",
+        "description": "2026上海公园有自然生活与夜间活动记录；2027项目和许可待核。 INS关注：2026公园秋日活动提供城市自然内容依据。",
+        "status": "周期性资源",
+        "source": "https://mzj.sh.gov.cn/lnb-xw/20261007/5a3d6a905e8a49dd89045b66d776d995.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "时装季与举办年份",
+        "description": "SS2027发布季的历史活动发生在2026秋季；2027秋季日程不能据此推定。 INS关注：秋季时装周历史档期提供穿搭关注，季别不等于举办年份。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/be7cdb49fddb4506b403d743334221ab.html",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "上海时装周",
+        "category": "时尚活动",
+        "status": "周期性资源",
+        "potentialValue": "核对实际举办日期与官方合作条件",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/be7cdb49fddb4506b403d743334221ab.html"
+      },
+      {
+        "name": "Runway Club A/W",
+        "category": "INS策划",
+        "status": "灵感方向",
+        "potentialValue": "INS自有探索方向，不是官方时装周合作项目",
+        "source": ""
+      },
+      {
+        "name": "上海视觉艺术学院",
+        "category": "新锐创作者",
+        "status": "待接洽",
+        "potentialValue": "研究公开时尚作品与作者，具体委约待沟通",
+        "source": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm"
+      },
+      {
+        "name": "复兴公园",
+        "category": "在地路线",
+        "status": "灵感方向",
+        "potentialValue": "仅研究城市漫游；活动许可、使用边界待核",
+        "source": "https://mzj.sh.gov.cn/lnb-xw/20261007/5a3d6a905e8a49dd89045b66d776d995.html"
+      }
+    ],
+    "activationIdeas": {
+      "space": "入口用树影与路线信息建立秋意",
+      "experience": "提供一条短距离城市漫游建议",
+      "commerce": "回店热饮承接散步后的停留",
+      "content": "用同一路线记录树叶颜色变化"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/autumn-2.webp",
+        "caption": "辰山自然生活季资料｜参考秋日植物的层次与留白",
+        "sourceName": "上海市民政局｜公园秋日玩法",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://mzj.sh.gov.cn/lnb-xw/20261007/5a3d6a905e8a49dd89045b66d776d995.html",
+        "imageUrl": "https://mzj.sh.gov.cn/cmsres/af/afc5cd411f3a47b9b60859ffbc2551d9/0dae14a9f1acf675dee1396767aaccdc.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1417,
+        "height": 945
+      },
+      {
+        "image": "./inspiration-references/autumn-3.webp",
+        "caption": "古猗园秋夜活动资料｜参考树影与小型夜间演艺",
+        "sourceName": "上海市民政局｜公园秋日玩法",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://mzj.sh.gov.cn/lnb-xw/20261007/5a3d6a905e8a49dd89045b66d776d995.html",
+        "imageUrl": "https://mzj.sh.gov.cn/cmsres/4e/4eb8dad4f81441058f0d367624ac9e97/939be06b51776c0a5974c1a32308644c.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1181,
+        "height": 1772
+      },
+      {
+        "image": "./inspiration-references/flowers-6.webp",
+        "caption": "花卉节徐汇片区｜参考公共花园与城市日常的关系",
+        "sourceName": "上海市政府｜上海国际花卉节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.shanghai.gov.cn/nw31406/20260421/6f0ae0d63964454b8ba2da06ddf85fed.html",
+        "imageUrl": "https://www.shanghai.gov.cn/cmsres/19/19b97160d1604eb6aebbe7e91b1f439f/bc1eebf827d1012196aaa9542ac507e9.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 600,
+        "height": 375
+      }
+    ]
+  },
+  {
+    "campaignId": "S05",
+    "businessId": "insClubs",
+    "title": "一本假日Passport",
+    "subtitle": "把门店穿搭与秋季产品串成可走路线",
+    "seasonalAngle": "把门店穿搭与秋季产品串成可走路线",
+    "keywords": [
+      "假日Passport",
+      "门店穿搭",
+      "秋日新品",
+      "路线集章"
+    ],
+    "themeInspiration": "Passport只记录真实参与门店，每家店保留独立秋季产品与拍照点。",
+    "seasonalSignals": [
+      {
+        "name": "公园秋日内容",
+        "description": "2026上海公园有自然生活与夜间活动记录；2027项目和许可待核。 INS关注：公园秋游内容提示步行后到店需求。",
+        "status": "周期性资源",
+        "source": "https://mzj.sh.gov.cn/lnb-xw/20261007/5a3d6a905e8a49dd89045b66d776d995.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "时装季与举办年份",
+        "description": "SS2027发布季的历史活动发生在2026秋季；2027秋季日程不能据此推定。 INS关注：时装周发布让秋季穿搭具有城市关注度，联动需单独接洽。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/be7cdb49fddb4506b403d743334221ab.html",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "上海时装周",
+        "category": "时尚活动",
+        "status": "周期性资源",
+        "potentialValue": "核对实际举办日期与官方合作条件",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/be7cdb49fddb4506b403d743334221ab.html"
+      },
+      {
+        "name": "Runway Club A/W",
+        "category": "INS策划",
+        "status": "灵感方向",
+        "potentialValue": "INS自有探索方向，不是官方时装周合作项目",
+        "source": ""
+      },
+      {
+        "name": "上海视觉艺术学院",
+        "category": "新锐创作者",
+        "status": "待接洽",
+        "potentialValue": "研究公开时尚作品与作者，具体委约待沟通",
+        "source": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm"
+      },
+      {
+        "name": "复兴公园",
+        "category": "在地路线",
+        "status": "灵感方向",
+        "potentialValue": "仅研究城市漫游；活动许可、使用边界待核",
+        "source": "https://mzj.sh.gov.cn/lnb-xw/20261007/5a3d6a905e8a49dd89045b66d776d995.html"
+      }
+    ],
+    "activationIdeas": {
+      "space": "店内设置自然光穿搭取景位",
+      "experience": "按路线完成两至三家门店体验",
+      "commerce": "秋季新品与路线礼遇明确条件",
+      "content": "发布一套穿搭在不同店的变化"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/fashion-0.webp",
+        "caption": "上海时装周发布资料｜参考服装轮廓与短走道的观看关系",
+        "sourceName": "上海市政府国际服务门户｜SS2027时装周",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/be7cdb49fddb4506b403d743334221ab.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/e8/e8eccc2b14c84299ad8c61dc7c374200/7e9f082e254c097bac24943293424fdd.jpeg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1199,
+        "height": 800
+      },
+      {
+        "image": "./inspiration-references/autumn-2.webp",
+        "caption": "辰山自然生活季资料｜参考秋日植物的层次与留白",
+        "sourceName": "上海市民政局｜公园秋日玩法",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://mzj.sh.gov.cn/lnb-xw/20261007/5a3d6a905e8a49dd89045b66d776d995.html",
+        "imageUrl": "https://mzj.sh.gov.cn/cmsres/af/afc5cd411f3a47b9b60859ffbc2551d9/0dae14a9f1acf675dee1396767aaccdc.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1417,
+        "height": 945
+      },
+      {
+        "image": "./inspiration-references/sivafashion-6.webp",
+        "caption": "SIVA时尚作品资料｜参考穿搭轮廓与冷暖对比",
+        "sourceName": "上海视觉艺术学院｜时尚设计与传播毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/12/39/6549246a46f5b4b4004734fb45df/58061419-f7fc-492c-ac30-9feb45e03271.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "campaignId": "S05",
+    "businessId": "inssea",
+    "title": "一块草坪的秋日假期",
+    "subtitle": "INSSEA把自然、餐酒和日落演艺放在同一时段",
+    "seasonalAngle": "INSSEA把自然、餐酒和日落演艺放在同一时段",
+    "keywords": [
+      "草坪餐酒",
+      "日落演艺",
+      "森林度假",
+      "户外休闲"
+    ],
+    "themeInspiration": "以温暖织物、低位桌席和声学可控的小演出组织秋季微度假。",
+    "seasonalSignals": [
+      {
+        "name": "公园秋日内容",
+        "description": "2026上海公园有自然生活与夜间活动记录；2027项目和许可待核。 INS关注：2026公园自然生活活动提供在地需求线索。",
+        "status": "周期性资源",
+        "source": "https://mzj.sh.gov.cn/lnb-xw/20261007/5a3d6a905e8a49dd89045b66d776d995.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "时装季与举办年份",
+        "description": "SS2027发布季的历史活动发生在2026秋季；2027秋季日程不能据此推定。 INS关注：公园夜间音乐场景提示轻演出可以衔接自然游憩。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/be7cdb49fddb4506b403d743334221ab.html",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "上海时装周",
+        "category": "时尚活动",
+        "status": "周期性资源",
+        "potentialValue": "核对实际举办日期与官方合作条件",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/be7cdb49fddb4506b403d743334221ab.html"
+      },
+      {
+        "name": "Runway Club A/W",
+        "category": "INS策划",
+        "status": "灵感方向",
+        "potentialValue": "INS自有探索方向，不是官方时装周合作项目",
+        "source": ""
+      },
+      {
+        "name": "上海视觉艺术学院",
+        "category": "新锐创作者",
+        "status": "待接洽",
+        "potentialValue": "研究公开时尚作品与作者，具体委约待沟通",
+        "source": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm"
+      },
+      {
+        "name": "复兴公园",
+        "category": "在地路线",
+        "status": "灵感方向",
+        "potentialValue": "仅研究城市漫游；活动许可、使用边界待核",
+        "source": "https://mzj.sh.gov.cn/lnb-xw/20261007/5a3d6a905e8a49dd89045b66d776d995.html"
+      }
+    ],
+    "activationIdeas": {
+      "space": "草坪桌席保持通行与观看余量",
+      "experience": "以短演出衔接黄昏晚餐",
+      "commerce": "双人餐酒与保暖借用服务分开说明",
+      "content": "记录草坪上从暖光到夜色的一餐"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/autumn-2.webp",
+        "caption": "辰山自然生活季资料｜参考秋日植物的层次与留白",
+        "sourceName": "上海市民政局｜公园秋日玩法",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://mzj.sh.gov.cn/lnb-xw/20261007/5a3d6a905e8a49dd89045b66d776d995.html",
+        "imageUrl": "https://mzj.sh.gov.cn/cmsres/af/afc5cd411f3a47b9b60859ffbc2551d9/0dae14a9f1acf675dee1396767aaccdc.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1417,
+        "height": 945
+      },
+      {
+        "image": "./inspiration-references/autumn-3.webp",
+        "caption": "古猗园秋夜活动资料｜参考树影与小型夜间演艺",
+        "sourceName": "上海市民政局｜公园秋日玩法",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://mzj.sh.gov.cn/lnb-xw/20261007/5a3d6a905e8a49dd89045b66d776d995.html",
+        "imageUrl": "https://mzj.sh.gov.cn/cmsres/4e/4eb8dad4f81441058f0d367624ac9e97/939be06b51776c0a5974c1a32308644c.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1181,
+        "height": 1772
+      },
+      {
+        "image": "./inspiration-references/light-0.webp",
+        "caption": "TOP中央公园光影活动现场｜参考音乐、光影与小型聚集",
+        "sourceName": "上海市政府国际服务门户｜普陀光影节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/4716d7bd3c2744ae90d43357245fe0aa.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/67/67622697624748628d61bab4a07f9bd4/2382c315a6ba396be1932dd8dafaff52.png",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1269,
+        "height": 846
+      }
+    ]
+  },
+  {
+    "campaignId": "S05",
+    "businessId": "brandPopups",
+    "title": "Runway Club A/W研究室",
+    "subtitle": "先从设计师与生活方式物件做小型发布",
+    "seasonalAngle": "先从设计师与生活方式物件做小型发布",
+    "keywords": [
+      "上海时装周",
+      "Runway Club A/W",
+      "旅行品牌",
+      "青年设计师"
+    ],
+    "themeInspiration": "Runway Club A/W是INS自有策划方向，不使用官方时装周合作身份。",
+    "seasonalSignals": [
+      {
+        "name": "公园秋日内容",
+        "description": "2026上海公园有自然生活与夜间活动记录；2027项目和许可待核。 INS关注：SS2027发布发生在2026秋季，不能当成2027活动日程。",
+        "status": "周期性资源",
+        "source": "https://mzj.sh.gov.cn/lnb-xw/20261007/5a3d6a905e8a49dd89045b66d776d995.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "时装季与举办年份",
+        "description": "SS2027发布季的历史活动发生在2026秋季；2027秋季日程不能据此推定。 INS关注：高校时尚毕业展提供新锐设计师研究入口。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/be7cdb49fddb4506b403d743334221ab.html",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "上海时装周",
+        "category": "时尚活动",
+        "status": "周期性资源",
+        "potentialValue": "核对实际举办日期与官方合作条件",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/be7cdb49fddb4506b403d743334221ab.html"
+      },
+      {
+        "name": "Runway Club A/W",
+        "category": "INS策划",
+        "status": "灵感方向",
+        "potentialValue": "INS自有探索方向，不是官方时装周合作项目",
+        "source": ""
+      },
+      {
+        "name": "上海视觉艺术学院",
+        "category": "新锐创作者",
+        "status": "待接洽",
+        "potentialValue": "研究公开时尚作品与作者，具体委约待沟通",
+        "source": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm"
+      },
+      {
+        "name": "复兴公园",
+        "category": "在地路线",
+        "status": "灵感方向",
+        "potentialValue": "仅研究城市漫游；活动许可、使用边界待核",
+        "source": "https://mzj.sh.gov.cn/lnb-xw/20261007/5a3d6a905e8a49dd89045b66d776d995.html"
+      }
+    ],
+    "activationIdeas": {
+      "space": "用一条短走道呈现穿搭与物件",
+      "experience": "邀请设计师进行小型作品讲解",
+      "commerce": "样衣预约与品牌售卖由权利方确认",
+      "content": "拍摄服装与城市树影的对应关系"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/fashion-0.webp",
+        "caption": "上海时装周发布资料｜参考服装轮廓与短走道的观看关系",
+        "sourceName": "上海市政府国际服务门户｜SS2027时装周",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/be7cdb49fddb4506b403d743334221ab.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/e8/e8eccc2b14c84299ad8c61dc7c374200/7e9f082e254c097bac24943293424fdd.jpeg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1199,
+        "height": 800
+      },
+      {
+        "image": "./inspiration-references/sivafashion-5.webp",
+        "caption": "SIVA时尚作品资料｜参考身体、面料与主题形象",
+        "sourceName": "上海视觉艺术学院｜时尚设计与传播毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/12/39/6549246a46f5b4b4004734fb45df/d2f5db4d-a229-40ef-b408-fb7a5c9f1a87.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 720
+      },
+      {
+        "image": "./inspiration-references/sivafashion-6.webp",
+        "caption": "SIVA时尚作品资料｜参考穿搭轮廓与冷暖对比",
+        "sourceName": "上海视觉艺术学院｜时尚设计与传播毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/12/39/6549246a46f5b4b4004734fb45df/58061419-f7fc-492c-ac30-9feb45e03271.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 720
+      }
+    ]
+  },
+  {
+    "campaignId": "S06",
+    "businessId": "insland",
+    "title": "线索藏在空间里",
+    "subtitle": "让可读线索推动夜间探索而非堆满迷雾",
+    "seasonalAngle": "让可读线索推动夜间探索而非堆满迷雾",
+    "keywords": [
+      "空间剧情",
+      "角色线索",
+      "夜间探索",
+      "数字反馈"
+    ],
+    "themeInspiration": "用一件道具、一段声音和一个可辨识线索组织原创叙事，不只制造暗场。",
+    "seasonalSignals": [
+      {
+        "name": "青年跨媒介创作",
+        "description": "SIVA数字交互毕业展与2026 RAW均有公开作品记录；2027演出与委约另核。 INS关注：高校交互装置提供观众反馈方法。",
+        "status": "周期性资源",
+        "source": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "艺术扶持申报边界",
+        "description": "2027年度国家艺术基金青年项目已于2026年6月15日截止，主体为个人；不能写成当前开放。 INS关注：RAW青年艺术项目展示跨媒介表演实践，2027排期待核。",
+        "status": "已公布",
+        "source": "https://www.cnaf.cn/guide_detail/5550.html",
+        "year": "2027年度指南／2026截止"
+      }
+    ],
+    "resources": [
+      {
+        "name": "中国上海国际艺术节RAW",
+        "category": "青年艺术计划",
+        "status": "周期性资源",
+        "potentialValue": "有2026公开案例；2027征集、演出与委约条件待核",
+        "source": "https://www.artsbird.com/csiaf/a289f2d8-82db-4fcc-a50b-9ba89cd404dd"
+      },
+      {
+        "name": "上海视觉艺术学院",
+        "category": "高校",
+        "status": "洽谈中",
+        "potentialValue": "内部提供的合作为洽谈中／规划中，非已落地",
+        "source": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm"
+      },
+      {
+        "name": "国家艺术基金青年创作人才项目",
+        "category": "公共资助",
+        "status": "已公布",
+        "potentialValue": "2027年度指南已公布且申报已截止；个人资格和新年度窗口另核",
+        "source": "https://www.cnaf.cn/guide_detail/5550.html"
+      }
+    ],
+    "activationIdeas": {
+      "space": "入口明确说明剧情起点与返回路径",
+      "experience": "观众按自己的节奏找到两条线索",
+      "commerce": "体验完成接门店饮品而非强制消费",
+      "content": "发布不剧透的道具与线索片段"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/siva-2.webp",
+        "caption": "SIVA数字交互毕业展现场｜参考观众与作品的距离",
+        "sourceName": "上海视觉艺术学院｜超前反馈毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/ea/21/d6d7eb5c4e11a3c042943565a41a/fbb93dda-f2bb-4c6a-b82f-41f6e2b93ef0.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 576,
+        "height": 383
+      },
+      {
+        "image": "./inspiration-references/siva-6.webp",
+        "caption": "SIVA数字交互展暗场｜参考低照度中的声光焦点",
+        "sourceName": "上海视觉艺术学院｜超前反馈毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/ea/21/d6d7eb5c4e11a3c042943565a41a/c0655e99-d4cb-4311-9781-5ef4a4ffa724.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 884,
+        "height": 588
+      },
+      {
+        "image": "./inspiration-references/siva-3.webp",
+        "caption": "SIVA数字交互毕业展现场｜参考任务节点与信息节奏",
+        "sourceName": "上海视觉艺术学院｜超前反馈毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/ea/21/d6d7eb5c4e11a3c042943565a41a/1c56d969-68a7-4256-8eb3-5261d55aea3b.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 575,
+        "height": 382
+      }
+    ]
+  },
+  {
+    "campaignId": "S06",
+    "businessId": "insClubs",
+    "title": "每家门店上演一个分场",
+    "subtitle": "员工负担可控的短剧情串联",
+    "seasonalAngle": "员工负担可控的短剧情串联",
+    "keywords": [
+      "门店分场",
+      "角色互动",
+      "跨店故事",
+      "线索酒单"
+    ],
+    "themeInspiration": "一店一张线索、一句角色提示，保持原本餐酒服务顺畅。",
+    "seasonalSignals": [
+      {
+        "name": "青年跨媒介创作",
+        "description": "SIVA数字交互毕业展与2026 RAW均有公开作品记录；2027演出与委约另核。 INS关注：数字交互毕业展提供轻量反馈机制。",
+        "status": "周期性资源",
+        "source": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "艺术扶持申报边界",
+        "description": "2027年度国家艺术基金青年项目已于2026年6月15日截止，主体为个人；不能写成当前开放。 INS关注：青年表演项目提供作者与表演者研究方向，不等同已签演出。",
+        "status": "已公布",
+        "source": "https://www.cnaf.cn/guide_detail/5550.html",
+        "year": "2027年度指南／2026截止"
+      }
+    ],
+    "resources": [
+      {
+        "name": "中国上海国际艺术节RAW",
+        "category": "青年艺术计划",
+        "status": "周期性资源",
+        "potentialValue": "有2026公开案例；2027征集、演出与委约条件待核",
+        "source": "https://www.artsbird.com/csiaf/a289f2d8-82db-4fcc-a50b-9ba89cd404dd"
+      },
+      {
+        "name": "上海视觉艺术学院",
+        "category": "高校",
+        "status": "洽谈中",
+        "potentialValue": "内部提供的合作为洽谈中／规划中，非已落地",
+        "source": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm"
+      },
+      {
+        "name": "国家艺术基金青年创作人才项目",
+        "category": "公共资助",
+        "status": "已公布",
+        "potentialValue": "2027年度指南已公布且申报已截止；个人资格和新年度窗口另核",
+        "source": "https://www.cnaf.cn/guide_detail/5550.html"
+      }
+    ],
+    "activationIdeas": {
+      "space": "吧台保留一件明确剧情道具",
+      "experience": "通过两家店的提示拼合一个答案",
+      "commerce": "主题菜单与参与权益分别说明",
+      "content": "让顾客分享自己的推理而非剧透"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/siva-6.webp",
+        "caption": "SIVA数字交互展暗场｜参考低照度中的声光焦点",
+        "sourceName": "上海视觉艺术学院｜超前反馈毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/ea/21/d6d7eb5c4e11a3c042943565a41a/c0655e99-d4cb-4311-9781-5ef4a4ffa724.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 884,
+        "height": 588
+      },
+      {
+        "image": "./inspiration-references/siva-2.webp",
+        "caption": "SIVA数字交互毕业展现场｜参考观众与作品的距离",
+        "sourceName": "上海视觉艺术学院｜超前反馈毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/ea/21/d6d7eb5c4e11a3c042943565a41a/fbb93dda-f2bb-4c6a-b82f-41f6e2b93ef0.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 576,
+        "height": 383
+      },
+      {
+        "image": "./inspiration-references/siva-4.webp",
+        "caption": "SIVA数字交互毕业展现场｜参考小型作品的独立陈列",
+        "sourceName": "上海视觉艺术学院｜超前反馈毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/ea/21/d6d7eb5c4e11a3c042943565a41a/53a194f4-0487-4028-992a-1d60a74928ff.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 812,
+        "height": 541
+      }
+    ]
+  },
+  {
+    "campaignId": "S06",
+    "businessId": "inssea",
+    "title": "户外也可以轻声叙事",
+    "subtitle": "INSSEA用声音、晚餐和短演出组织夜间体验",
+    "seasonalAngle": "INSSEA用声音、晚餐和短演出组织夜间体验",
+    "keywords": [
+      "声音艺术",
+      "户外剧场",
+      "夜宴",
+      "定时演出"
+    ],
+    "themeInspiration": "把声音位置、餐桌视线和夜间通行作为剧场条件，先小规模验证。",
+    "seasonalSignals": [
+      {
+        "name": "青年跨媒介创作",
+        "description": "SIVA数字交互毕业展与2026 RAW均有公开作品记录；2027演出与委约另核。 INS关注：互动装置毕业展提供声音与观众关系参考。",
+        "status": "周期性资源",
+        "source": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "艺术扶持申报边界",
+        "description": "2027年度国家艺术基金青年项目已于2026年6月15日截止，主体为个人；不能写成当前开放。 INS关注：公园夜间演艺说明户外轻演出有真实形式，不直接复制项目。",
+        "status": "已公布",
+        "source": "https://www.cnaf.cn/guide_detail/5550.html",
+        "year": "2027年度指南／2026截止"
+      }
+    ],
+    "resources": [
+      {
+        "name": "中国上海国际艺术节RAW",
+        "category": "青年艺术计划",
+        "status": "周期性资源",
+        "potentialValue": "有2026公开案例；2027征集、演出与委约条件待核",
+        "source": "https://www.artsbird.com/csiaf/a289f2d8-82db-4fcc-a50b-9ba89cd404dd"
+      },
+      {
+        "name": "上海视觉艺术学院",
+        "category": "高校",
+        "status": "洽谈中",
+        "potentialValue": "内部提供的合作为洽谈中／规划中，非已落地",
+        "source": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm"
+      },
+      {
+        "name": "国家艺术基金青年创作人才项目",
+        "category": "公共资助",
+        "status": "已公布",
+        "potentialValue": "2027年度指南已公布且申报已截止；个人资格和新年度窗口另核",
+        "source": "https://www.cnaf.cn/guide_detail/5550.html"
+      }
+    ],
+    "activationIdeas": {
+      "space": "桌席与声源之间留出观看通道",
+      "experience": "短时声音演出与晚餐预约衔接",
+      "commerce": "夜宴套餐明确演出时长与内容",
+      "content": "收集观众听到的不同故事片段"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/siva-6.webp",
+        "caption": "SIVA数字交互展暗场｜参考低照度中的声光焦点",
+        "sourceName": "上海视觉艺术学院｜超前反馈毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/ea/21/d6d7eb5c4e11a3c042943565a41a/c0655e99-d4cb-4311-9781-5ef4a4ffa724.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 884,
+        "height": 588
+      },
+      {
+        "image": "./inspiration-references/autumn-3.webp",
+        "caption": "古猗园秋夜活动资料｜参考树影与小型夜间演艺",
+        "sourceName": "上海市民政局｜公园秋日玩法",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://mzj.sh.gov.cn/lnb-xw/20261007/5a3d6a905e8a49dd89045b66d776d995.html",
+        "imageUrl": "https://mzj.sh.gov.cn/cmsres/4e/4eb8dad4f81441058f0d367624ac9e97/939be06b51776c0a5974c1a32308644c.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1181,
+        "height": 1772
+      },
+      {
+        "image": "./inspiration-references/light-0.webp",
+        "caption": "TOP中央公园光影活动现场｜参考音乐、光影与小型聚集",
+        "sourceName": "上海市政府国际服务门户｜普陀光影节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/4716d7bd3c2744ae90d43357245fe0aa.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/67/67622697624748628d61bab4a07f9bd4/2382c315a6ba396be1932dd8dafaff52.png",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1269,
+        "height": 846
+      }
+    ]
+  },
+  {
+    "campaignId": "S06",
+    "businessId": "brandPopups",
+    "title": "先找到作者，再讨论艺术合作",
+    "subtitle": "青年创作、院校和扶持计划分别核验",
+    "seasonalAngle": "青年创作、院校和扶持计划分别核验",
+    "keywords": [
+      "RAW青年艺术家",
+      "SIVA",
+      "青年创作人才",
+      "独立戏剧"
+    ],
+    "themeInspiration": "把作品委约与基金申报分开：商业场地不是青年个人资助的当然申请主体。",
+    "seasonalSignals": [
+      {
+        "name": "青年跨媒介创作",
+        "description": "SIVA数字交互毕业展与2026 RAW均有公开作品记录；2027演出与委约另核。 INS关注：2026 RAW有官方项目与征集记录可研究。",
+        "status": "周期性资源",
+        "source": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "艺术扶持申报边界",
+        "description": "2027年度国家艺术基金青年项目已于2026年6月15日截止，主体为个人；不能写成当前开放。 INS关注：2027年度青年资助申报已于2026年6月截止，不写当前可申请。",
+        "status": "已公布",
+        "source": "https://www.cnaf.cn/guide_detail/5550.html",
+        "year": "2027年度指南／2026截止"
+      }
+    ],
+    "resources": [
+      {
+        "name": "中国上海国际艺术节RAW",
+        "category": "青年艺术计划",
+        "status": "周期性资源",
+        "potentialValue": "有2026公开案例；2027征集、演出与委约条件待核",
+        "source": "https://www.artsbird.com/csiaf/a289f2d8-82db-4fcc-a50b-9ba89cd404dd"
+      },
+      {
+        "name": "上海视觉艺术学院",
+        "category": "高校",
+        "status": "洽谈中",
+        "potentialValue": "内部提供的合作为洽谈中／规划中，非已落地",
+        "source": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm"
+      },
+      {
+        "name": "国家艺术基金青年创作人才项目",
+        "category": "公共资助",
+        "status": "已公布",
+        "potentialValue": "2027年度指南已公布且申报已截止；个人资格和新年度窗口另核",
+        "source": "https://www.cnaf.cn/guide_detail/5550.html"
+      }
+    ],
+    "activationIdeas": {
+      "space": "一处小型作品实验空间",
+      "experience": "安排作者讲解与观众反馈场",
+      "commerce": "作品委约预算与商业收入独立核算",
+      "content": "完整记录作者与作品署名"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/siva-2.webp",
+        "caption": "SIVA数字交互毕业展现场｜参考观众与作品的距离",
+        "sourceName": "上海视觉艺术学院｜超前反馈毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/ea/21/d6d7eb5c4e11a3c042943565a41a/fbb93dda-f2bb-4c6a-b82f-41f6e2b93ef0.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 576,
+        "height": 383
+      },
+      {
+        "image": "./inspiration-references/siva-4.webp",
+        "caption": "SIVA数字交互毕业展现场｜参考小型作品的独立陈列",
+        "sourceName": "上海视觉艺术学院｜超前反馈毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/ea/21/d6d7eb5c4e11a3c042943565a41a/53a194f4-0487-4028-992a-1d60a74928ff.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 812,
+        "height": 541
+      },
+      {
+        "image": "./inspiration-references/siva-6.webp",
+        "caption": "SIVA数字交互展暗场｜参考低照度中的声光焦点",
+        "sourceName": "上海视觉艺术学院｜超前反馈毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0522/c109a32079/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/ea/21/d6d7eb5c4e11a3c042943565a41a/c0655e99-d4cb-4311-9781-5ef4a4ffa724.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 884,
+        "height": 588
+      }
+    ]
+  },
+  {
+    "campaignId": "S07",
+    "businessId": "insland",
+    "title": "让整幢楼进入GALA时刻",
+    "subtitle": "年度盛典需要清晰舞台和共同的时间节点",
+    "seasonalAngle": "年度盛典需要清晰舞台和共同的时间节点",
+    "keywords": [
+      "年度盛典",
+      "多舞台",
+      "电子音乐",
+      "城市夜生活"
+    ],
+    "themeInspiration": "以多舞台、入场仪式和统一倒计时组织盛典；不回到旧展陈主题。",
+    "seasonalSignals": [
+      {
+        "name": "迎新盛典与多点联动",
+        "description": "2026上海新年第一游使用双主会场；2027年底迎新计划尚待公布。 INS关注：上海迎新双主会场的历史实践可参考同步节奏。",
+        "status": "周期性资源",
+        "source": "https://www.shanghai.gov.cn/nw31406/20260104/3780b20855314e07b3b94277e1ae4a80.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "城市夜间光影",
+        "description": "2026上海光影活动有互动装置及滨水照明案例；只作为盛典形式参考。 INS关注：城市光影活动提示夜间到访理由，2027档期待核。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/4716d7bd3c2744ae90d43357245fe0aa.html",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "青年时尚设计师",
+        "category": "时尚委约",
+        "status": "待接洽",
+        "potentialValue": "从SIVA公开作品筛选作者，尚无签约",
+        "source": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm"
+      },
+      {
+        "name": "上海光影节历史案例",
+        "category": "城市光影",
+        "status": "周期性资源",
+        "potentialValue": "研究灯光作品与滨水节点，2027档期待核",
+        "source": "https://english.shanghai.gov.cn/en-PlanANightOut/20260920/e6fc7d8a9d9e4552a0f96eb7184d59c3.html"
+      },
+      {
+        "name": "音乐厂牌与灯光艺术家",
+        "category": "演出／艺术委约",
+        "status": "灵感方向",
+        "potentialValue": "具体名单待筛，作品版权和演出排期单独确认",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/4716d7bd3c2744ae90d43357245fe0aa.html"
+      }
+    ],
+    "activationIdeas": {
+      "space": "用光影标识区分舞台与流线",
+      "experience": "选择自己的舞台路线并在共同时间汇合",
+      "commerce": "票务与各店消费权益清楚说明",
+      "content": "记录同一时刻不同舞台的情绪"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/gala-1.webp",
+        "caption": "上海新年第一游活动资料｜参考共同时间节点的庆典节奏",
+        "sourceName": "上海市政府｜新年第一游",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.shanghai.gov.cn/nw31406/20260104/3780b20855314e07b3b94277e1ae4a80.html",
+        "imageUrl": "https://www.shanghai.gov.cn/cmsres/85/85804dfc6a2d4a79a4684adc552e9820/c81e728d9d4c2f636f067f89cc14862c.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 1920
+      },
+      {
+        "image": "./inspiration-references/light-0.webp",
+        "caption": "TOP中央公园光影活动现场｜参考音乐、光影与小型聚集",
+        "sourceName": "上海市政府国际服务门户｜普陀光影节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/4716d7bd3c2744ae90d43357245fe0aa.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/67/67622697624748628d61bab4a07f9bd4/2382c315a6ba396be1932dd8dafaff52.png",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1269,
+        "height": 846
+      },
+      {
+        "image": "./inspiration-references/lightcity-6.webp",
+        "caption": "北外滩滨水灯光｜参考城市夜景的远近层次",
+        "sourceName": "上海市政府国际服务门户｜光影节城市路线",
+        "creator": "图源：Hongkou district（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-PlanANightOut/20260920/e6fc7d8a9d9e4552a0f96eb7184d59c3.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/fe/fede7e8abb864ee0966a1da1ff0f915e/4b940d8cb768d13b0eb932ffa41a882d.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1280,
+        "height": 718
+      }
+    ]
+  },
+  {
+    "campaignId": "S07",
+    "businessId": "insClubs",
+    "title": "今晚每一家店都是分场",
+    "subtitle": "Dress Code和DJ接力让盛典可被辨认",
+    "seasonalAngle": "Dress Code和DJ接力让盛典可被辨认",
+    "keywords": [
+      "盛典分场",
+      "Dress Code",
+      "DJ接力",
+      "年度派对路线"
+    ],
+    "themeInspiration": "用可选择的着装建议与音乐时段串联门店，不设置排斥性的统一装束。",
+    "seasonalSignals": [
+      {
+        "name": "迎新盛典与多点联动",
+        "description": "2026上海新年第一游使用双主会场；2027年底迎新计划尚待公布。 INS关注：历史迎新活动提供多点夜间体验案例。",
+        "status": "周期性资源",
+        "source": "https://www.shanghai.gov.cn/nw31406/20260104/3780b20855314e07b3b94277e1ae4a80.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "城市夜间光影",
+        "description": "2026上海光影活动有互动装置及滨水照明案例；只作为盛典形式参考。 INS关注：时装发布提供着装表达参考，不据此声称官方联动。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/4716d7bd3c2744ae90d43357245fe0aa.html",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "青年时尚设计师",
+        "category": "时尚委约",
+        "status": "待接洽",
+        "potentialValue": "从SIVA公开作品筛选作者，尚无签约",
+        "source": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm"
+      },
+      {
+        "name": "上海光影节历史案例",
+        "category": "城市光影",
+        "status": "周期性资源",
+        "potentialValue": "研究灯光作品与滨水节点，2027档期待核",
+        "source": "https://english.shanghai.gov.cn/en-PlanANightOut/20260920/e6fc7d8a9d9e4552a0f96eb7184d59c3.html"
+      },
+      {
+        "name": "音乐厂牌与灯光艺术家",
+        "category": "演出／艺术委约",
+        "status": "灵感方向",
+        "potentialValue": "具体名单待筛，作品版权和演出排期单独确认",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/4716d7bd3c2744ae90d43357245fe0aa.html"
+      }
+    ],
+    "activationIdeas": {
+      "space": "门店入口清楚标出当晚音乐时段",
+      "experience": "顾客按音乐风格选择分场路线",
+      "commerce": "年度酒单与跨店礼遇独立结算",
+      "content": "一套着装拍下不同分场的光"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/gala-4.webp",
+        "caption": "上海迎新活动现场｜参考朋友相聚与节庆光线",
+        "sourceName": "上海市政府｜新年第一游",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.shanghai.gov.cn/nw31406/20260104/3780b20855314e07b3b94277e1ae4a80.html",
+        "imageUrl": "https://www.shanghai.gov.cn/cmsres/66/66047110dae8424db732d3e8572b50cc/e4da3b7fbbce2345d7772b0674a318d5.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 704
+      },
+      {
+        "image": "./inspiration-references/fashion-0.webp",
+        "caption": "上海时装周发布资料｜参考服装轮廓与短走道的观看关系",
+        "sourceName": "上海市政府国际服务门户｜SS2027时装周",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/be7cdb49fddb4506b403d743334221ab.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/e8/e8eccc2b14c84299ad8c61dc7c374200/7e9f082e254c097bac24943293424fdd.jpeg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1199,
+        "height": 800
+      },
+      {
+        "image": "./inspiration-references/light-0.webp",
+        "caption": "TOP中央公园光影活动现场｜参考音乐、光影与小型聚集",
+        "sourceName": "上海市政府国际服务门户｜普陀光影节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/4716d7bd3c2744ae90d43357245fe0aa.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/67/67622697624748628d61bab4a07f9bd4/2382c315a6ba396be1932dd8dafaff52.png",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1269,
+        "height": 846
+      }
+    ]
+  },
+  {
+    "campaignId": "S07",
+    "businessId": "inssea",
+    "title": "一晚暖Lounge的城市假期",
+    "subtitle": "INSSEA独立承接冬季餐酒与节庆相聚",
+    "seasonalAngle": "INSSEA独立承接冬季餐酒与节庆相聚",
+    "keywords": [
+      "冬季Lounge",
+      "节庆餐酒",
+      "夜宴",
+      "跨年时刻"
+    ],
+    "themeInspiration": "以暖席、热饮、预约晚餐和可控声音形成冬季微度假，户外防寒先验证。",
+    "seasonalSignals": [
+      {
+        "name": "迎新盛典与多点联动",
+        "description": "2026上海新年第一游使用双主会场；2027年底迎新计划尚待公布。 INS关注：上海迎新餐旅活动提供节庆夜间到访线索。",
+        "status": "周期性资源",
+        "source": "https://www.shanghai.gov.cn/nw31406/20260104/3780b20855314e07b3b94277e1ae4a80.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "城市夜间光影",
+        "description": "2026上海光影活动有互动装置及滨水照明案例；只作为盛典形式参考。 INS关注：水岸灯光案例可研究暖冷对比，不承诺烟花许可。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/4716d7bd3c2744ae90d43357245fe0aa.html",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "青年时尚设计师",
+        "category": "时尚委约",
+        "status": "待接洽",
+        "potentialValue": "从SIVA公开作品筛选作者，尚无签约",
+        "source": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm"
+      },
+      {
+        "name": "上海光影节历史案例",
+        "category": "城市光影",
+        "status": "周期性资源",
+        "potentialValue": "研究灯光作品与滨水节点，2027档期待核",
+        "source": "https://english.shanghai.gov.cn/en-PlanANightOut/20260920/e6fc7d8a9d9e4552a0f96eb7184d59c3.html"
+      },
+      {
+        "name": "音乐厂牌与灯光艺术家",
+        "category": "演出／艺术委约",
+        "status": "灵感方向",
+        "potentialValue": "具体名单待筛，作品版权和演出排期单独确认",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/4716d7bd3c2744ae90d43357245fe0aa.html"
+      }
+    ],
+    "activationIdeas": {
+      "space": "有遮蔽的暖席与取餐动线分开",
+      "experience": "朋友在晚餐后共享一个祝福时刻",
+      "commerce": "预约夜宴与热饮加购明确容量",
+      "content": "记录朋友相聚的年度照片"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/gala-4.webp",
+        "caption": "上海迎新活动现场｜参考朋友相聚与节庆光线",
+        "sourceName": "上海市政府｜新年第一游",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.shanghai.gov.cn/nw31406/20260104/3780b20855314e07b3b94277e1ae4a80.html",
+        "imageUrl": "https://www.shanghai.gov.cn/cmsres/66/66047110dae8424db732d3e8572b50cc/e4da3b7fbbce2345d7772b0674a318d5.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 704
+      },
+      {
+        "image": "./inspiration-references/gala-3.webp",
+        "caption": "宝山迎新烟花现场｜仅参考盛典情绪，不承诺烟花使用",
+        "sourceName": "上海市政府｜新年第一游",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.shanghai.gov.cn/nw31406/20260104/3780b20855314e07b3b94277e1ae4a80.html",
+        "imageUrl": "https://www.shanghai.gov.cn/cmsres/9d/9d2fcd8be32248738cbd790155337a2d/a87ff679a2f3e71d9181a67b7542122c.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1280,
+        "height": 853
+      },
+      {
+        "image": "./inspiration-references/lantern-2.webp",
+        "caption": "蟠龙新天地鱼灯｜参考水面、低位光与庭院停留",
+        "sourceName": "上海市政府国际服务门户｜新春灯会",
+        "creator": "图源：Panlong Xintiandi（原文署名）",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-FestivalsCelebrations/20260123/668a39e793af46899946a24fc1690cda.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/1a/1ac52714c80e4066ad06ed6e5a5937a0/c35abe5fdbb22f2d1ddc34106149f1b5.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 1620
+      }
+    ]
+  },
+  {
+    "campaignId": "S07",
+    "businessId": "brandPopups",
+    "title": "盛典合作从一件作品开始",
+    "subtitle": "时尚、灯光与音乐各有明确合作接口",
+    "seasonalAngle": "时尚、灯光与音乐各有明确合作接口",
+    "keywords": [
+      "时尚设计师",
+      "灯光艺术",
+      "潮流联名",
+      "音乐厂牌"
+    ],
+    "themeInspiration": "优先一个设计师物件、一段原创音乐或一件灯光作品，独立确认版权。",
+    "seasonalSignals": [
+      {
+        "name": "迎新盛典与多点联动",
+        "description": "2026上海新年第一游使用双主会场；2027年底迎新计划尚待公布。 INS关注：官方光影项目提供真实装置形式参考。",
+        "status": "周期性资源",
+        "source": "https://www.shanghai.gov.cn/nw31406/20260104/3780b20855314e07b3b94277e1ae4a80.html",
+        "year": "2026历史案例"
+      },
+      {
+        "name": "城市夜间光影",
+        "description": "2026上海光影活动有互动装置及滨水照明案例；只作为盛典形式参考。 INS关注：时尚毕业展提供可接洽创作者来源，均未代表达成合作。",
+        "status": "周期性资源",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/4716d7bd3c2744ae90d43357245fe0aa.html",
+        "year": "2026历史案例"
+      }
+    ],
+    "resources": [
+      {
+        "name": "青年时尚设计师",
+        "category": "时尚委约",
+        "status": "待接洽",
+        "potentialValue": "从SIVA公开作品筛选作者，尚无签约",
+        "source": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm"
+      },
+      {
+        "name": "上海光影节历史案例",
+        "category": "城市光影",
+        "status": "周期性资源",
+        "potentialValue": "研究灯光作品与滨水节点，2027档期待核",
+        "source": "https://english.shanghai.gov.cn/en-PlanANightOut/20260920/e6fc7d8a9d9e4552a0f96eb7184d59c3.html"
+      },
+      {
+        "name": "音乐厂牌与灯光艺术家",
+        "category": "演出／艺术委约",
+        "status": "灵感方向",
+        "potentialValue": "具体名单待筛，作品版权和演出排期单独确认",
+        "source": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/4716d7bd3c2744ae90d43357245fe0aa.html"
+      }
+    ],
+    "activationIdeas": {
+      "space": "入口呈现一件署名灯光作品",
+      "experience": "邀请作者做一场短时现场演示",
+      "commerce": "限定物件预售与分场消费分开",
+      "content": "发布作品从草图到点亮的过程"
+    },
+    "sourceNotes": [
+      "研究核对日期：2026-12-02。历史案例不代表2027已确认排期。",
+      "所有落地启发均为INS策划建议，不表示案例方与INS已建立合作。",
+      "真实图片仅作内部策划参考；商用授权未核实。"
+    ],
+    "visualReferences": [
+      {
+        "image": "./inspiration-references/light-0.webp",
+        "caption": "TOP中央公园光影活动现场｜参考音乐、光影与小型聚集",
+        "sourceName": "上海市政府国际服务门户｜普陀光影节",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260928/4716d7bd3c2744ae90d43357245fe0aa.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/67/67622697624748628d61bab4a07f9bd4/2382c315a6ba396be1932dd8dafaff52.png",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1269,
+        "height": 846
+      },
+      {
+        "image": "./inspiration-references/lightcity-3.webp",
+        "caption": "静安互动礼盒装置｜参考一件装置如何建立夜间停留点",
+        "sourceName": "上海市政府国际服务门户｜光影节城市路线",
+        "creator": "发布：上海市政府门户；摄影者见原文",
+        "year": "2026",
+        "sourceUrl": "https://english.shanghai.gov.cn/en-PlanANightOut/20260920/e6fc7d8a9d9e4552a0f96eb7184d59c3.html",
+        "imageUrl": "https://english.shanghai.gov.cn/cmsres/7f/7f0b6ff215434e9ba5977c602f9edb74/0aabad7ece407872ff305ba33c69e55e.png",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 608
+      },
+      {
+        "image": "./inspiration-references/sivafashion-5.webp",
+        "caption": "SIVA时尚作品资料｜参考身体、面料与主题形象",
+        "sourceName": "上海视觉艺术学院｜时尚设计与传播毕业展",
+        "creator": "发布：上海视觉艺术学院；具体作品作者见原文",
+        "year": "2026",
+        "sourceUrl": "https://www.siva.edu.cn/2026/0604/c71a32237/page.htm",
+        "imageUrl": "https://www.siva.edu.cn/_upload/article/images/12/39/6549246a46f5b4b4004734fb45df/d2f5db4d-a229-40ef-b408-fb7a5c9f1a87.jpg",
+        "rightsStatus": "内部策划参考 · 商用授权未核实",
+        "width": 1080,
+        "height": 720
+      }
+    ]
+  }
+]

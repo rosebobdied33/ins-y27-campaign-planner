@@ -5,6 +5,8 @@ import {ArrowLeft,ArrowRight,ArrowUpRight,X} from 'lucide-react';
 import {durationDays} from '../lib/planner';
 import {loginEditions} from './login-editions';
 import {campaignShowcase,campaignCopy,showcaseModules,type CampaignCode} from './campaign-showcase';
+import {InspirationCard} from './inspiration-board';
+import {getInspirationBoard} from './campaign-inspiration';
 import {CampaignTimeline} from './campaign-timeline';
 import {openingMedia,hasCurrentCampaignArtwork} from './campaign-opening-media';
 
@@ -65,6 +67,8 @@ function OpeningPoster({index,src,modules,onExplore,onBack}:{index:number;src:st
   const edition=editions[index];
   const copy=campaignCopy[edition.code as CampaignCode];
   const [kvFailed,setKvFailed]=useState(false);
+  const [activeModule,setActiveModule]=useState<string|null>(null);
+  useEffect(()=>setActiveModule(null),[index,modules]);
   const kv=src;
   useEffect(()=>setKvFailed(false),[index]);
   const [sample,setSample]=useState<{src:string;deep:string;accent:string;tones:string[]}|null>(null);
@@ -99,11 +103,13 @@ function OpeningPoster({index,src,modules,onExplore,onBack}:{index:number;src:st
     {modules?<section className="showcase-modules" key="modules">
       <button className="showcase-link" onClick={onBack}>← CAMPAIGN OVERVIEW</button>
       <h2 className="showcase-modules-heading"><span className="showcase-art-heading" aria-label={edition.name}>{Array.from(edition.name).map((char,i)=><span key={i} aria-hidden="true" className={/\d/.test(char)?"showcase-title-digit":undefined}>{char}</span>)}</span><span className="showcase-modules-subtitle">Four Experience Modules</span></h2>
-      <div className="showcase-row">{showcaseModules.map((module,i)=>{
+      <div className="showcase-row" onDragStart={event=>event.preventDefault()}>{showcaseModules.map((module,i)=>{
         const content=campaignShowcase[edition.code as CampaignCode][module.key];
         return <article className="showcase-card" style={{'--module-tone':`var(--show-tone-${i+1})`} as CSSProperties} key={module.key} aria-label={module.name}>
+          <InspirationCard board={getInspirationBoard(edition.code as CampaignCode,module.key)} name={module.name} open={activeModule===module.key} onToggle={()=>setActiveModule(value=>value===module.key?null:module.key)}>
           <div className="showcase-media"><span>{String(i+1).padStart(2,'0')}</span>{content.imageSrc?<img src={content.imageSrc} decoding="async" alt={edition.name+" / "+module.name} onError={e=>{e.currentTarget.hidden=true;}}/>:<small>图片待补充 / IMAGE RESERVED</small>}</div>
           <div className="showcase-card-copy"><h3>{module.name}</h3><ul className="showcase-module-tags" aria-label="创意关键词">{(content.keywords.length?content.keywords:['待完善']).map(keyword=><li key={keyword}>{keyword}</li>)}</ul><ModuleDescription text={content.description}/></div>
+          </InspirationCard>
         </article>;
       })}</div>
     </section>:<section className="showcase-overview" key="overview">
@@ -214,13 +220,19 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
     if(status==='expanded'&&index>0)void preparePoster(index-1);
   },[index,status]);
 
+  useEffect(()=>{
+    const element=dialog.current;
+    if(status==='expanded'&&element?.open&&!element.contains(document.activeElement))element.querySelector<HTMLButtonElement>('.showcase-link')?.focus({preventScroll:true});
+  },[modules,index,status]);
+
   function step(offset:number) {
     pendingModules.current=null;
     const next=index+offset;
     if(phase.current!=='expanded'||pendingPage.current||next<0||next>=editions.length)return;
     const load=Symbol();
     pendingPage.current=load;
-    void preparePoster(next).then(src=>{
+    const keepModules=modules;
+    void Promise.all([preparePoster(next),keepModules?prepareModuleImages(next):Promise.resolve()]).then(([src])=>{
       if(pendingPage.current!==load)return;
       pendingPage.current=null;
       setStills(stills=>({...stills,[next]:src}));
@@ -228,7 +240,7 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
       setPrevious(reduced()?null:index);
       setFocusIndex(next);
       changePhase('switching');
-      setModules(false);
+      setModules(keepModules);
       onIndex(next);
       switchTimer.current=window.setTimeout(()=>{
         setPrevious(null);
@@ -321,8 +333,19 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
       if(event.button!==0||performance.now()<=suppressClick.current||!(event.target instanceof Element)||event.target.closest('button'))return;
       if(event.target===event.currentTarget)close();
     }}
+    onPointerDown={event=>{
+      if(event.pointerType==='mouse'&&event.button===0&&event.target instanceof Element&&event.target.closest('.showcase-row')&&!event.target.closest('button,.inspiration-board')){touch.current={x:event.clientX,y:event.clientY};}
+    }}
+    onPointerMove={event=>{if(event.pointerType==='mouse'&&touch.current&&Math.abs(touch.current.x-event.clientX)>10)event.currentTarget.setPointerCapture(event.pointerId);}}
+    onPointerUp={event=>{
+      if(event.pointerType!=='mouse'||!touch.current)return;
+      const start=touch.current;touch.current=null;
+      const dx=start.x-event.clientX;
+      if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(start.y-event.clientY)*1.3){suppressClick.current=performance.now()+450;step(Math.sign(dx));}
+    }}
+    onPointerCancel={()=>{touch.current=null;}}
     onTouchStart={event=>{
-      if(event.target instanceof Element&&event.target.closest('button,.opening-copy,.showcase-row'))return;
+      if(event.target instanceof Element&&event.target.closest('button,.opening-copy'))return;
       const point=event.touches[0];
       touch.current={x:point.clientX,y:point.clientY};
     }}

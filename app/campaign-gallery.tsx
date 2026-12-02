@@ -49,7 +49,7 @@ export function CampaignGallery({projects,artwork,activeId,onSelect,openProject,
     }}
     style={{'--screen-wash':palette.wash,'--screen-glow':palette.glow,'--screen-deep':palette.cover[0],'--screen-mid':palette.cover[1]} as CSSProperties}>
     <div className="screening-stage">
-    <div className="edition-screen" onPointerDown={e=>{if(e.pointerType==='touch')swipe.current=e.clientX;}}
+    <div key={project.id} className="edition-screen" onPointerDown={e=>{if(e.pointerType==='touch')swipe.current=e.clientX;}}
       onPointerCancel={()=>{swipe.current=null;}} onPointerUp={e=>{
         if(swipe.current===null)return;
         const distance=e.clientX-swipe.current;swipe.current=null;
