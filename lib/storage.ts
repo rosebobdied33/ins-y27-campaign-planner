@@ -1,4 +1,5 @@
 'use client';
+import {openingMedia} from '../app/campaign-opening-media';
 import {createClient} from '@supabase/supabase-js';
 import {useEffect,useRef,useState} from 'react';
 import type {PlanningBrief} from './planning-brief';
@@ -50,42 +51,13 @@ export function useLoginReel() {
   },[]);
   return image;
 }
-export function useCampaignArtwork(role:Snapshot['role']|undefined) {
-  const [images,setImages]=useState<Record<string,string>>({});
-  useEffect(()=>{
-    if(!role){setImages({});return;}
-    const token=sessionStorage.getItem(SESSION);
-    if(!token)return;
-    let cancelled=false;
-    async function fetchArtwork(projectId:string) {
-      try{
-        const data=await rpc<{image:string|null}>('artwork',{token,projectId});
-        if(data.image&&!cancelled)setImages(previous=>({...previous,[projectId]:'data:image/webp;base64,'+data.image!.replace(/\s/g,'')}));
-      }catch{ /* Project metadata remains browsable if an image request fails. */ }
-    }
-    const ids=['S01','S02','S03','S04','S05','S06','S07'];
-    void (async()=>{
-      for(let i=0;i<ids.length&&!cancelled;i+=2)await Promise.all(ids.slice(i,i+2).map(fetchArtwork));
-    })();
-    return ()=>{cancelled=true;};
-  },[role]);
-  return images;
+// Workshop and public showcase share the approved 2027 KV source.
+const officialCampaignArtwork=Object.fromEntries(Object.entries(openingMedia).flatMap(([id,media])=>media?.stillImage?[[id,media.stillImage]]:[]));
+export function useCampaignArtwork(_role:Snapshot['role']|undefined) {
+  return officialCampaignArtwork;
 }
 export function useFullCampaignArtwork(projectId:string|undefined) {
-  const [loaded,setLoaded]=useState<{id:string;image:string}|null>(null);
-  useEffect(()=>{
-    if(!projectId)return;
-    const token=sessionStorage.getItem(SESSION);
-    if(!token)return;
-    let cancelled=false;
-    void rpc<{image:string|null}>('artwork',{token,projectId,quality:'full'})
-      .then(data=>{
-        if(data.image&&!cancelled)setLoaded({id:projectId,image:'data:image/webp;base64,'+data.image.replace(/\s/g,'')});
-      })
-      .catch(()=>{ /* The optimized preview remains available. */ });
-    return ()=>{cancelled=true;};
-  },[projectId]);
-  return loaded?.id===projectId?loaded?.image:undefined;
+  return projectId?officialCampaignArtwork[projectId]:undefined;
 }
 export function usePlanner() {
   const [snapshot,setSnapshot]=useState<Snapshot|null>(null);
