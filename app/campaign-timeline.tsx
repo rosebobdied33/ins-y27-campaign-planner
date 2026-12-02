@@ -7,7 +7,7 @@ export function CampaignTimeline({active,onChange,disabled=false,ornamental=fals
  const locate=(x:number)=>{
   const element=track.current;if(!element)return active;
   const full=element.getBoundingClientRect();
-  const inset=ornamental?(window.innerWidth<=700?43:102):0;
+  const inset=ornamental?(parseFloat(window.getComputedStyle(element).paddingLeft)||0):0;
   const box={left:full.left+inset,width:full.width-inset*2};
   return Math.max(0,Math.min(6,Math.round((x-box.left-box.width/14)/(box.width/7))));
  };

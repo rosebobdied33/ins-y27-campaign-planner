@@ -202,7 +202,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
         "音乐灯光",
         "夏夜互动"
       ],
-      "description": "以水感光影和音乐营造可参与的夏夜泳池体验。"
+      "description": "以水感光影和音乐，营造可参与的夏夜泳池体验。"
     },
     "insClubs": {
       "imageSrc": "./campaign-modules/2027/S04/insClubs-v2.webp",
@@ -316,7 +316,7 @@ export const campaignShowcase:Record<CampaignCode,Record<ShowcaseModule,Showcase
         "年度高光",
         "跨年节点"
       ],
-      "description": "以年度高光和跨年节点打造持续发生的城市夜生活主场。"
+      "description": "以年度高光和跨年节点，打造持续发生的城市夜生活主场。"
     },
     "insClubs": {
       "imageSrc": "./campaign-modules/2027/S07/insClubs-v2.webp",

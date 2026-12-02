@@ -53,6 +53,14 @@ function prepareModuleImages(index:number) {
   }));
 }
 
+function ModuleDescription({text}:{text:string|null}) {
+  const value=text||'内容待完善';
+  const comma=value.indexOf('，');
+  const lines=(comma<0?[value]:[value.slice(0,comma),value.slice(comma+1)]).map(line=>line.replace(/[，。]/g,''));
+  const length=Math.max(...lines.map(line=>Array.from(line).reduce((n,char)=>n+(/^[\x00-\x7f]$/.test(char)?.55:1),0)));
+  return <p className="showcase-module-description" style={{'--description-length':length+.3} as CSSProperties}>{lines.map((line,i)=><span className="showcase-description-line" key={i}>{line.split(/(跨店参与|限定体验|限时快闪|城市度假|独立传播|春日微度假|跨店探索|夜间消费|城市市集|假日玩法|夜间线路|跨年仪式|品牌盛典|餐酒体验|好运体验)/g).map((part,j)=>j%2?<mark key={j}>{part}</mark>:part)}</span>)}</p>;
+}
+
 function OpeningPoster({index,src,modules,onExplore,onBack}:{index:number;src:string|null;modules:boolean;onExplore:()=>void;onBack:()=>void}) {
   const edition=editions[index];
   const copy=campaignCopy[edition.code as CampaignCode];
@@ -86,7 +94,7 @@ function OpeningPoster({index,src,modules,onExplore,onBack}:{index:number;src:st
   }
   const sampled=sample?.src===kv?sample:null;
 
-  return <article className="showcase" style={{'--show-deep':edition.deep,'--show-wash':edition.wash,'--show-glow':sampled?.accent??edition.glow,'--show-sampled':sampled?.deep??edition.deep,...Object.fromEntries(Array.from({length:4},(_,i)=>['--show-tone-'+(i+1),sampled?.tones[i]??[edition.wash,edition.glow,'#ead6a1','#b5dce6'][i]]))} as CSSProperties}>
+  return <article className="showcase" style={{'--show-deep':edition.deep,'--show-wash':edition.wash,'--show-glow':edition.glow,'--campaign-accent':edition.glow,'--show-sampled':sampled?.deep??edition.deep,...Object.fromEntries(Array.from({length:4},(_,i)=>['--show-tone-'+(i+1),sampled?.tones[i]??[edition.wash,edition.glow,'#ead6a1','#b5dce6'][i]]))} as CSSProperties}>
     <div className="showcase-atmosphere" aria-hidden="true">{kv&&!kvFailed&&<img src={kv} alt="" onLoad={event=>sampleArtwork(event.currentTarget)}/>}</div>
     {modules?<section className="showcase-modules" key="modules">
       <button className="showcase-link" onClick={onBack}>← CAMPAIGN OVERVIEW</button>
@@ -95,7 +103,7 @@ function OpeningPoster({index,src,modules,onExplore,onBack}:{index:number;src:st
         const content=campaignShowcase[edition.code as CampaignCode][module.key];
         return <article className="showcase-card" style={{'--module-tone':`var(--show-tone-${i+1})`} as CSSProperties} key={module.key} aria-label={module.name}>
           <div className="showcase-media"><span>{String(i+1).padStart(2,'0')}</span>{content.imageSrc?<img src={content.imageSrc} decoding="async" alt={edition.name+" / "+module.name} onError={e=>{e.currentTarget.hidden=true;}}/>:<small>图片待补充 / IMAGE RESERVED</small>}</div>
-          <div className="showcase-card-copy"><h3>{module.name}</h3><ul className="showcase-module-tags" aria-label="创意关键词">{(content.keywords.length?content.keywords:['待完善']).map(keyword=><li key={keyword}>{keyword}</li>)}</ul><p className="showcase-module-description">{content.description||'内容待完善'}</p></div>
+          <div className="showcase-card-copy"><h3>{module.name}</h3><ul className="showcase-module-tags" aria-label="创意关键词">{(content.keywords.length?content.keywords:['待完善']).map(keyword=><li key={keyword}>{keyword}</li>)}</ul><ModuleDescription text={content.description}/></div>
         </article>;
       })}</div>
     </section>:<section className="showcase-overview" key="overview">
@@ -347,11 +355,9 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
             <button type="button" aria-label="进入 Workshop" onClick={()=>close(true)}>Workshop <ArrowUpRight size={15}/></button>
             <button type="button" aria-label="关闭画册" onClick={()=>close()} autoFocus><X size={20}/></button>
           </div>
-          <nav className="opening-navigation" aria-label="浏览主题">
-            <button type="button" aria-label="上一主题" disabled={index===0} onClick={()=>step(-1)}><ArrowLeft size={18}/></button>
-            <CampaignTimeline active={index} onChange={next=>step(next-index)} disabled={status!=='expanded'}/>
-            <button type="button" aria-label="下一主题" disabled={index===editions.length-1} onClick={()=>step(1)}><ArrowRight size={18}/></button>
-          </nav>
+          <div className="opening-navigation">
+            <CampaignTimeline ornamental active={index} onChange={next=>step(next-index)} disabled={status!=='expanded'}/>
+          </div>
         </div>
       </div>
     </div>}
