@@ -1,0 +1,29 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {assembleAtlas,quarterItems,filterAtlas,type AtlasReport} from '../app/atlas-data';
+
+const report:AtlasReport={quarters:[],nodes:{},images:{},events:[
+ {id:'a',q:2,lane:'C',audiences:['C','B'],title:'City',short:'City',when:'Q2',partner:'Example',start:6,end:6,art:'a',why:'',action:'',value:'',source:'示意'},
+ {id:'b',q:1,lane:'lab',audiences:['B','C'],title:'Lab',short:'Lab',when:'2027',partner:'',start:1,end:12,art:'b',why:'',action:'',value:'',source:'示意'}
+]};
+test('one record per project, spanning quarters and year end without renaming the approved edition',()=>{
+ const items=assembleAtlas(report,[{tier:'S',code:'S07',name:'Archived title',start:'2027-11-26',end:'2028-01-17',status:'规划中'}]);
+ assert.equal(items.filter(i=>i.lane==='S').length,7);
+ assert.equal(items.filter(i=>i.lane==='store').length,7);
+ assert.equal(items.find(i=>i.id==='S07')?.title,'万博幻城');
+ assert.equal(items.find(i=>i.id==='S07')?.end,13);
+ assert.equal(quarterItems(items,1).find(i=>i.id==='S02')?.q,2);
+ assert.ok(quarterItems(items,3).some(i=>i.id==='S03'));
+ assert.ok(quarterItems(items,4).some(i=>i.id==='b'));
+ assert.deepEqual(filterAtlas(items,'B').map(i=>i.id).sort(),['a','b']);
+ assert.equal(items.filter(i=>i.lane==='A').length,0);
+});
+test('only actual A projects become nodes; no report includes private finance or notes',()=>{
+ const project={tier:'A' as const,code:'A20',name:'Festival',start:'2027-09-15',end:'2027-10-01',status:'规划中',notes:'PRIVATE',budget:918234};
+ const rows=assembleAtlas(report,[project]);
+ const nodes=rows.filter(r=>r.lane==='A');
+ assert.equal(nodes.length,1);
+ assert.ok(quarterItems(nodes,4).length);
+ assert.doesNotMatch(JSON.stringify(rows),/PRIVATE|918234/);
+ assert.equal(nodes[0].title,'Festival');
+});

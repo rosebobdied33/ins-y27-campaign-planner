@@ -3,6 +3,7 @@ import {openingMedia} from '../app/campaign-opening-media';
 import {createClient} from '@supabase/supabase-js';
 import {useEffect,useRef,useState} from 'react';
 import type {PlanningBrief} from './planning-brief';
+import type {AtlasReport} from '../app/atlas-data';
 import {validateProjects,type Project} from './planner';
 import {weekdayPlanSchema,type WeekdayPlan} from './weekday';
 
@@ -11,6 +12,25 @@ const key=process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
 const client=url&&key ? createClient(url,key,{auth:{persistSession:false,autoRefreshToken:false,detectSessionInUrl:false}}) : null;
 const SESSION='ins-y27-session';
 const OPENING_RETURN='ins-y27-opening-return';
+const PRESENTATION='ins-y27-presentation';
+
+export function presentationView(){return sessionStorage.getItem(PRESENTATION)}
+export function setPresentation(view:'atlas'|'cover'|null){
+  if(view){
+    sessionStorage.removeItem(OPENING_RETURN);
+    sessionStorage.setItem(PRESENTATION,view);
+  }else sessionStorage.removeItem(PRESENTATION);
+}
+
+export async function readAtlas(signal:AbortSignal):Promise<AtlasReport> {
+  const token=sessionStorage.getItem(SESSION);
+  if(!client||!token)throw new Error('请重新登录后查看年度地图。');
+  const {data,error}=await client.rpc('y27_annual_atlas',{session_token:token}).abortSignal(signal);
+  if(error||!data)throw new Error('年度地图加载失败，请检查连接后重试。');
+  if(data.error)throw new Error(data.error);
+  if(data.quarters?.length!==4||!data.events?.length||!data.images)throw new Error('年度资料正在更新，请稍后重试。');
+  return data as AtlasReport;
+}
 
 export function setOpeningReturn(active:boolean) {
   if(active)sessionStorage.setItem(OPENING_RETURN,'1');

@@ -4,19 +4,22 @@ import {ArrowDown,ArrowLeft,ArrowRight,ArrowUpRight,Pause,Play,X} from 'lucide-r
 import {durationDays} from '../lib/planner';
 import {loginEditions,type EditionYear} from './login-editions';
 import {ArchiveMotion,archiveMotion} from './archive-motion';
-import {CampaignTimeline} from './campaign-timeline';
+import {AtlasCover} from './atlas-cover';
+import {AnnualAtlas} from './annual-atlas';
+import type {AtlasProject} from './atlas-data';
 import {hasCurrentCampaignArtwork} from './campaign-opening-media';
-import {CampaignOpening} from './campaign-opening';
+
 import {useHorizontalWheel} from './use-horizontal-wheel';
 import {DreamscapeWorld,useDreamscapeNavigation} from './dreamscape-world';
 import {publicAsset} from './dreamscape-assets';
+import {presentationView,setPresentation} from '../lib/storage';
 
 const cardDate=(date:string,year:EditionYear)=>date.startsWith(year+'-')?date.slice(5).replace('-','.'):date.replaceAll('-','.');
 const sceneIndex=(index:number,count:number)=>(index+count)%count;
 const sparks=[[8,24,26],[16,43,15],[24,15,21],[34,31,13],[63,14,22],[76,35,15],[86,24,31],[93,43,21],[11,72,18],[89,80,24]];
 
-export function LoginReel({busy,error,onLogin,onResume}:{
-  busy:boolean;error:string;onResume?:()=>void;onLogin:(name:string,password:string,register:boolean)=>void;
+export function LoginReel({busy,error,onLogin,onResume,projects}:{
+  busy:boolean;error:string;projects?:AtlasProject[];onResume?:()=>void;onLogin:(name:string,password:string,register:boolean,map:boolean)=>void;
 }) {
   const image=publicAsset('campaign-opening/2027/print-atlas.webp?v=s01-lucky-town-1');
   const [year,setYear]=useState<EditionYear>(2027);
@@ -24,13 +27,17 @@ export function LoginReel({busy,error,onLogin,onResume}:{
   const [playing,setPlaying]=useState(false);
   const [open,setOpen]=useState(false);
   const [flipped,setFlipped]=useState(false);
-  const [opening,setOpening]=useState<{origin:HTMLButtonElement}|null>(null);
+  const [map,setMap]=useState(false);
+  const [destination,setDestination]=useState(false);
+  const opening=map&&!!projects;
   const [motionOrigin,setMotionOrigin]=useState<HTMLButtonElement|null>(null);
   const [register,setRegister]=useState(false);
   const home=useRef<HTMLElement>(null);
   const stage=useRef<HTMLElement>(null);
   const details=useRef<HTMLDialogElement>(null);
   const dialog=useRef<HTMLDialogElement>(null);
+  useEffect(()=>{if(presentationView()==='atlas')setMap(true)},[]);
+  useEffect(()=>{if(opening){dialog.current?.close();dialog.current?.querySelector('form')?.reset()}},[opening]);
   const swipeStart=useRef<number|null>(null);
   const swiped=useRef(false);
   const scenes=loginEditions[year];
@@ -47,7 +54,7 @@ export function LoginReel({busy,error,onLogin,onResume}:{
   },[]);
 
   useEffect(()=>{
-    if((!archive&&!image)||!playing||open||flipped||!world.atHome)return;
+    if(!archive||!playing||open||flipped||!world.atHome)return;
     const timer=window.setInterval(()=>{
       if(!document.hidden)setActive(index=>sceneIndex(index+1,count));
     },4600);
@@ -58,9 +65,9 @@ export function LoginReel({busy,error,onLogin,onResume}:{
     setPlaying(false);setFlipped(false);
     setActive(index=>sceneIndex(index+offset,count));
   },[count]);
-  useHorizontalWheel(step,!open&&!flipped&&!opening&&world.atHome,stage);
+  useHorizontalWheel(step,archive&&!open&&!flipped&&!opening&&world.atHome,stage);
   useEffect(()=>{
-    if(open||flipped||opening||!world.atHome)return;
+    if(!archive||open||flipped||opening||!world.atHome)return;
     const navigate=(event:KeyboardEvent)=>{
       if(event.altKey||event.ctrlKey||event.metaKey||event.target instanceof Element&&event.target.closest('input,select,textarea'))return;
       if(event.key==='ArrowLeft'||event.key==='ArrowRight'){
@@ -70,14 +77,20 @@ export function LoginReel({busy,error,onLogin,onResume}:{
     };
     window.addEventListener('keydown',navigate);
     return ()=>window.removeEventListener('keydown',navigate);
-  },[open,flipped,opening,step,world.atHome]);
+  },[archive,open,flipped,opening,step,world.atHome]);
   const chooseYear=(next:EditionYear)=>{
     details.current?.close();
     setFlipped(false);
     setActive(0);
     setYear(next);
   };
+  const showMap=()=>{
+    setDestination(true);
+    if(projects){setPresentation('atlas');setMap(true);return;}
+    dialog.current?.showModal();setOpen(true);
+  };
   const enter=()=>{
+    setPresentation(null);setDestination(false);setMap(false);
     if(onResume){onResume();return;}
     dialog.current?.showModal();
     setOpen(true);
@@ -85,7 +98,8 @@ export function LoginReel({busy,error,onLogin,onResume}:{
   const submit=(event:FormEvent<HTMLFormElement>)=>{
     event.preventDefault();
     const fields=new FormData(event.currentTarget);
-    onLogin(String(fields.get('handle')).trim(),String(fields.get('password')),register);
+    setMap(destination);
+    onLogin(String(fields.get('handle')).trim(),String(fields.get('password')),register,destination);
   };
 
   return <div className="opening-chapters"><main ref={home} className="login-reel" data-year={year} data-suspended={!world.atHome||open||flipped||!!opening} data-opening={!!opening} style={{
@@ -94,9 +108,9 @@ export function LoginReel({busy,error,onLogin,onResume}:{
     ...(!archive&&image&&hasCurrentCampaignArtwork(edition.code)?{'--reel-image':'url('+image+')'}:{'--reel-image':'none'}),
     ...(edition.poster?{'--scene-poster':'url('+publicAsset(edition.poster)+')'}:{}),
   } as CSSProperties} lang="en">
-    <div className="reel-atmosphere" aria-hidden="true"/>
+    {archive&&<><div className="reel-atmosphere" aria-hidden="true"/>
     <div className="reel-volume" aria-hidden="true"/>
-    <div className="reel-sparks" aria-hidden="true">{sparks.map(([x,y,size],i)=><i key={i} style={{left:x+'%',top:y+'%',width:size,height:size,animationDelay:i*-.83+'s'}}/>)}</div>
+    <div className="reel-sparks" aria-hidden="true">{sparks.map(([x,y,size],i)=><i key={i} style={{left:x+'%',top:y+'%',width:size,height:size,animationDelay:i*-.83+'s'}}/>)}</div></>}
     <header className="reel-header">
       <div className="reel-year-mark"><span className="reel-wordmark">INS LAND</span><span aria-hidden="true">/</span>
         <select aria-label="Campaign year" value={year} onChange={event=>chooseYear(event.target.value==='2026'?2026:2027)}>
@@ -110,6 +124,7 @@ export function LoginReel({busy,error,onLogin,onResume}:{
 
     </header>
 
+    {!archive?<AtlasCover enter={showMap} ready={!!projects}/>:<>
     <h1 className="reel-greeting" key={year}><span>Hi {year}</span></h1>
 
     {archive&&<div className="reel-intro">
@@ -151,7 +166,7 @@ export function LoginReel({busy,error,onLogin,onResume}:{
                 setFlipped(true);
                 if(archive&&archiveMotion[item.code])setMotionOrigin(event.currentTarget);
                 else if(archive)details.current?.showModal();
-                else setOpening({origin:event.currentTarget});
+
               }else step(relative);
             }}>
             {archive&&archiveMotion[item.code]&&<span className="reel-motion-badge">AIGC / PLAY</span>}
@@ -172,8 +187,7 @@ export function LoginReel({busy,error,onLogin,onResume}:{
     </section>
 
     {motionOrigin&&<ArchiveMotion index={active} origin={motionOrigin} onClose={()=>{setMotionOrigin(null);setFlipped(false);}}/>}
-    <CampaignOpening index={active} image={image} request={opening} stage={stage}
-      onIndex={setActive} onClose={()=>{setOpening(null);setFlipped(false);}} onWorkshop={enter}/>
+
     <dialog ref={details} className="reel-edition-dialog" data-archive={archive} lang="zh-CN" aria-labelledby="reel-detail-title"
       onClose={()=>setFlipped(false)}
       onClick={event=>{if(event.target===event.currentTarget)details.current?.close();}}
@@ -197,7 +211,7 @@ export function LoginReel({busy,error,onLogin,onResume}:{
 
     <footer className="reel-footer">
       {archive&&<div className="reel-caption" aria-live={playing?'off':'polite'}><span>{edition.code}</span><strong>{edition.title}</strong></div>}
-      {archive?<>      <div className="reel-slider">
+      <div className="reel-slider">
         <input type="range" aria-label="Select campaign edition" min={0} max={scenes.length-1} value={active} aria-valuetext={edition.title}
           onChange={event=>{setPlaying(false);setFlipped(false);setActive(Number(event.target.value));}}/>
         <div aria-hidden="true">{scenes.map(item=><i key={item.id}/>)}</div>
@@ -209,13 +223,15 @@ export function LoginReel({busy,error,onLogin,onResume}:{
         <button type="button" className="reel-play" onClick={()=>{setFlipped(false);setPlaying(!playing);}} aria-label={playing?'Pause slideshow':'Play slideshow'}>
           {playing?<Pause size={15}/>:<Play size={15}/>}
         </button>
-      </div></>:<CampaignTimeline ornamental active={active} onChange={next=>{setPlaying(false);setFlipped(false);setActive(next);}}/>}
-    </footer>
+      </div>
+    </footer></>}
+    {opening&&<AnnualAtlas projects={projects!} onClose={()=>{setPresentation('cover');setMap(false)}} onWorkshop={enter}/>}
 
-    <dialog ref={dialog} className="auth-card reel-dialog" aria-labelledby="reel-auth-title" onClose={()=>setOpen(false)}>
+    <dialog ref={dialog} className="auth-card reel-dialog" aria-labelledby="reel-auth-title" onClose={()=>{setOpen(false);if(!projects&&!busy)setMap(false)}}>
       <button type="button" className="icon reel-close" aria-label="Close sign in" onClick={()=>dialog.current?.close()}><X size={19}/></button>
       <span className="eyebrow">INS LAND / 2027</span>
-      <h2 id="reel-auth-title">Enter Workspace</h2>
+      <h2 id="reel-auth-title">{destination?'Annual Map':'Enter Workspace'}</h2>
+      {destination&&<p className="folio-auth-copy">年度地图仅供内部汇报，请使用 Workshop 账号登录。</p>}
       {error&&<p className="danger" role="alert">{error}</p>}
       <div className="segmented auth-tabs">
         <button type="button" aria-pressed={!register} onClick={()=>setRegister(false)} disabled={busy}>Sign in</button>
@@ -225,7 +241,7 @@ export function LoginReel({busy,error,onLogin,onResume}:{
         <label>{register?'Your name':'Account or registered name'}<input name="handle" required minLength={2} maxLength={32} autoComplete="username" placeholder={register?'Enter 2–32 characters':'Enter your account or name'}/></label>
         <label>{register?'Registration password':'Password'}<input name="password" type="password" required maxLength={72} autoComplete={register?'new-password':'current-password'} placeholder="Enter your password"/></label>
         {register&&<p className="helper">Use the access password provided by the person who shared this workspace.</p>}
-        <button className="primary" disabled={busy}>{busy?'Connecting…':register?'Register and enter':'Sign in'}</button>
+        <button className="primary" disabled={busy}>{busy?'连接中…':register?'注册并进入':destination?'登录并查看地图':'Sign in'}</button>
       </form>
     </dialog>
     {<button type="button" className="reel-world-link" onPointerEnter={world.preload} onFocus={world.preload}

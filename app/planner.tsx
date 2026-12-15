@@ -2,7 +2,7 @@
 import {useEffect,useRef,useState,type CSSProperties,type FormEvent,type ReactNode} from 'react';
 import {ArrowDownToLine,ArrowUpRight,BarChart3,CalendarDays,Check,ChevronDown,Copy,Database,LayoutGrid,LockKeyhole,LogOut,Moon,Plus,Search,Sun,Trash2,Wallet,X} from 'lucide-react';
 import {allocation,backup,COLORS,csv,durationDays,EXPERIENCE_MODES,experienceModeLabel,filterProjects,FORM_FILTERS,HEADERS,PRIMARY_FORMS,primaryFormLabel,nextCode,number,parseMoney,percent,QUARTERS,quarter,readBackup,recordedSpend,rows,settlementMonths,STATUSES,spending,summary,yuan,type Project,type Tier} from '../lib/planner';
-import {setOpeningReturn,useCampaignArtwork,usePlanner,type BudgetReference,type ViewerData} from '../lib/storage';
+import {setOpeningReturn,setPresentation,presentationView,useCampaignArtwork,usePlanner,type BudgetReference,type ViewerData} from '../lib/storage';
 import {briefLimits,campaignBrief} from '../lib/planning-brief';
 import {PlanOverview} from './overview';
 import {campaignTitles,type CampaignArtwork} from './campaign-gallery';
@@ -571,6 +571,7 @@ export default function Planner() {
   const jumpToProject=useProjectJump(pane);
   const [tier,setTier]=useState('S'),[q,setQ]=useState('all'),[form,setForm]=useState('all');
   const [atOpening,setAtOpening]=useState(false);
+  useEffect(()=>{if(presentationView())setAtOpening(true)},[]);
   const [dark,setDark]=useState(true),[notice,setNotice]=useState('');
   const [confirm,setConfirm]=useState<Confirmation|null>(null);
   const [resetStep,setResetStep]=useState(false);
@@ -616,6 +617,7 @@ export default function Planner() {
     }catch{setNotice('Excel 导出失败，请重试或导出 CSV。');}finally{setExcelBusy(false);}
   };
   const goToOpening=(active:boolean)=>{
+    setPresentation(null);
     setOpeningReturn(active);
     setAtOpening(active);
     window.scrollTo(0,0);
@@ -623,8 +625,10 @@ export default function Planner() {
   const showOpening=()=>goToOpening(true);
   if(atOpening||!store.snapshot)return <LoginReel busy={store.loading} error={store.error}
     onResume={atOpening&&store.snapshot?()=>goToOpening(false):undefined}
-    onLogin={(name,password,register)=>{
-      if(atOpening)goToOpening(false);
+    projects={store.snapshot?.projects}
+    onLogin={(name,password,register,map)=>{
+      if(map){setPresentation('atlas');setAtOpening(true);}
+      else if(atOpening)goToOpening(false);
       void store.login(name,password,register);
     }}/>;
   if(store.snapshot.role==='viewer')return <Viewer data={store.snapshot} artwork={artwork} dark={dark} toggle={toggle} logout={()=>void store.logout()} error={store.error} onOpening={showOpening}/>;

@@ -1,0 +1,177 @@
+.atlas-time {
+  --at-paper: #15121f;
+  --at-ink: #f7ebf3;
+  --at-rule: #f1deef19;
+  --at-legend: 9.2em;
+  --at-step: 40px;
+  --at-tight: 28px;
+  --at-inset: 5px;
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-padding-inline: var(--at-legend) 4px;
+  scrollbar-width: thin;
+  scrollbar-color: #7f708e #211e2d;
+  isolation: isolate;
+  font: 500 clamp(11.5px, .89vw, 14px)/1.25 Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+  text-align: left;
+  color: var(--at-ink);
+  background: var(--at-paper);
+  border-block: 1px solid var(--at-rule);
+}
+.atlas-time[data-expanded="true"] {
+  --at-step: clamp(44px, 7.8dvh, 86px);
+  --at-tight: clamp(33px, 5.2dvh, 56px);
+  --at-inset: clamp(6px, 1.3dvh, 16px);
+  font-size: clamp(12px, .94vw, 17px);
+}
+.atlas-time:focus-visible {outline: 1px solid #ffe0ed; outline-offset: 2px}
+.atlas-time-sheet {min-width: calc(var(--at-legend) + 13 * var(--at-month))}
+.atlas-time-head, .atlas-time-lane {
+  display: grid;
+  grid-template-columns: var(--at-legend) minmax(0, 1fr);
+}
+.atlas-time-lane {border-top: 1px solid var(--at-rule)}
+.atlas-time-name {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: .48em;
+  background: var(--at-paper);
+  color: #f7eaf3;
+  font-weight: 600;
+  white-space: nowrap;
+  padding-inline: .6em;
+}
+.atlas-time-name b {font: 600 .93em/1 Arial, sans-serif; color: #dcbbd7}
+.atlas-time-head .atlas-time-name {
+  font: italic 400 1.32em/1 "Bodoni Moda", Georgia, serif;
+  padding-left: .45em;
+  color: #ead6df;
+}
+.atlas-time-scale {
+  display: grid;
+  grid-template-columns: repeat(13, 1fr);
+  min-height: max(32px, calc(var(--at-step) * .72));
+}
+.atlas-time [data-quarter="0"] {--at-tone: #d6c5e9}
+.atlas-time [data-quarter="1"] {--at-tone: #ffb2a2}
+.atlas-time [data-quarter="2"] {--at-tone: #98e0c7}
+.atlas-time [data-quarter="3"] {--at-tone: #a4c6ff}
+.atlas-time [data-quarter="4"] {--at-tone: #ffadd8}
+.atlas-time [data-quarter="5"] {--at-tone: #dec9ee}
+.atlas-time-scale > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: .6em;
+  color: #c6bdcc;
+  border-left: 1px solid #f1deef0b;
+  transition: background .15s, color .15s;
+}
+.atlas-time-scale > span:nth-child(3n+1) {border-left-color: var(--at-rule)}
+.atlas-time-scale > span:last-child {font-size: .87em}
+.atlas-time-scale b {font-weight: 600; color: var(--at-tone)}
+.atlas-time-scale > [data-lit="true"] {
+  background: color-mix(in srgb, var(--at-tone) 14%, transparent);
+  color: #fff;
+}
+.atlas-time-track {
+  --at-slot: var(--at-step);
+  position: relative;
+  height: calc(var(--at-slot) * var(--at-rows));
+  background:
+    linear-gradient(to right, #f1deef14 1px, transparent 1px) left top / calc(300% / 13) 100%,
+    linear-gradient(to right, #f1deef09 1px, transparent 1px) left top / calc(100% / 13) 100%;
+}
+.atlas-time-track[data-stacked="true"] {
+  --at-slot: var(--at-tight);
+  --at-inset: 2px;
+}
+.atlas-time .atlas-time-bar {
+  position: absolute;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  min-width: 0;
+  height: var(--at-slot);
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--at-tone);
+  box-shadow: none;
+  font: inherit;
+  letter-spacing: 0;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.atlas-time-bar > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(100% - 4px);
+  height: calc(100% - var(--at-inset) * 2);
+  background: color-mix(in srgb, var(--at-tone) 14%, var(--at-paper));
+  border-radius: 3px;
+  transition: background .18s, color .18s, transform .18s;
+}
+.atlas-time-bar > i {
+  position: absolute;
+  bottom: var(--at-inset);
+  height: 2px;
+  padding-inline: 2px;
+  background: var(--at-tone) content-box;
+  opacity: .62;
+  pointer-events: none;
+}
+.atlas-time [data-lane="S"] .atlas-time-bar > span {
+  flex-direction: column;
+  background: var(--at-tone);
+  color: #1c1523;
+  font-weight: 700;
+}
+.atlas-time-bar > span > small {color: inherit; font: 500 .73em/1.3 Arial, sans-serif}
+.atlas-time [data-lane="A"] .atlas-time-bar > span {background: none; color: var(--at-ink)}
+.atlas-time [data-lane="A"] .atlas-time-bar > i {opacity: 1; padding: 0}
+.atlas-time [data-lane="lab"] .atlas-time-bar > span {
+  justify-content: flex-start;
+  padding-left: 1em;
+  letter-spacing: .07em;
+  background: #e8d4f00e;
+}
+.atlas-time [data-lane="lab"] .atlas-time-bar > i {opacity: .24; height: 1px}
+.atlas-time .atlas-time-bar:is(:hover, :focus-visible) > span {
+  color: #15121f;
+  background: color-mix(in srgb, var(--at-tone) 70%, white);
+  transform: translateY(-1px);
+}
+.atlas-time .atlas-time-bar:focus-visible {outline: 2px solid white; outline-offset: -2px}
+.atlas-time .atlas-time-bar:active > span {transform: scale(.98)}
+.atlas-time-empty {padding: 1.2em; color: #dfcddd}
+
+@media (max-width: 800px), (pointer: coarse) {
+  .atlas-time[data-expanded] {
+    --at-legend: 8.1em;
+    --at-step: 48px;
+    --at-tight: 44px;
+    --at-inset: 6px;
+    font-size: 12px;
+  }
+  .atlas-time-name {gap: .35em; padding-inline: .4em; box-shadow: 6px 0 10px -8px #030007}
+  .atlas-time-name b {font-size: .88em}
+  .atlas-time-head .atlas-time-name {padding-left: .3em}
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-time-scale > span, .atlas-time-bar > span {transition: none}
+}
