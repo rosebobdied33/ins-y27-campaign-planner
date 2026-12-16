@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {assembleAtlas,quarterItems,quarterGroups,quarterJump,filterAtlas,type AtlasReport} from '../app/atlas-data';
+import {assembleAtlas,quarterItems,quarterGroups,quarterJump,quarterKey,filterAtlas,type AtlasReport} from '../app/atlas-data';
 
 const report:AtlasReport={quarters:[],nodes:{},images:{},events:[
  {id:'a',q:2,lane:'C',audiences:['C','B'],title:'City',short:'City',when:'Q2',partner:'Example',start:6,end:6,art:'a',why:'',action:'',value:'',source:'示意'},
@@ -43,4 +43,11 @@ test('quarter switch keeps the current lane, prioritizes the new quarter and res
  assert.equal(quarterJump(items,4,items.find(i=>i.id==='S05')!)?.id,'S06');
  assert.equal(quarterJump(filterAtlas(items,'G'),4,store),undefined);
  assert.equal(quarterJump(items,3,items.find(i=>i.lane==='lab')!)?.lane,'lab');
+});
+
+test('only unmodified quarter keys navigate during a presentation',()=>{
+ const press={key:'2',altKey:false,ctrlKey:false,metaKey:false,shiftKey:false,isComposing:false,repeat:false};
+ for(const q of [1,2,3,4])assert.equal(quarterKey({...press,key:String(q)}),q);
+ for(const key of ['0','5','F1','Enter'])assert.equal(quarterKey({...press,key}),0);
+ for(const flag of ['metaKey','ctrlKey','shiftKey','altKey','repeat','isComposing'])assert.equal(quarterKey({...press,[flag]:true}),0);
 });

@@ -625,10 +625,8 @@ export default function Planner() {
   const showOpening=()=>goToOpening(true);
   if(atOpening||!store.snapshot)return <LoginReel busy={store.loading} error={store.error}
     onResume={atOpening&&store.snapshot?()=>goToOpening(false):undefined}
-    projects={store.snapshot?.projects}
-    onLogin={(name,password,register,map)=>{
-      if(map){setPresentation('atlas');setAtOpening(true);}
-      else if(atOpening)goToOpening(false);
+    onLogin={(name,password,register)=>{
+      goToOpening(false);
       void store.login(name,password,register);
     }}/>;
   if(store.snapshot.role==='viewer')return <Viewer data={store.snapshot} artwork={artwork} dark={dark} toggle={toggle} logout={()=>void store.logout()} error={store.error} onOpening={showOpening}/>;

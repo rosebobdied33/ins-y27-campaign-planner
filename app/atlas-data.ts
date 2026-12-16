@@ -19,6 +19,7 @@ export type AtlasReport={
   images:Record<string,string>;credits?:Record<string,{author:string;license:string;licenseUrl:string;url:string;subject:string}>;
 };
 export type AtlasProject={tier:'A'|'S';code:string;name:string;start:string;end:string;status:string};
+export type PublishedAtlas={report:AtlasReport;projects:AtlasProject[]};
 export const laneNames:Record<AtlasLane,string>={S:'大事件',A:'A 级节点',G:'核心战役 To G',C:'核心战役 To C',store:'门店',long:'长线运营',pop:'病毒快闪',lab:'艺术家扶持'};
 export const quarterCodes:number[]=[1,2,2,3,3,4,4];
 export const plate=(code:string)=>publicAsset('atlas/'+code+'.webp');
@@ -86,4 +87,9 @@ export function quarterJump(items:AtlasItem[],q:number,current:AtlasItem){
   const groups=quarterGroups(items,q);
   const same=groups.find(g=>g.lane===current.lane);
   return (same||groups[0])?.items[0];
+}
+
+export function quarterKey(event:Pick<KeyboardEvent,'key'|'altKey'|'ctrlKey'|'metaKey'|'shiftKey'|'isComposing'|'repeat'>){
+  if(event.altKey||event.ctrlKey||event.metaKey||event.shiftKey||event.isComposing||event.repeat)return 0;
+  return /^[1-4]$/.test(event.key)?Number(event.key):0;
 }

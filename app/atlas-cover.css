@@ -25,7 +25,6 @@
 .folio .folio-cta{pointer-events:auto;margin-top:clamp(18px,3dvh,32px);padding:0 23px;min-height:48px;gap:22px;border:1px solid #fff4f8bd;background:linear-gradient(120deg,#ffecf4,#f2bfd8);border-radius:32px;color:#2b1626;font:600 15px/1.4 Arial,sans-serif;transition:transform .3s,background .3s;box-shadow:inset 0 2px 2px #fffd,0 10px 27px #1c11272e}
 .folio .folio-cta:hover{background:#fff7ef;transform:translateY(-3px)}
 .folio-cta svg{transition:transform .24s}.folio-cta:hover svg{transform:translate(2px,-2px)}
-.folio-note{margin-top:9px;font-size:11px;color:#e4d0dc;letter-spacing:.045em}
 .folio-orbit{position:absolute;inset:0;pointer-events:none;--rx:44vw;--ry:43dvh;--rotation:var(--orbit);--size:1;--depth:1}
 .folio-orbit[data-depth=inner]{--rx:32.2vw;--ry:29.8dvh;--rotation:var(--reverse);--depth:-.67}
 .folio-orbit::before,.folio-satellites::before,.folio-satellites::after{content:"";position:absolute;border:1px solid #ffe4ff25;left:50%;top:50%;transform:translate(-50%,-50%);width:calc(2 * var(--rx));height:calc(2 * var(--ry));border-radius:50%;pointer-events:none}
@@ -80,7 +79,7 @@
  .folio-orbit{--rx:48vw;--ry:43dvh;--size:1.8}
  .folio-orbit[data-depth=inner]{--rx:40.5vw;--ry:30dvh;--size:1.85}
  .folio-portal h1{font-size:17.9vw}.folio-sub{font-size:10px;letter-spacing:.012em;gap:6px}.folio-sub i{width:11px}
- .folio .folio-cta{font-size:14px;min-height:45px;margin-top:20px}.folio-note{font-size:10px}
+ .folio .folio-cta{font-size:14px;min-height:45px;margin-top:20px}
  .folio-print small{display:none}.folio-ticket{scale:2.08;left:18%;top:80%}.folio-foil{scale:1.94;right:16%;top:22%}
  .folio-satellites{--rx:47vw;--ry:42dvh}.folio-satellites::after{width:80vw;height:69dvh}
  .folio-lightbox>div{gap:6px}.folio-lightbox p em{font-size:18px}.folio-lightbox p span{font-size:10px}

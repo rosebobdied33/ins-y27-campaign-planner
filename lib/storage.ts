@@ -3,7 +3,7 @@ import {openingMedia} from '../app/campaign-opening-media';
 import {createClient} from '@supabase/supabase-js';
 import {useEffect,useRef,useState} from 'react';
 import type {PlanningBrief} from './planning-brief';
-import type {AtlasReport} from '../app/atlas-data';
+import type {PublishedAtlas} from '../app/atlas-data';
 import {validateProjects,type Project} from './planner';
 import {weekdayPlanSchema,type WeekdayPlan} from './weekday';
 
@@ -22,14 +22,15 @@ export function setPresentation(view:'atlas'|'cover'|null){
   }else sessionStorage.removeItem(PRESENTATION);
 }
 
-export async function readAtlas(signal:AbortSignal):Promise<AtlasReport> {
-  const token=sessionStorage.getItem(SESSION);
-  if(!client||!token)throw new Error('请重新登录后查看年度地图。');
-  const {data,error}=await client.rpc('y27_annual_atlas',{session_token:token}).abortSignal(signal);
+// The presentation always reads the published edition, even for Workshop owners.
+export async function readAtlas(signal:AbortSignal):Promise<PublishedAtlas> {
+  if(!client)throw new Error('年度地图暂时无法连接。');
+  const {data,error}=await client.from('y27_published_map').select('report,projects')
+    .eq('edition',2027).abortSignal(signal).single<PublishedAtlas>();
   if(error||!data)throw new Error('年度地图加载失败，请检查连接后重试。');
-  if(data.error)throw new Error(data.error);
-  if(data.quarters?.length!==4||!data.events?.length||!data.images)throw new Error('年度资料正在更新，请稍后重试。');
-  return data as AtlasReport;
+  if(data.report?.quarters?.length!==4||!data.report.events?.length||!data.report.images||!Array.isArray(data.projects))
+    throw new Error('年度资料正在更新，请稍后重试。');
+  return data;
 }
 
 export function setOpeningReturn(active:boolean) {

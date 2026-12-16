@@ -28,7 +28,7 @@ const label=(i:number)=>credits[i].sourceName.split(':')[0];
 const serial=(i:number)=>String(i+1).padStart(2,'0');
 const logo=publicAsset('atlas/ins-land.svg');
 
-export function AtlasCover({enter,ready}:{enter:()=>void;ready:boolean}){
+export function AtlasCover({enter}:{enter:()=>void}){
  const field=useRef<HTMLDivElement>(null),viewer=useRef<HTMLDialogElement>(null);
  const [index,setIndex]=useState(0),[paused,pause]=useState(false);
  const start=useRef<number|null>(null),elapsed=useRef(0);
@@ -65,7 +65,6 @@ export function AtlasCover({enter,ready}:{enter:()=>void;ready:boolean}){
      <h1>Hi <span>2027</span></h1>
      <div className="folio-sub">INSLAND <i/> Annual Brand Marketing Map</div>
      <button className="folio-cta" onClick={enter}>Explore the Map <ArrowUpRight size={18}/></button>
-     {!ready&&<span className="folio-note">Workshop sign-in required</span>}
    </div>
    {[outer,inner].map((orbit,r)=><div key={r} className="folio-orbit" data-depth={r?'inner':'outer'}>
      {orbit.map(([slug,phase,w,h,rot,z],j)=>{

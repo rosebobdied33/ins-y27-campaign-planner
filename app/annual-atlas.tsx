@@ -2,7 +2,7 @@
 import {useEffect,useLayoutEffect,useMemo,useRef,useState,type CSSProperties} from 'react';
 import {ArrowLeft,ArrowRight,ArrowUpRight,Expand,Minimize2,RotateCw} from 'lucide-react';
 import {readAtlas} from '../lib/storage';
-import {assembleAtlas,filterAtlas,laneNames,quarterGroups,quarterJump,laneEnglish,seasonImages,type AtlasItem,type AtlasProject,type AtlasReport,type Audience} from './atlas-data';
+import {assembleAtlas,filterAtlas,laneNames,quarterGroups,quarterJump,quarterKey,laneEnglish,seasonImages,type PublishedAtlas,type Audience} from './atlas-data';
 import {ProjectBack,QuarterTabs} from './atlas-project';
 import {AtlasTimeline} from './atlas-timeline';
 import './annual-atlas.css';
@@ -12,9 +12,10 @@ const filters:Audience[]=['all','G','C','B'];
 const seasonNames=['New Traditions','City Walks','Summer Leisure','Nightlife'];
 const quarterPhotos=['peace','market-2','','light'];
 const quarters=['01 — 03','04 — 06','07 — 09','10 — 12'];
-export function AnnualAtlas({projects,onClose,onWorkshop}:{projects:AtlasProject[];onClose:()=>void;onWorkshop:()=>void}){
+export function AnnualAtlas({onClose,onWorkshop}:{onClose:()=>void;onWorkshop:()=>void}){
  const modal=useRef<HTMLDialogElement>(null);
- const [report,setReport]=useState<AtlasReport|null>(null),[error,setError]=useState('');
+ const [edition,setEdition]=useState<PublishedAtlas|null>(null),[error,setError]=useState('');
+ const report=edition?.report;
  const [attempt,retry]=useState(0),[audience,filter]=useState<Audience>('all'),[q,setQ]=useState(0);
  const [expanded,expand]=useState(false),[picked,pick]=useState('');
  const previousTop=useRef(0),quarterBar=useRef<HTMLButtonElement>(null);
@@ -43,10 +44,10 @@ export function AnnualAtlas({projects,onClose,onWorkshop}:{projects:AtlasProject
  },[]);
  useEffect(()=>{
    const ctrl=new AbortController();setError('');
-   readAtlas(ctrl.signal).then(r=>{if(!ctrl.signal.aborted)setReport(r)}).catch(e=>{if(!ctrl.signal.aborted)setError(e.message)});
+   readAtlas(ctrl.signal).then(r=>{if(!ctrl.signal.aborted)setEdition(r)}).catch(e=>{if(!ctrl.signal.aborted)setError(e.message)});
    return ()=>ctrl.abort();
  },[attempt]);
- const items=useMemo(()=>report?assembleAtlas(report,projects):[],[report,projects]);
+ const items=useMemo(()=>edition?assembleAtlas(edition.report,edition.projects):[],[edition]);
  const filtered=filterAtlas(items,audience);
  const groups=quarterGroups(filtered,q);
  const visible=q?groups.flatMap(group=>group.items):filtered;
@@ -82,7 +83,13 @@ export function AnnualAtlas({projects,onClose,onWorkshop}:{projects:AtlasProject
  const change=(by:number)=>openQuarter((q-1+by+4)%4+1);
  useEffect(()=>{const out=()=>{if(!document.fullscreenElement)expand(false)};document.addEventListener('fullscreenchange',out);return ()=>{document.removeEventListener('fullscreenchange',out);if(document.fullscreenElement===document.documentElement)document.exitFullscreen().catch(()=>{})}},[]);
  return <dialog className="atlas-shell" data-season={q} data-expanded={expanded&&!q} ref={modal} aria-label="INSLAND 年度品牌营销地图" lang="zh-CN" onCancel={e=>{e.preventDefault();back()}}
-   onKeyDown={e=>{if(e.key==='Escape'){e.preventDefault();if(!e.repeat)back()}else if(q&&!picked&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();change(e.key==='ArrowLeft'?-1:1)}}}
+   onKeyDown={e=>{
+     if(e.key==='Escape'){e.preventDefault();if(!e.repeat)back();return}
+     if(!report||picked)return;
+     const n=quarterKey(e.nativeEvent);
+     if(n&&n!==q){e.preventDefault();openQuarter(n)}
+     else if(q&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();change(e.key==='ArrowLeft'?-1:1)}
+   }}
    style={{'--tone':tones[q-1]||'#ffbbd9'} as CSSProperties}>
    <div className="atlas-haze" aria-hidden="true"><img key={q} src={current?report?.images[quarterPhotos[q-1]]||seasonImages[q-1]:seasonImages[1]} alt=""/></div>
    <div className="atlas-inner">
@@ -110,20 +117,24 @@ export function AnnualAtlas({projects,onClose,onWorkshop}:{projects:AtlasProject
    <div className="atlas-controls"><h2>{q?'季度项目':'全年排期'}<small>{visible.length} 项</small></h2>
     <nav aria-label="按合作对象或人群筛选">{filters.map(a=><button key={a} aria-pressed={a===audience} onClick={()=>filter(a)}>{a==='all'?'全部':'To '+a}</button>)}</nav>
    </div>
-   {current?<div key={q+'-'+audience} className="atlas-collection">
+   {current?<div key={q+'-'+audience} className="atlas-collection" style={{
+     '--lane-count':Math.max(groups.length,1),
+     '--lane-tracks':groups.map(g=>g.lane==='S'?'1.28fr':'1fr').join(' ')||'auto',
+   } as CSSProperties}>
     {groups.map(({lane,items})=><section key={lane} className="atlas-lane" data-group={lane}>
       <header><em>{laneEnglish[lane]}</em><h3>{laneNames[lane]}<small>{String(items.length).padStart(2,'0')}</small></h3></header>
       <div className="atlas-run" data-count={items.length}>
       {items.map((item,index)=><button key={item.id} className="atlas-piece" onClick={()=>pick(item.id)} data-lane={item.lane} data-id={item.id} style={{'--n':Math.min(index,8)} as CSSProperties}>
       <div className="atlas-image"><img src={item.art} alt="" loading={index<7?'eager':'lazy'}/><span>{item.lane==='S'||item.lane==='A'?item.id:String(index+1).padStart(2,'0')}</span><RotateCw size={17}/></div>
       <div className="atlas-label">{item.q!==q&&item.lane!=='lab'&&<small>跨季</small>}<strong>{item.title}</strong><span>{item.when}</span>
-      {item.partner&&<span>拟联动 · {item.partner}</span>}{items.length===1&&<p>{item.why}</p>}</div>
+      {item.partner&&<span className="atlas-partner">拟联动 · {item.partner}</span>}</div>
+      {items.length===1&&<p className="atlas-purpose">{item.why}</p>}
     </button>)}
       </div>
     </section>)}
     {!visible.length&&<div className="atlas-none"><p>本季暂无该类合作排期。</p><button onClick={()=>filter('all')}>查看本季全部项目 <ArrowRight size={16}/></button></div>}
    </div>:<AtlasTimeline items={visible} expanded={expanded} onOpen={item=>pick(item.id)}/>}
-   <div className="atlas-legend">内部规划 · 合作及执行时间以最终确认为准<span>INSLAND　/　SHANGHAI</span></div>
+   <div className="atlas-legend">年度规划 · 合作及执行时间以最终确认为准<span>{q?'数字 1–4 切换季度　·　点击卡片查看详情　·　Esc 返回':'INSLAND　/　SHANGHAI'}</span></div>
    {selected&&<ProjectBack key={selected.id+'-'+q} item={selected} report={report} close={closeDetail} step={step} q={q||selected.q} jump={jump} allowed={report.quarters.map(p=>!!quarterJump(filtered,p.q,selected))} returnLabel={q?'Q'+q:'全年排期'}/>}
    </>}
    </div>

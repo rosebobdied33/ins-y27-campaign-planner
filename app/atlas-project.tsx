@@ -1,7 +1,7 @@
 'use client';
 import {useLayoutEffect,useRef,useState,type CSSProperties,type RefObject} from 'react';
 import {ArrowUpRight,ChevronLeft,ChevronRight,Images,Maximize2} from 'lucide-react';
-import {laneNames,type AtlasItem,type AtlasReport} from './atlas-data';
+import {laneNames,quarterKey,type AtlasItem,type AtlasReport} from './atlas-data';
 import {getInspirationBoard,inspirationBoards} from './campaign-inspiration';
 import storeCredits from '../public/atlas/stores/credits.json';
 import './atlas-project.css';
@@ -14,7 +14,7 @@ const serial=(n:number)=>String(n+1).padStart(2,'0');
 
 export function QuarterTabs({active,jump,focusRef,allowed}:{active:number;jump:(q:number)=>void;focusRef?:RefObject<HTMLButtonElement|null>;allowed?:boolean[]}){
  return <nav className="atlas-switch" aria-label="切换季度">{tones.map((tone,i)=><button key={tone}
-   type="button" ref={i+1===active?focusRef:undefined} aria-pressed={i+1===active}
+   type="button" ref={i+1===active?focusRef:undefined} aria-pressed={i+1===active} aria-keyshortcuts={String(i+1)}
    disabled={allowed&&!allowed[i]} title={allowed&&!allowed[i]?'当前筛选下无项目':'查看 Q'+(i+1)}
    style={{'--quarter':tone} as CSSProperties} onClick={()=>{if(i+1!==active)jump(i+1)}}>Q{i+1}</button>)}</nav>;
 }
@@ -61,7 +61,13 @@ export function ProjectBack({item,report,close,step,returnLabel,q,jump,allowed}:
  return <dialog ref={dialog} className="atlas-project" aria-label={item.title} lang="zh-CN"
    style={{'--tone':tones[q-1]} as CSSProperties}
    onCancel={e=>{e.preventDefault();e.stopPropagation();back()}} onClick={e=>{if(e.target===dialog.current)back()}}
-   onKeyDown={e=>{e.stopPropagation();if(e.key==='Escape'){e.preventDefault();if(!e.repeat)back()}else if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();move(e.key==='ArrowLeft'?-1:1)}}}
+   onKeyDown={e=>{
+     e.stopPropagation();
+     const n=quarterKey(e.nativeEvent);
+     if(e.key==='Escape'){e.preventDefault();if(!e.repeat)back()}
+     else if(!zoom&&n&&n!==q&&allowed[n-1]){e.preventDefault();jump(n)}
+     else if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();move(e.key==='ArrowLeft'?-1:1)}
+   }}
    onTouchStart={e=>{start.current=[e.touches[0].clientX,e.touches[0].clientY]}}
    onTouchEnd={e=>{if(!start.current)return;const dx=e.changedTouches[0].clientX-start.current[0],dy=e.changedTouches[0].clientY-start.current[1];if(Math.abs(dx)>65&&Math.abs(dx)>2*Math.abs(dy))move(dx<0?1:-1);start.current=null}}>
    <img className="project-haze" src={library?active.visual.image:item.art} alt=""/>
