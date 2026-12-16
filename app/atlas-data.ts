@@ -15,6 +15,7 @@ export type AtlasItem=Idea & {
 };
 export type AtlasReport={
   quarters:AtlasQuarter[];events:AtlasItem[];nodes:Record<string,Idea & {name?:string}>;
+  gallery?:Record<string,{slug:string;note:string}[]>;
   images:Record<string,string>;credits?:Record<string,{author:string;license:string;licenseUrl:string;url:string;subject:string}>;
 };
 export type AtlasProject={tier:'A'|'S';code:string;name:string;start:string;end:string;status:string};
@@ -46,7 +47,7 @@ export function assembleAtlas(report:AtlasReport,projects:AtlasProject[]):AtlasI
       status:current?.status||'规划中',why:campaignCopy[code].slogan,
       action:board.activationIdeas.experience,value:board.activationIdeas.commerce});
     items.push({...common,id:'store-'+code,lane:'store',title:brief.storeTitle!,short:storeShort[i],
-      art:campaignShowcase[code].insClubs.imageSrc!,why:brief.storeDirection!,
+      art:publicAsset('atlas/stores/'+code+'.webp'),source:'门店场景参考',why:brief.storeDirection!,
       action:store.activationIdeas.experience,value:store.activationIdeas.commerce});
   }
   for(const p of projects.filter(p=>p.tier==='A').sort((a,b)=>a.start.localeCompare(b.start))){
@@ -67,4 +68,22 @@ export function quarterItems(items:AtlasItem[],quarter:number){
 }
 export function filterAtlas(items:AtlasItem[],audience:Audience){
   return audience==='all'?items:items.filter(i=>i.audiences.includes(audience));
+}
+
+export const laneOrder:AtlasLane[]=['S','A','G','C','store','long','pop','lab'];
+export const laneEnglish:Record<AtlasLane,string>={
+  S:'Campaigns',A:'Calendar',G:'Public Affairs',C:'Community',store:'In Store',
+  long:'Ongoing',pop:'Pop-ups',lab:'Artist Program',
+};
+export function quarterGroups(items:AtlasItem[],q:number){
+  const entries=quarterItems(items,q);
+  return laneOrder.map(lane=>({
+    lane,items:entries.filter(i=>i.lane===lane)
+      .sort((a,b)=>Number(b.q===q)-Number(a.q===q)||a.start-b.start||a.id.localeCompare(b.id)),
+  })).filter(group=>group.items.length);
+}
+export function quarterJump(items:AtlasItem[],q:number,current:AtlasItem){
+  const groups=quarterGroups(items,q);
+  const same=groups.find(g=>g.lane===current.lane);
+  return (same||groups[0])?.items[0];
 }

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {assembleAtlas,quarterItems,filterAtlas,type AtlasReport} from '../app/atlas-data';
+import {assembleAtlas,quarterItems,quarterGroups,quarterJump,filterAtlas,type AtlasReport} from '../app/atlas-data';
 
 const report:AtlasReport={quarters:[],nodes:{},images:{},events:[
  {id:'a',q:2,lane:'C',audiences:['C','B'],title:'City',short:'City',when:'Q2',partner:'Example',start:6,end:6,art:'a',why:'',action:'',value:'',source:'示意'},
@@ -26,4 +26,21 @@ test('only actual A projects become nodes; no report includes private finance or
  assert.ok(quarterItems(nodes,4).length);
  assert.doesNotMatch(JSON.stringify(rows),/PRIVATE|918234/);
  assert.equal(nodes[0].title,'Festival');
+});
+
+test('project order follows the annual lanes without duplicating multi-audience activities',()=>{
+ const items=assembleAtlas(report,[{tier:'A',code:'A03',name:'Festival',start:'2027-05-01',end:'2027-05-02',status:'规划中'}]);
+ const groups=quarterGroups(items,2);
+ assert.deepEqual(groups.map(g=>g.lane),['S','A','C','store','lab']);
+ const ids=groups.flatMap(g=>g.items.map(i=>i.id));
+ assert.equal(ids.length,new Set(ids).size);
+ assert.deepEqual(quarterGroups(filterAtlas(items,'B'),2).map(g=>g.lane),['C','lab']);
+});
+test('quarter switch keeps the current lane, prioritizes the new quarter and respects an empty filter',()=>{
+ const items=assembleAtlas(report,[]);
+ const store=items.find(i=>i.id==='store-S02')!;
+ assert.equal(quarterJump(items,3,store)?.id,'store-S04');
+ assert.equal(quarterJump(items,4,items.find(i=>i.id==='S05')!)?.id,'S06');
+ assert.equal(quarterJump(filterAtlas(items,'G'),4,store),undefined);
+ assert.equal(quarterJump(items,3,items.find(i=>i.lane==='lab')!)?.lane,'lab');
 });
