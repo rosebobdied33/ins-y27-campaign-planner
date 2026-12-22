@@ -23,7 +23,6 @@
 .atlas-photograph figure .project-expand{min-width:0;flex:1}
 .atlas-photograph figure[data-fill=true] img{object-fit:cover}
 .atlas-photograph figure[data-id=store-S01] img{object-position:50% 40%}
-.atlas-photograph figure[data-id=peace] img{object-position:50% 36%}
 .atlas-paper .project-expand{width:100%;min-height:0;padding:0;border-radius:16px;overflow:hidden;position:relative;background:#100d192e;box-shadow:0 1px 0 #fff3;border:1px solid #ffffff22}
 .project-expand img{display:block;width:100%;height:clamp(205px,34dvh,390px);object-fit:contain;transition:scale .4s}
 .project-expand:hover img{scale:1.025}

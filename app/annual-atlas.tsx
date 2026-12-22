@@ -10,7 +10,6 @@ import './annual-atlas.css';
 const tones=['#ffb2a2','#98e0c7','#a4c6ff','#ffadd8'];
 const filters:Audience[]=['all','G','C','B'];
 const seasonNames=['New Traditions','City Walks','Summer Leisure','Nightlife'];
-const quarterPhotos=['peace','market-2','','light'];
 const quarters=['01 — 03','04 — 06','07 — 09','10 — 12'];
 export function AnnualAtlas({onClose,onWorkshop}:{onClose:()=>void;onWorkshop:()=>void}){
  const modal=useRef<HTMLDialogElement>(null);
@@ -91,7 +90,7 @@ export function AnnualAtlas({onClose,onWorkshop}:{onClose:()=>void;onWorkshop:()
      else if(q&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();change(e.key==='ArrowLeft'?-1:1)}
    }}
    style={{'--tone':tones[q-1]||'#ffbbd9'} as CSSProperties}>
-   <div className="atlas-haze" aria-hidden="true"><img key={q} src={current?report?.images[quarterPhotos[q-1]]||seasonImages[q-1]:seasonImages[1]} alt=""/></div>
+   <div className="atlas-haze" aria-hidden="true"><img key={q} src={current?report?.images[current.cover||'']||seasonImages[q-1]:seasonImages[1]} alt=""/></div>
    <div className="atlas-inner">
    <header className="atlas-head">
      <button className="atlas-exit" onClick={back}><ArrowLeft size={17}/>{q?'全年总览':expanded?'退出汇报':'首页'}</button>
@@ -104,20 +103,24 @@ export function AnnualAtlas({onClose,onWorkshop}:{onClose:()=>void;onWorkshop:()
    {!current?<section className="atlas-year">
     <div className="atlas-intro"><h1 lang="en"><em>2027</em> Annual Brand Marketing Map</h1><p>把熟悉的上海日常，变成意想不到的潮流现场。<em>Social First</em></p></div>
     <div className="atlas-seasons">{report.quarters.map((part,i)=><button key={part.q} data-qcard={part.q} onClick={()=>openQuarter(part.q)} className="atlas-season" style={{'--tone':tones[i],'--n':i} as CSSProperties}>
-     <img src={report.images[quarterPhotos[i]]||seasonImages[i]} alt=""/>
+     <img src={report.images[part.cover||'']||seasonImages[i]} alt=""/>
      <span className="atlas-code"><i>Q{part.q}</i><small>{quarters[i]}</small></span>
-     <span className="atlas-card-text"><em>{seasonNames[i]}</em><strong>{part.title}</strong><span>{items.filter(t=>t.q===part.q&&t.lane==='S').map(t=>t.title).join('　/　')}</span></span><ArrowUpRight/>
+     <span className="atlas-card-text">
+       <em>{part.keyword||seasonNames[i]}{part.theme&&<small>{part.theme}</small>}</em>
+       <strong>{part.title}</strong>
+       <span>{items.filter(t=>t.q===part.q&&t.lane==='S').map(t=>t.title).join('　/　')}</span>
+     </span><ArrowUpRight/>
     </button>)}</div>
    </section>:<section className="atlas-brief" key={q} onTouchStart={e=>{touch.current=[e.touches[0].clientX,e.touches[0].clientY]}} onTouchEnd={e=>{const a=touch.current;if(!a)return;const dx=e.changedTouches[0].clientX-a[0];if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(e.changedTouches[0].clientY-a[1])*2)change(dx>0?-1:1);touch.current=null}}>
     <div className="atlas-mission">
-     <div className="atlas-season-title"><em>{seasonNames[q-1]}</em><h1>{current.title}</h1></div>
-     <div className="atlas-target"><b>季度目标</b><p>{current.goal}</p></div>
+     <div className="atlas-season-title"><em>{current.keyword||seasonNames[q-1]}</em><h1>{current.title}</h1></div>
+     <div className="atlas-target"><b>季度目标{current.theme&&' · '+current.theme}</b><p>{current.goal}</p></div>
     <dl><dt>政策方向</dt><dd>{current.policy}</dd><dt>观察指标</dt><dd>{current.measure}</dd></dl></div>
    </section>}
    <div className="atlas-controls"><h2>{q?'季度项目':'全年排期'}<small>{visible.length} 项</small></h2>
     <nav aria-label="按合作对象或人群筛选">{filters.map(a=><button key={a} aria-pressed={a===audience} onClick={()=>filter(a)}>{a==='all'?'全部':'To '+a}</button>)}</nav>
    </div>
-   {current?<div key={q+'-'+audience} className="atlas-collection" style={{
+   {current?<div key={q+'-'+audience} className="atlas-collection" data-groups={groups.length} style={{
      '--lane-count':Math.max(groups.length,1),
      '--lane-tracks':groups.map(g=>g.lane==='S'?'1.28fr':'1fr').join(' ')||'auto',
    } as CSSProperties}>

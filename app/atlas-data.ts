@@ -4,7 +4,10 @@ import {campaignBrief} from '../lib/planning-brief';
 import {getInspirationBoard} from './campaign-inspiration';
 import {publicAsset} from './dreamscape-assets';
 
-export type AtlasQuarter={q:number;title:string;goal:string;policy:string;measure:string};
+export type AtlasQuarter={
+  q:number;title:string;goal:string;policy:string;measure:string;
+  theme?:string;keyword?:string;cover?:string;
+};
 export type AtlasLane='S'|'A'|'G'|'C'|'store'|'long'|'pop'|'lab';
 export type Audience='all'|'G'|'C'|'B';
 type Idea={why:string;action:string;value:string};
@@ -20,7 +23,7 @@ export type AtlasReport={
 };
 export type AtlasProject={tier:'A'|'S';code:string;name:string;start:string;end:string;status:string};
 export type PublishedAtlas={report:AtlasReport;projects:AtlasProject[]};
-export const laneNames:Record<AtlasLane,string>={S:'大事件',A:'A 级节点',G:'核心战役 To G',C:'核心战役 To C',store:'门店',long:'长线运营',pop:'病毒快闪',lab:'艺术家扶持'};
+export const laneNames:Record<AtlasLane,string>={S:'大事件',A:'A 级节点',G:'核心战役 To G',C:'核心战役 To C',store:'门店',long:'快闪与慢闪',pop:'病毒快闪',lab:'艺术家扶持'};
 export const quarterCodes:number[]=[1,2,2,3,3,4,4];
 export const plate=(code:string)=>publicAsset('atlas/'+code+'.webp');
 export const reference=(slug:string)=>publicAsset('inspiration-references/curated-2026/'+slug+'.webp');
@@ -32,7 +35,7 @@ function timing(from:string,to:string){
   return {from,to,start:months(from),end:months(to),when:label(from)+' – '+label(to)};
 }
 const nodeImages=['hermes-paper-0','hermes-paper-3','gm-bouquet-9','gm-bouquet-5','gm-haus-7','hermes-space-8','jacquemus-2026-6','drift-manar-2','uva-embodied-6','drift-manar-6'];
-const popCampaign:Record<string,CampaignCode>={arcade:'S03',pawn:'S04',wallet:'S06',snow:'S07'};
+const popCampaign:Record<string,CampaignCode>={arcade:'S03',pawn:'S04',wallet:'S06'};
 export function assembleAtlas(report:AtlasReport,projects:AtlasProject[]):AtlasItem[]{
   const items:AtlasItem[]=[];
   const nodePlates:Record<string,string>={A01:report.images.light,A02:report.images['photo-2'],A03:report.images['flora-2'],A06:campaignShowcase.S03.insland.imageSrc!};
@@ -74,7 +77,7 @@ export function filterAtlas(items:AtlasItem[],audience:Audience){
 export const laneOrder:AtlasLane[]=['S','A','G','C','store','long','pop','lab'];
 export const laneEnglish:Record<AtlasLane,string>={
   S:'Campaigns',A:'Calendar',G:'Public Affairs',C:'Community',store:'In Store',
-  long:'Ongoing',pop:'Pop-ups',lab:'Artist Program',
+  long:'Pop-ups',pop:'Viral Pop-ups',lab:'Artist Program',
 };
 export function quarterGroups(items:AtlasItem[],q:number){
   const entries=quarterItems(items,q);

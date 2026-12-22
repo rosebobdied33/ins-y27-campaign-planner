@@ -1,13 +1,13 @@
 'use client';
 
 import {useState, type CSSProperties} from 'react';
-import type {AtlasItem} from './atlas-data';
+import {laneNames,type AtlasItem} from './atlas-data';
 import './atlas-timeline.css';
 
 const lanes = [
   ['S', '大事件', 'S'], ['A', '级节点', 'A'],
   ['G', '核心战役', 'To G'], ['C', '核心战役', 'To C'],
-  ['store', '门店'], ['long', '长线运营'], ['pop', '病毒快闪'], ['lab', 'LAB109'],
+  ['store', laneNames.store], ['long', laneNames.long], ['pop', laneNames.pop], ['lab', 'LAB109'],
 ] as const;
 
 // Positions are in calendar months. The final column covers January 2028.
