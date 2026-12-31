@@ -7,7 +7,7 @@ import storeCredits from '../public/atlas/stores/credits.json';
 import './atlas-project.css';
 
 const tones=['#ffb2a2','#98e0c7','#a4c6ff','#ffadd8'];
-const references=inspirationBoards.filter(b=>b.businessId!=='inssea').flatMap(b=>b.visualReferences);
+const references=inspirationBoards.flatMap(b=>b.visualReferences);
 const modules=['insland','insClubs','brandPopups'] as const;
 type ModuleKey=typeof modules[number];
 const serial=(n:number)=>String(n+1).padStart(2,'0');

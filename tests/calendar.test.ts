@@ -1,6 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {monthWeeks} from '../lib/calendar';
+import {milestoneLabel,monthWeeks} from '../lib/calendar';
+
+test('key dates stay separate from the inclusive schedule and follow the matching project',()=>{
+  const project={code:'A09',name:'万圣',start:'2027-10-29',end:'2027-11-01'};
+  assert.equal(milestoneLabel(project),'10.30');
+  assert.equal(milestoneLabel({...project,name:'其他'}),'');
+  assert.equal(milestoneLabel({...project,start:'2027-11-01'}),'');
+  assert.equal(milestoneLabel({code:'A05',name:'儿童节',start:'2027-06-01',end:'2027-06-20'}),'06.01 / 06.16');
+});
 
 test('calendar shows inclusive spans across months and places overlapping projects in separate lanes', () => {
   const longer={start:'2027-01-29',end:'2027-02-03'};

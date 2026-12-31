@@ -6,7 +6,7 @@ import {ArrowLeft,ArrowRight,ArrowUpRight} from 'lucide-react';
 import {durationDays} from '../lib/planner';
 import {campaignBrief,type PlanningBrief} from '../lib/planning-brief';
 
-import {monthBounds,weekdayWindows,type ScheduleProject} from '../lib/weekday';
+import {monthBounds,type ScheduleProject} from '../lib/weekday';
 
 import {useHorizontalWheel} from './use-horizontal-wheel';
 
@@ -33,7 +33,10 @@ export function CampaignGallery({projects,artwork,activeId,onSelect,openProject,
   const current=project.start.startsWith('2027-')?campaignCopy[project.id as keyof typeof campaignCopy]:undefined;
   const displayName=current?.name??project.name;
   const image=current&&!hasCurrentCampaignArtwork(project.id)?undefined:fullArtwork??artwork[project.id];
-  const window=weekdayWindows([project])[0];
+  const first=monthBounds(0)[0],last=monthBounds(11)[1];
+  const from=Math.max(first,Date.parse(project.start+'T00:00:00Z')/86_400_000);
+  const through=Date.parse(project.end+'T00:00:00Z')/86_400_000+1;
+  const to=Math.min(last,through);
   const neighbors=[{item:items[index-1],offset:-1},{item:items[index+1],offset:1}];
   const days=durationDays(project.start,project.end);
   const savedBrief=campaignBrief(current?{id:project.id}:project);
@@ -90,20 +93,14 @@ export function CampaignGallery({projects,artwork,activeId,onSelect,openProject,
       </div>
     </div>
     <div className="screening-schedule" aria-live="polite">
-      <header><strong>2027 年度时间带</strong><span><i/>活动周期{window&&<><i/>周中窗口 {window.start.slice(5)}–{window.end.startsWith('2027-')?window.end.slice(5):window.end}</>}</span></header>
+      <header><strong>2027 年度时间带</strong><span><i/>活动周期</span></header>
       <div className="screening-calendar">
         <div className="screening-months" style={{gridTemplateColumns:Array.from({length:12},(_,month)=>{const [start,end]=monthBounds(month);return (end-start)+'fr';}).join(' ')}}>
           {Array.from({length:12},(_,month)=><span key={month}>{month+1}<small>月</small></span>)}
         </div>
-        {[[project.start,project.end],...(window?[[window.start,window.end]]:[])].map(([start,end],i)=>{
-          const first=monthBounds(0)[0], last=monthBounds(11)[1];
-          const from=Math.max(first,Date.parse(start+'T00:00:00Z')/86_400_000);
-          const through=Date.parse(end+'T00:00:00Z')/86_400_000+1;
-          const to=Math.min(last,through);
-          return <div className="screening-track" key={i} aria-label={(i?'周中窗口 ':'活动周期 ')+start+' 至 '+end}>
-            {to>from&&<span style={{left:(from-first)/(last-first)*100+'%',width:(to-from)/(last-first)*100+'%'}}>{through>last?'›':''}</span>}
-          </div>;
-        })}
+        <div className="screening-track" aria-label={'活动周期 '+project.start+' 至 '+project.end}>
+          {to>from&&<span style={{left:(from-first)/(last-first)*100+'%',width:(to-from)/(last-first)*100+'%'}}>{through>last?'›':''}</span>}
+        </div>
       </div>
     </div>
     <div className="edition-screen-rail" aria-label="跳转到项目封面">

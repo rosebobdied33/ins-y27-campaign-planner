@@ -39,7 +39,7 @@ export function InspirationCard({board,name,open,onToggle,children}:Props){
         {children}<span className="inspiration-invitation">EXPLORE INSPIRATION <ArrowUpRight size={14} aria-hidden="true"/><small>点击展开灵感库</small></span>
       </div>
       <div ref={back} className="inspiration-board" role="region" aria-label={`${name} 灵感库`} aria-hidden={!open} inert={!open} onClick={event=>event.stopPropagation()}>
-        <header className="inspiration-masthead"><span>{board.campaignId} / {name}</span><button className="inspiration-crystal-return" type="button" onClick={toggle} aria-label={`收起 ${name} 灵感库，返回四大模块`} title="收起灵感库，返回四大模块">
+        <header className="inspiration-masthead"><span>{board.campaignId} / {name}</span><button className="inspiration-crystal-return" type="button" onClick={toggle} aria-label={`收起 ${name} 灵感库，返回三大模块`} title="收起灵感库，返回三大模块">
           <svg viewBox="0 0 140 88" aria-hidden="true"><defs>
             <linearGradient id={crystalId+'-body'} x1="0" y1="0" x2="1" y2="1"><stop stopColor="#fff9eb" stopOpacity=".3"/><stop offset=".3" stopColor="#c9e7ef" stopOpacity=".28"/><stop offset=".58" stopColor="#a6a1c9" stopOpacity=".06"/><stop offset=".8" stopColor="#ead1e8" stopOpacity=".16"/><stop offset="1" stopColor="#f5e7dc" stopOpacity=".16"/></linearGradient>
             <linearGradient id={crystalId+'-edge'} x1="0" y1="0" x2="1" y2="1"><stop stopColor="#fffdf3" stopOpacity=".85"/><stop offset=".5" stopColor="#c7dcf2" stopOpacity=".4"/><stop offset="1" stopColor="#e8bcd8" stopOpacity=".7"/></linearGradient>
@@ -51,7 +51,7 @@ export function InspirationCard({board,name,open,onToggle,children}:Props){
           <path d="M42 6 70 17 49 24Z" fill="#fff7de33"/><path d="M98 6 91 24 122 27Z" fill="#e3faff2b"/><path d="M36 58 43 46 70 65 70 80Z" fill="#969ac416"/><path d="M97 46 104 58 70 80 70 65Z" fill="#f0cbe92b"/>
           <path d="M82 39H57M66 29 56 39 66 49" fill="none" stroke="#fff5e7" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/>
           <path d="M24 25 42 10M99 10 117 26" fill="none" stroke="#fffdf2aa" strokeWidth="1" strokeLinecap="round"/>
-          </svg><span>收起 · 返回四大模块</span>
+          </svg><span>收起 · 返回三大模块</span>
         </button></header>
         <div className="inspiration-intro"><div><h4>{board.title}</h4><p className="inspiration-deck">{board.subtitle}</p></div><ul className="inspiration-keywords">{board.keywords.map(word=><li key={word}>{word}</li>)}</ul></div>
         <section className="inspiration-visuals" aria-label="真实视觉参考"><div className="inspiration-references" data-count={board.visualReferences.length}>{board.visualReferences.map((ref,i)=><figure key={ref.image}><img src={ref.image} alt={ref.caption} loading={open?'eager':'lazy'} decoding="async"/><figcaption><div className="inspiration-reference-title"><span className="inspiration-reference-number" aria-label={`参考图 ${i+1}`}>{String(i+1).padStart(2,'0')}</span><b>{ref.caption}</b></div><span className="inspiration-reference-source">{ref.sourceName} · {ref.year}</span></figcaption></figure>)}</div>

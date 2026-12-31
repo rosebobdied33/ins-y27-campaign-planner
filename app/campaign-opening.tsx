@@ -60,7 +60,7 @@ function ModuleDescription({text}:{text:string|null}) {
   const comma=value.indexOf('，');
   const lines=(comma<0?[value]:[value.slice(0,comma),value.slice(comma+1)]).map(line=>line.replace(/[，。]/g,''));
   const length=Math.max(...lines.map(line=>Array.from(line).reduce((n,char)=>n+(/^[\x00-\x7f]$/.test(char)?.55:1),0)));
-  return <p className="showcase-module-description" style={{'--description-length':length+.3} as CSSProperties}>{lines.map((line,i)=><span className="showcase-description-line" key={i}>{line.split(/(跨店参与|限定体验|限时快闪|城市度假|独立传播|春日微度假|跨店探索|夜间消费|城市市集|假日玩法|夜间线路|跨年仪式|品牌盛典|餐酒体验|好运体验)/g).map((part,j)=>j%2?<mark key={j}>{part}</mark>:part)}</span>)}</p>;
+  return <p className="showcase-module-description" style={{'--description-length':length+.3} as CSSProperties}>{lines.map((line,i)=><span className="showcase-description-line" key={i}>{line.split(/(跨店参与|限定体验|限时快闪|城市度假|独立传播|跨店探索|夜间消费|城市市集|假日玩法|夜间线路|跨年仪式|品牌盛典|好运体验)/g).map((part,j)=>j%2?<mark key={j}>{part}</mark>:part)}</span>)}</p>;
 }
 
 function OpeningPoster({index,src,modules,onExplore,onBack}:{index:number;src:string|null;modules:boolean;onExplore:()=>void;onBack:()=>void}) {
@@ -90,19 +90,19 @@ function OpeningPoster({index,src,modules,onExplore,onBack}:{index:number;src:st
       }
       const rgb=(values:number[])=>'rgb('+values.map(v=>Math.round(v)).join(' ')+')';
       const palette:number[][]=[];
-      for(const candidate of [...buckets.values()].sort((a,b)=>b.weight-a.weight)){if(palette.every(tone=>Math.hypot(...tone.map((v,i)=>v-candidate.rgb[i]))>85))palette.push(candidate.rgb);if(palette.length===4)break;}
-      const fallback=[[154,209,211],[234,176,187],[232,211,157],[177,185,230]];
-      const tones=Array.from({length:4},(_,i)=>rgb((palette[i]||fallback[i]).map(v=>v*.52+122)));
+      for(const candidate of [...buckets.values()].sort((a,b)=>b.weight-a.weight)){if(palette.every(tone=>Math.hypot(...tone.map((v,i)=>v-candidate.rgb[i]))>85))palette.push(candidate.rgb);if(palette.length===showcaseModules.length)break;}
+      const fallback=[[154,209,211],[234,176,187],[232,211,157]];
+      const tones=Array.from({length:showcaseModules.length},(_,i)=>rgb((palette[i]||fallback[i]).map(v=>v*.52+122)));
       setSample({src:kv!,tones,deep:rgb([r/total,g/total,b/total]),accent:rgb(accent.map(v=>v*.5+127.5))});
     }catch{/* The existing palette remains available when image sampling is unavailable. */}
   }
   const sampled=sample?.src===kv?sample:null;
 
-  return <article className="showcase" style={{'--show-deep':edition.deep,'--show-wash':edition.wash,'--show-glow':edition.glow,'--campaign-accent':edition.glow,'--show-sampled':sampled?.deep??edition.deep,...Object.fromEntries(Array.from({length:4},(_,i)=>['--show-tone-'+(i+1),sampled?.tones[i]??[edition.wash,edition.glow,'#ead6a1','#b5dce6'][i]]))} as CSSProperties}>
+  return <article className="showcase" style={{'--show-deep':edition.deep,'--show-wash':edition.wash,'--show-glow':edition.glow,'--campaign-accent':edition.glow,'--show-sampled':sampled?.deep??edition.deep,...Object.fromEntries(Array.from({length:showcaseModules.length},(_,i)=>['--show-tone-'+(i+1),sampled?.tones[i]??[edition.wash,edition.glow,'#ead6a1'][i]]))} as CSSProperties}>
     <div className="showcase-atmosphere" aria-hidden="true">{kv&&!kvFailed&&<img src={kv} alt="" onLoad={event=>sampleArtwork(event.currentTarget)}/>}</div>
     {modules?<section className="showcase-modules" key="modules">
       <button className="showcase-link" onClick={onBack}>← CAMPAIGN OVERVIEW</button>
-      <h2 className="showcase-modules-heading"><span className="showcase-art-heading" aria-label={edition.name}>{Array.from(edition.name).map((char,i)=><span key={i} aria-hidden="true" className={/\d/.test(char)?"showcase-title-digit":undefined}>{char}</span>)}</span><span className="showcase-modules-subtitle">Four Experience Modules</span></h2>
+      <h2 className="showcase-modules-heading"><span className="showcase-art-heading" aria-label={edition.name}>{Array.from(edition.name).map((char,i)=><span key={i} aria-hidden="true" className={/\d/.test(char)?"showcase-title-digit":undefined}>{char}</span>)}</span><span className="showcase-modules-subtitle">Three Experience Modules</span></h2>
       <div className="showcase-row" onDragStart={event=>event.preventDefault()}>{showcaseModules.map((module,i)=>{
         const content=campaignShowcase[edition.code as CampaignCode][module.key];
         return <article className="showcase-card" style={{'--module-tone':`var(--show-tone-${i+1})`} as CSSProperties} key={module.key} aria-label={module.name}>
@@ -117,7 +117,7 @@ function OpeningPoster({index,src,modules,onExplore,onBack}:{index:number;src:st
       <div className="showcase-copy"><small>{edition.code} / 2027</small><h2 aria-label={edition.name}>{Array.from(edition.name).map((char,i)=><span key={i} className={/\d/.test(char)?"showcase-title-digit":undefined} aria-hidden="true">{char}</span>)}</h2><p className="showcase-english">{edition.title}</p>
         <p className="showcase-date">{edition.start.replaceAll('-','.')} — {edition.end.replaceAll('-','.')} / {durationDays(edition.start,edition.end)} DAYS</p>
         <p className="showcase-slogan">{copy.slogan}</p><ul className="showcase-keywords" aria-label="Campaign 创意关键词">{copy.keywords.map(keyword=><li key={keyword}>{keyword}</li>)}</ul>
-        <button className="showcase-link" onClick={onExplore}>EXPLORE FOUR MODULES →</button>
+        <button className="showcase-link" onClick={onExplore}>EXPLORE THREE MODULES →</button>
       </div>
     </section>}
   </article>;
@@ -388,7 +388,7 @@ export function CampaignOpening({index,image,request,stage,onIndex,onClose,onWor
           {front.poster&&<img className="opening-front-poster" src={front.poster} alt={front.name+" / "+front.title}/> }
         </div>
         <div className="opening-back">
-          <div className="showcase-topline"><span className="showcase-window-dots" aria-hidden="true"><i/><i/><i/></span>{editions[index].code} / 2027 CAMPAIGN <span>{modules?'FOUR MODULES':'THEME OVERVIEW'}</span></div>
+          <div className="showcase-topline"><span className="showcase-window-dots" aria-hidden="true"><i/><i/><i/></span>{editions[index].code} / 2027 CAMPAIGN <span>{modules?'THREE MODULES':'THEME OVERVIEW'}</span></div>
           {previous!==null&&poster(previous,'opening-layer opening-out')}
           {poster(index,'opening-layer'+(previous!==null?' opening-in':''))}
           <div className="opening-controls">

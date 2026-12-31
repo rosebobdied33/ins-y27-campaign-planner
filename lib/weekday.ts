@@ -12,11 +12,10 @@ type Dates=Pick<Project,'start'|'end'>;
 export type ScheduleProject=Pick<Project,'id'|'code'|'tier'|'name'|'start'|'end'|'status'|'color'>;
 
 const dayNumber=(date:string)=>Date.parse(date+'T00:00:00Z')/DAY;
-export function weekdayWindows<T extends ScheduleProject>(projects:T[]) {
-  return projects.filter(project=>project.tier==='S').flatMap(project=>{
-    const start=new Date((dayNumber(project.start)+7)*DAY).toISOString().slice(0,10);
-    return start<=project.end?[{project,start,end:project.end}]:[];
-  }).sort((a,b)=>a.start.localeCompare(b.start));
+export function quarterlyWeekdayTotals(plan?:WeekdayPlan|null) {
+  const totals=[0,0,0,0];
+  plan?.monthly.forEach((amount,month)=>{totals[Math.floor(month/3)]+=amount;});
+  return totals;
 }
 
 export const monthBounds=(month:number):[number,number]=>[Date.UTC(PLAN_YEAR,month,1)/DAY,Date.UTC(PLAN_YEAR,month+1,1)/DAY];

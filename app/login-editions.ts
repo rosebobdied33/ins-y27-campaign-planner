@@ -8,13 +8,13 @@ type ReelEdition={id:string;code:string;name:string;title:string;start:string;en
 const codes=['S01','S02','S03','S04','S05','S06','S07'] as const;
 // Public opening cards use the dates and named nodes from the supplied planning table.
 const planning:Record<typeof codes[number],{start:string;end:string;nodes:string[]}>={
-  S01:{start:'2027-01-22',end:'2027-03-15',nodes:['02.06 春节','02.14 情人节','02.20 元宵','03.08 女神月']},
+  S01:{start:'2027-01-22',end:'2027-03-15',nodes:['02.20 情人节&元宵节','03.08 女神月']},
   S02:{start:'2027-03-26',end:'2027-05-24',nodes:['05.01 五一','05.20 520']},
-  S03:{start:'2027-06-04',end:'2027-07-26',nodes:['06.09 端午']},
+  S03:{start:'2027-06-04',end:'2027-07-26',nodes:['06.01 儿童节','06.09 端午','06.16 品牌日']},
   S04:{start:'2027-07-30',end:'2027-08-30',nodes:['08.08 七夕']},
   S05:{start:'2027-09-03',end:'2027-10-18',nodes:['09.15 中秋','10.01 国庆']},
-  S06:{start:'2027-10-29',end:'2027-11-15',nodes:['11.11 双11']},
-  S07:{start:'2027-11-26',end:'2028-01-17',nodes:['12.25 圣诞','12.31 跨年','01.01 元旦']},
+  S06:{start:'2027-10-29',end:'2027-11-15',nodes:['10.30 万圣']},
+  S07:{start:'2027-11-26',end:'2028-01-17',nodes:['12.25 圣诞','12.31 跨年']},
 };
 const archive=[
   ['抓马之城','Drama City','DRAMA_CITY','01-23','2026-03-02',['情人节'],'#ffe186','#bf594f','#3c1c26'],

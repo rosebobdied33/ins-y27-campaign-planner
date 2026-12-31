@@ -6,9 +6,10 @@ import {showcaseModules} from '../app/campaign-showcase';
 import {loginEditions} from '../app/login-editions';
 
 test('all campaign and business pairs resolve to independent sourced inspiration boards',()=>{
-  assert.equal(inspirationBoards.length,28);
-  assert.equal(new Set(inspirationBoards.map(b=>b.campaignId+'/'+b.businessId)).size,28);
-  assert.equal(new Set(inspirationBoards.map(b=>b.title)).size,28);
+  const expected=loginEditions[2027].length*showcaseModules.length;
+  assert.equal(inspirationBoards.length,expected);
+  assert.equal(new Set(inspirationBoards.map(b=>b.campaignId+'/'+b.businessId)).size,expected);
+  assert.equal(new Set(inspirationBoards.map(b=>b.title)).size,expected);
   for(const campaign of loginEditions[2027])for(const module of showcaseModules){
     const board=getInspirationBoard(campaign.code as 'S01',module.key);
     assert.ok(board);assert.ok(board.keywords.length>=3&&board.keywords.length<=5);

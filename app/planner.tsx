@@ -8,7 +8,8 @@ import {PlanOverview} from './overview';
 import {campaignTitles,type CampaignArtwork} from './campaign-gallery';
 import {ProjectSettlement,readSettlement} from './project-settlement';
 import {ResourceAnalysis,WeekdayBudget} from './year-insights';
-import {monthlyTotal,type WeekdayPlan} from '../lib/weekday';
+import {milestoneLabel} from '../lib/calendar';
+import {monthlyTotal,quarterlyWeekdayTotals,type WeekdayPlan} from '../lib/weekday';
 import {LoginReel} from './login-reel';
 import {ChapterJump,WorkspaceChapter} from './workspace-chapter';
 
@@ -157,9 +158,12 @@ function ProjectCover({project}:{project:Pick<Project,'id'|'code'|'start'|'color
   </header>;
 }
 function ProjectSummary({project}:{project:Pick<ViewerData['projects'][number],'code'|'name'|'status'|'start'|'end'|'primary'|'primaryDetail'|'secondary'|'secondaryDetail'>}) {
+  const milestone=milestoneLabel(project);
   return <div className="project-summary">
     <div className="project-summary-heading"><small className="project-list-code">{project.code}</small><h3>{project.name||'未命名项目'}</h3><span className="project-status">{project.status}</span></div>
-    <CampaignDates start={project.start} end={project.end}/><p className="project-list-form">{primaryFormLabel(project)} · {experienceModeLabel(project)}</p>
+    <CampaignDates start={project.start} end={project.end}/>
+    {milestone&&<small className="project-milestone">节点 {milestone}</small>}
+    <p className="project-list-form">{primaryFormLabel(project)} · {experienceModeLabel(project)}</p>
   </div>;
 }
 function PriorBudget({project,reference}:{project:Project;reference:BudgetReference}) {
@@ -312,7 +316,7 @@ function SpendingBoard({items,baseline,weekday,history,openProject}:{items:Proje
   const settledMonths=settlementMonths(items,'2027');
   const settledQuarters=QUARTERS.map((_,i)=>settledMonths.slice(i*3,i*3+3).reduce((sum,amount)=>sum+amount,0));
   const week=monthlyTotal(weekday);
-  const weekQuarters=QUARTERS.map((_,i)=>weekday?.monthly.slice(i*3,i*3+3).reduce((sum,value)=>sum+value,0)??0);
+  const weekQuarters=quarterlyWeekdayTotals(weekday);
   const plannedQuarters=plan.quarters.map((value,i)=>value+weekQuarters[i]);
   const peak=Math.max(...plannedQuarters,...settledQuarters);
   const coverage=totals.paid+totals.pending;
@@ -394,7 +398,7 @@ function SpendingBoard({items,baseline,weekday,history,openProject}:{items:Proje
             <strong>{q}</strong>
           </div>)}
         </div>
-        <p className="budget-hint">计划按项目开始季度和周中预算月份归集。实际按 2027 年结算日期归集，未录入日期的历史支出只计入项目汇总。</p>
+        <p className="budget-hint">计划包含当季启动的 S / A 项目和按月计入的周中预算。实际仅统计 2027 年结算的 S / A 项目。</p>
       </article>
 
       <article className="panel budget-structure">
@@ -421,8 +425,8 @@ function SpendingBoard({items,baseline,weekday,history,openProject}:{items:Proje
       </article>
     </div>
 
-    <PaymentLedger items={items} selectedQuarter={selectedQuarter} bySettlement={series==='paid'} clearQuarter={()=>setSelectedQuarter(null)} openProject={openProject}/>
-    {weekday&&<WeekdayBudget items={items} plan={weekday}/>}
+    <PaymentLedger items={items} weekdayAmount={selectedQuarter?weekQuarters[QUARTERS.findIndex(q=>q===selectedQuarter)]:week} selectedQuarter={selectedQuarter} bySettlement={series==='paid'} clearQuarter={()=>setSelectedQuarter(null)} openProject={openProject}/>
+    {weekday&&<WeekdayBudget plan={weekday}/>}
   </>;
 }
 
@@ -435,7 +439,8 @@ function settlementStatus(project:Project):keyof typeof SETTLEMENT_STATUS {
   return project.settlement?'settled':'legacy';
 }
 
-function PaymentLedger({items,selectedQuarter,bySettlement,clearQuarter,openProject}:{
+function PaymentLedger({items,weekdayAmount,selectedQuarter,bySettlement,clearQuarter,openProject}:{
+  weekdayAmount:number;
   items:Project[];selectedQuarter:string|null;bySettlement:boolean;clearQuarter:()=>void;openProject:(id:string)=>void;
 }) {
   const [view,setView]=useState<'project'|'time'>('project');
@@ -525,10 +530,13 @@ function PaymentLedger({items,selectedQuarter,bySettlement,clearQuarter,openProj
         {undated>0&&<p className="spend-undated">未补结算日期的旧支出 {yuan(undated)}，已计入实际支出总额。</p>}
       </div>}
     </div>:<div className="ledger-empty"><p>当前条件下没有项目。</p><button onClick={()=>{setQuery('');setFilter('all');clearQuarter();}}>清除筛选</button></div>}
-    {visible.length>0&&<div className="ledger-totals" aria-label="当前明细小计"><span>当前项目小计</span><span>预算 <b>{yuan(planned)}</b></span>
+    {visible.length>0&&<div className="ledger-totals" aria-label="当前明细小计"><span>S / A 项目小计</span><span>预算 <b>{yuan(planned)}</b></span>
       <span>实际 <b>{subtotal.recorded?yuan(subtotal.paid):'—'}</b></span><span>待结算预算 <b>{yuan(subtotal.pending)}</b></span>
       {subtotal.over>0&&<span className="danger">超预算 <b>{yuan(subtotal.over)}</b></span>}
     </div>}
+    {!bySettlement&&filter==='all'&&!needle&&weekdayAmount>0&&<p className="budget-hint">
+      {selectedQuarter||'全年'}规划合计 {yuan(planned+weekdayAmount)}，含 S / A {yuan(planned)} 和周中预算 {yuan(weekdayAmount)}。周中由 B 负责。
+    </p>}
   </article>;
 }
 
@@ -672,7 +680,7 @@ export default function Planner() {
         {shown.map(p=><Card key={p.id} p={p} reference={p.id.startsWith(p.tier)?budgetReference?.[p.id]:undefined} edit={patch=>edit(p.id,patch)} copy={()=>add(p)} remove={()=>ask({title:'删除 '+p.code+'？',description:'将从年度计划移除「'+p.name+'」，预算会随之更新。',action:()=>store.change(items.filter(x=>x.id!==p.id))})}/>)}</ProjectCollection>
         {!shown.length&&<div className="empty panel">当前筛选下没有项目。<button onClick={()=>{setTier('all');setQ('all');setForm('all');}}>清除筛选</button></div>}
       </section>
-      <ResourceAnalysis items={items} financial={{items,weekday}} hidden={pane!=='resources'}/>
+      <ResourceAnalysis items={items} financial={{items}} hidden={pane!=='resources'}/>
       <footer><Database size={14}/> 云端工作台<span>INS LAND / 2027</span></footer>
       </div>
     </main>

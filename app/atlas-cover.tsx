@@ -22,7 +22,12 @@ const inner=[
  ['loewe-world-5',152,7,1.12,-7,.98],
 ] as const;
 const frames=[...outer,...inner];
-const refs=inspirationBoards.flatMap(board=>board.visualReferences);
+// These two editorial prints belong to the homepage, independently of any business module.
+const coverPrints=[
+ {image:'./inspiration-references/curated-2026/gm-bouquet-7.webp',caption:'超现实花园装置',sourceName:'2026 Bouquet Collection',creator:'Gentle Monster',year:'2026'},
+ {image:'./inspiration-references/curated-2026/drift-manar-6.webp',caption:'共同抬头的庆典时刻',sourceName:'Manar Abu Dhabi: Unfold / Whispers / Wind of Change',creator:'DRIFT / Arjen van Eijk, Xinix Films',year:'2025—2026'},
+];
+const refs=[...coverPrints,...inspirationBoards.flatMap(board=>board.visualReferences)];
 const credits=frames.map(([slug])=>refs.find(r=>r.image.endsWith('/'+slug+'.webp'))!);
 const label=(i:number)=>credits[i].sourceName.split(':')[0];
 const serial=(i:number)=>String(i+1).padStart(2,'0');

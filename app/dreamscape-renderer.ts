@@ -294,14 +294,20 @@ export async function mountDreamscape(
   let turf:Texture|undefined;
   const listeners=new AbortController();
   const onLoss=(event:Event)=>{event.preventDefault();callbacks.fallback();dispose();};
+  let preparing=false;
   function dispose(){
     if(disposed)return;
     disposed=true;clearTimeout(upgradeTimer);cancelAnimationFrame(frame);observer?.disconnect();listeners.abort();
     MeshoptDecoder.useWorkers(0);
+    canvas.remove();
+    // compileAsync polls material programs even after navigation unmounts this canvas.
+    if(!preparing)releaseResources();
+  }
+  function releaseResources(){
     environment.dispose();
     crystals?.dispose();
     if(pendingDetail)release(pendingDetail);
-    release(scene);turf?.dispose();target.dispose();renderer.dispose();renderer.forceContextLoss();canvas.remove();
+    release(scene);turf?.dispose();target.dispose();renderer.dispose();renderer.forceContextLoss();
   }
   canvas.addEventListener('webglcontextlost',onLoss,{signal:listeners.signal});
   signal.addEventListener('abort',dispose,{once:true,signal:listeners.signal});
@@ -534,20 +540,25 @@ export async function mountDreamscape(
         event.preventDefault();zoomBy(event.key==='-'?-.12:.12);
       }
     },{signal:listeners.signal});
-    performance.mark('ins-world:compile');
-    await renderer.compileAsync(scene,camera);
-    performance.mark('ins-world:compiled');
-    if(disposed)return;
-    draw(performance.now(),true);
-    const metrics={triangles:renderer.info.render.triangles,drawCalls:renderer.info.render.calls};
-    performance.mark('ins-world:drawn');
-    host.dataset.frame='ready';
-    await yieldUI();
-    if(disposed)return;
-    await crystals.prepare(renderer,camera);
-    performance.mark('ins-world:prepared');
-    if(disposed)return;
-    callbacks.ready(metrics);
+    preparing=true;
+    try{
+      performance.mark('ins-world:compile');
+      await renderer.compileAsync(scene,camera);
+      performance.mark('ins-world:compiled');
+      if(disposed)return;
+      draw(performance.now(),true);
+      const metrics={triangles:renderer.info.render.triangles,drawCalls:renderer.info.render.calls};
+      performance.mark('ins-world:drawn');
+      host.dataset.frame='ready';
+      await yieldUI();
+      if(disposed)return;
+      await crystals.prepare(renderer,camera);
+      performance.mark('ins-world:prepared');
+      if(!disposed)callbacks.ready(metrics);
+    }finally{
+      preparing=false;
+      if(disposed)releaseResources();
+    }
   }catch(error){
     if(!signal.aborted){console.warn('Dreamscape could not load',error);callbacks.fallback();}
     dispose();return;

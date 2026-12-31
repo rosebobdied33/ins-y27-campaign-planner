@@ -1,15 +1,13 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import {coverageDays,monthBounds,monthlyTotal,weekdayPlanSchema,weekdayWindows,type ScheduleProject} from '../lib/weekday';
+import {coverageDays,monthBounds,monthlyTotal,weekdayPlanSchema,quarterlyWeekdayTotals} from '../lib/weekday';
 
-const project:ScheduleProject={id:'S1',code:'S01',tier:'S',name:'Test',start:'2027-12-24',end:'2028-01-07',status:'规划中',color:'#84617a'};
-
-test('week two starts seven days after the S campaign launches and keeps the end date',()=>{
-  const [window]=weekdayWindows([project,{...project,id:'a',tier:'A'},{...project,id:'short',end:'2027-12-29'}]);
-  assert.equal(window.start,'2027-12-31');
-  assert.equal(window.end,'2028-01-07');
-  assert.equal(coverageDays([window]),1);
-  assert.equal(weekdayWindows([{...project,end:'2027-12-30'}]).length,0);
+test('weekday costs roll up once by month without generating projects',()=>{
+  const plan={monthly:Array.from({length:12},(_,i)=>(i+1)*100),min:0,max:10000};
+  const quarters=quarterlyWeekdayTotals(plan);
+  assert.deepEqual(quarters,[600,1500,2400,3300]);
+  assert.equal(quarters.reduce((a,b)=>a+b,0),monthlyTotal(plan));
+  assert.deepEqual(quarterlyWeekdayTotals(null),[0,0,0,0]);
 });
 
 test('monthly coverage merges overlaps and clips to the reporting period',()=>{

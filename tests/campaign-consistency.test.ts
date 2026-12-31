@@ -15,10 +15,13 @@ test('public editions, crystal navigation and overview share the approved campai
     assert.equal(campaignBrief({id:edition.code})?.positioning,copy.slogan);
     assert.deepEqual(campaignBrief({id:edition.code})?.keywords,copy.keywords);
   });
-  assert.deepEqual(showcaseModules.map(x=>x.name),['INSLAND','INS CLUBS','INSSEA','BRAND POP-UPS']);
+  assert.deepEqual(showcaseModules.map(x=>x.name),['INSLAND','INS CLUBS','BRAND POP-UPS']);
+  assert.doesNotMatch(JSON.stringify(campaignCopy),/周中/);
+  assert.ok(campaignCopy.S06.keywords.some(word=>word.includes('万圣')));
 });
 
-test('all 28 business modules have three keywords and complete descriptions',()=>{
+test('all 21 business modules have three keywords and complete descriptions',()=>{
+  for(const campaign of Object.values(campaignShowcase))assert.deepEqual(Object.keys(campaign),showcaseModules.map(module=>module.key));
   for(const campaign of Object.values(campaignShowcase))for(const {key} of showcaseModules){
     assert.equal(campaign[key].keywords.length,3);
     assert.ok(campaign[key].description&&campaign[key].description!=='内容待完善');

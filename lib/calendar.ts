@@ -1,5 +1,20 @@
 const DAY = 86_400_000;
 
+// A programme may span multiple occasions. Never derive the occasion from its launch day.
+const milestones:Record<string,[string,...string[]]>={
+  A01:['情人节&元宵节','02-20'], A02:['女神月','03-08'],
+  A03:['五一','05-01'], A04:['520','05-20'],
+  A05:['儿童节','06-01','06-16'], A06:['端午','06-09'],
+  A07:['七夕','08-08'], A08:['中秋&国庆','09-15','10-01'],
+  A09:['万圣','10-30'], A10:['圣诞&跨年','12-25','12-31'],
+};
+export function milestoneLabel(project:{code:string;name:string;start:string;end:string}) {
+  const entry=milestones[project.code];
+  if(!entry||entry[0]!==project.name)return '';
+  return entry.slice(1).filter(d=>project.start<='2027-'+d&&'2027-'+d<=project.end)
+    .map(d=>d.replace('-','.')).join(' / ');
+}
+
 export function monthWeeks<T extends {start:string;end:string}>(year:number,month:number,projects:readonly T[]) {
   const first=Date.UTC(year,month,1);
   const last=Date.UTC(year,month+1,1)-DAY;
